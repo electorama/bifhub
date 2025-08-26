@@ -1,0 +1,9 @@
+schema: elprov-0.33
+provenance: nyc-elections-2025
+batch: 2025-initial
+elections:
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-rcv.abif
+  desc: 2025 NYC Primary Election - RCV Results
+  metaurls:
+  - https://vote.nyc/page/election-results-summary

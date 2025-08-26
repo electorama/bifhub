@@ -1,0 +1,39 @@
+schema: elprov-0.33
+provenance: sfelections.org
+batch: 2024-q4
+elections:
+- source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
+  abifloc: sf2024-president-and-vice-president.abif
+  desc: PRESIDENT AND VICE PRESIDENT
+  metaurls:
+  - https://sfelections.org/results/20241105w/detail.html
+- source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
+  abifloc: sf2024-united-states-senator.abif
+  desc: UNITED STATES SENATOR
+  metaurls:
+  - https://sfelections.org/results/20241105w/detail.html
+- source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
+  abifloc: sf2024-united-states-senator-partial-term.abif
+  desc: UNITED STATES SENATOR PARTIAL TERM
+  metaurls:
+  - https://sfelections.org/results/20241105w/detail.html
+- source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
+  abifloc: sf2024-united-states-representative-district-2.abif
+  desc: UNITED STATES REPRESENTATIVE, DISTRICT 2
+  metaurls:
+  - https://sfelections.org/results/20241105w/detail.html
+- source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
+  abifloc: sf2024-united-states-representative-district-11.abif
+  desc: UNITED STATES REPRESENTATIVE, DISTRICT 11
+  metaurls:
+  - https://sfelections.org/results/20241105w/detail.html
+- source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
+  abifloc: sf2024-united-states-representative-district-12.abif
+  desc: UNITED STATES REPRESENTATIVE, DISTRICT 12
+  metaurls:
+  - https://sfelections.org/results/20241105w/detail.html
+- source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
+  abifloc: sf2024-united-states-representative-district-15.abif
+  desc: UNITED STATES REPRESENTATIVE, DISTRICT 15
+  metaurls:
+  - https://sfelections.org/results/20241105w/detail.html

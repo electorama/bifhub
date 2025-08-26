@@ -1,0 +1,9 @@
+schema: elprov-0.33
+provenance: sf-elections
+batch: 2025-initial
+elections:
+- source_url: null
+  abifloc: sf2018special-mayor.abif
+  desc: ''
+  metaurls:
+  - https://sfelections.org/results/20180605w/detail.html
