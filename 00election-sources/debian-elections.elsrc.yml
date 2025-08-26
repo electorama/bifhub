@@ -1,4 +1,4 @@
-schema: elprov-0.33
+schema: elsrc-0.33
 provenance: debian-elections
 batch: 2025-initial
 elections:
@@ -165,3 +165,5 @@ elections:
   metaurls:
   - https://www.debian.org/vote/2002/vote_0001
   - https://www.debian.org/vote/
+download_subdir: downloads/debian-elections
+abifloc_subdir: localabif/debian-elections

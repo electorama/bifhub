@@ -1,4 +1,4 @@
-schema: elprov-0.33
+schema: elsrc-0.33
 provenance: sfelections.org
 batch: 2024-q4
 elections:
@@ -112,3 +112,5 @@ elections:
   tags: sf2024, actual, CA, USA, government
   abif_filename: localabif/california/sf2024-treasurer.abif
   alias: awt:sf2024-treasurer
+download_subdir: downloads/california
+abifloc_subdir: localabif/california

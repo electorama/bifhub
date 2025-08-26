@@ -1,4 +1,4 @@
-schema: elprov-0.33
+schema: elsrc-0.33
 provenance: preflib.org
 batch: 2024-imports
 elections:
@@ -25,3 +25,5 @@ elections:
   desc: 2009 Burlington Mayoral Election (PrefLib '.toi' file)
   metaurls:
   - https://www.preflib.org/dataset/00005
+download_subdir: downloads/preflib
+abifloc_subdir: localabif/preflib

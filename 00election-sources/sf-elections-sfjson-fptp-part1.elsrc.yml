@@ -1,4 +1,4 @@
-schema: elprov-0.33
+schema: elsrc-0.33
 provenance: sfelections.org
 batch: 2024-q4
 elections:
@@ -37,3 +37,5 @@ elections:
   desc: UNITED STATES REPRESENTATIVE, DISTRICT 15
   metaurls:
   - https://sfelections.org/results/20241105w/detail.html
+download_subdir: downloads/california
+abifloc_subdir: localabif/california

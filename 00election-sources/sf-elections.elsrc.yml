@@ -1,4 +1,4 @@
-schema: elprov-0.33
+schema: elsrc-0.33
 provenance: sf-elections
 batch: 2025-initial
 elections:
@@ -7,3 +7,5 @@ elections:
   desc: ''
   metaurls:
   - https://sfelections.org/results/20180605w/detail.html
+download_subdir: downloads/california
+abifloc_subdir: localabif/california

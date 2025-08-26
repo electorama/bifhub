@@ -1,0 +1,7 @@
+schema: elsrc-0.33
+provenance: tenn-example-github-gist
+batch: 2025-initial
+elections: []
+source_repo: https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
+download_subdir: downloads/tenn-example-github-gist
+abifloc_subdir: localabif/tenn-example-github-gist
