@@ -1,0 +1,10 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5499}
+#------ candlines ------
+=[Ruffridge, Justin]:[Ruffridge, Justin]
+=[Gillham, Ronald D. "Ron"]:[Gillham, Ronald D. "Ron"]
+#------- votelines ------
+2682:[Ruffridge, Justin]
+2040:[Gillham, Ronald D. "Ron"]
+777:

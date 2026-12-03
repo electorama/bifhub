@@ -1,0 +1,40 @@
+#------- metadata -------
+{ballotcount: 34982}
+{emptyballotcount: 37}
+{ballot_type: "choose_many"}
+{max_rating: 1}
+{contest_native_id: "3f0a12f6-41a6-48f7-af24-c3de6d1657ad"}
+{wikipedia_url: "https://en.wikipedia.org/wiki/2025_St._Louis_mayoral_election"}
+{wikidata_url: "https://www.wikidata.org/wiki/Q130426048"}
+{ballotpedia_url: "https://ballotpedia.org/Mayoral_election_in_St._Louis,_Missouri_(2025)"}
+{official_results_url: "https://www.stlouis-mo.gov/government/departments/board-election-commissioners/documents/election-results/upload/Mar25-Final-Official-Results.pdf"}
+{electowiki_url: "https://electowiki.org/wiki/2025_St._Louis_mayoral_election"}
+{election_name: "2025 St. Louis Primary Election"}
+{election_date: "2025-03-04"}
+{jurisdiction: "St. Louis, Missouri"}
+{source_url: "https://github.com/fsargent/approval-vote/raw/refs/heads/main/st-louis-cvr/data/CVRExport-8-27-2025.zip"}
+{ext_url_01: "https://approval.vote/report/us/mo/st_louis/2025/03/mayor"}
+{ext_url_02: "https://github.com/fsargent/approval-vote/tree/main/st-louis-cvr"}
+{title: "2025 St. Louis Primary Election (2025-03-04; MAYOR)"}
+{contestid: 1}
+#------ candlines ------
+=Cara_Spencer:[Cara Spencer]
+=Michael_mike_Butler:[Michael "mike" Butler]
+=Tishaura_O_Jones:[Tishaura O. Jones]
+=Andrew_Jones:[Andrew Jones]
+#------- votelines ------
+14588:Cara_Spencer/1
+6730:Tishaura_O_Jones/1
+3113:Cara_Spencer/1=Michael_mike_Butler/1
+2337:Cara_Spencer/1=Tishaura_O_Jones/1
+1577:Andrew_Jones/1=Cara_Spencer/1
+1462:Michael_mike_Butler/1=Tishaura_O_Jones/1
+1423:Andrew_Jones/1=Cara_Spencer/1=Michael_mike_Butler/1
+1359:Michael_mike_Butler/1
+805:Andrew_Jones/1
+587:Cara_Spencer/1=Michael_mike_Butler/1=Tishaura_O_Jones/1
+468:Andrew_Jones/1=Michael_mike_Butler/1
+156:Andrew_Jones/1=Tishaura_O_Jones/1
+150:Andrew_Jones/1=Cara_Spencer/1=Michael_mike_Butler/1=Tishaura_O_Jones/1
+139:Andrew_Jones/1=Michael_mike_Butler/1=Tishaura_O_Jones/1
+51:Andrew_Jones/1=Cara_Spencer/1=Tishaura_O_Jones/1

@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5790}
+#------ candlines ------
+=[Josephson, Andy]:[Josephson, Andy]
+=[Henslee, Katherine J. "Kathy"]:[Henslee, Katherine J. "Kathy"]
+=Write-in:[Write-in]
+#------- votelines ------
+2901:[Josephson, Andy]
+2619:[Henslee, Katherine J. "Kathy"]
+262:
+8:Write-in

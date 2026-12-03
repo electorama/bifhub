@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5989}
+#------ candlines ------
+=[Nelson, Daryl W.]:[Nelson, Daryl W.]
+=[Jackson, Sharon]:[Jackson, Sharon]
+=[Saddler, Dan]:[Saddler, Dan]
+#------- votelines ------
+2919:[Saddler, Dan]
+1365:[Jackson, Sharon]
+1211:[Nelson, Daryl W.]
+492:
+1:[Jackson, Sharon]=[Nelson, Daryl W.]
+1:[Saddler, Dan]=[Nelson, Daryl W.]

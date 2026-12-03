@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 151}
+#------ candlines ------
+=[Aramis Ocasio]:[Aramis Ocasio]
+=[Ariel Rivera-Diaz]:[Ariel Rivera-Diaz]
+#------- votelines ------
+39:[Ariel Rivera-Diaz]
+33:[Aramis Ocasio]>[Ariel Rivera-Diaz]
+31:[Ariel Rivera-Diaz]>[Aramis Ocasio]
+23:[Aramis Ocasio]
+5:[Aramis Ocasio]
+5:[Ariel Rivera-Diaz]
+4:[Ariel Rivera-Diaz]>[Aramis Ocasio]
+3:[Ariel Rivera-Diaz]
+3:[Aramis Ocasio]>[Ariel Rivera-Diaz]
+3:[Aramis Ocasio]>[Ariel Rivera-Diaz]
+1:[Aramis Ocasio]
+1:[Ariel Rivera-Diaz]>[Aramis Ocasio]

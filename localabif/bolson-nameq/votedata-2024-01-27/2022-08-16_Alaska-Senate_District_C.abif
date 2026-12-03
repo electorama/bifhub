@@ -1,0 +1,13 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 11799}
+#------ candlines ------
+=[Stevens, Gary]:[Stevens, Gary]
+=[Smith, Heath]:[Smith, Heath]
+=[Jones, Walter H.]:[Jones, Walter H.]
+#------- votelines ------
+6208:[Stevens, Gary]
+2633:[Smith, Heath]
+1973:
+983:[Jones, Walter H.]
+2:[Jones, Walter H.]=[Smith, Heath]

@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8190}
+#------ candlines ------
+=[Featherly, Walter T.]:[Featherly, Walter T.]
+=[Coulombe, Julie]:[Coulombe, Julie]
+=[Bieling, Ross P.]:[Bieling, Ross P.]
+=Write-in:[Write-in]
+#------- votelines ------
+3476:[Featherly, Walter T.]
+2952:[Coulombe, Julie]
+1177:[Bieling, Ross P.]
+545:
+40:Write-in

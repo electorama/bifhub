@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 14964}
+#------ candlines ------
+=[Park, Janice L.]:[Park, Janice L.]
+=[Kaufman, James D.]:[Kaufman, James D.]
+=Write-in:[Write-in]
+#------- votelines ------
+7794:[Kaufman, James D.]
+6475:[Park, Janice L.]
+666:
+29:Write-in

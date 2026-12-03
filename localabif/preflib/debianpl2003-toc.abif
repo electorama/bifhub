@@ -1,0 +1,92 @@
+#------- metadata -------
+{ballotcount: 488}
+#------ candlines ------
+=MosheZadka:[Moshe Zadka]
+=BdaleGarbee:[Bdale Garbee]
+=BrandenRobinson:[Branden Robinson]
+=MartinMichlmayr:[Martin Michlmayr]
+=NoneOfTheAbove:[None Of The Above]
+#------- votelines ------
+34:BrandenRobinson>MartinMichlmayr>BdaleGarbee>NoneOfTheAbove>MosheZadka
+30:BrandenRobinson>BdaleGarbee>MartinMichlmayr>MosheZadka>NoneOfTheAbove
+28:BrandenRobinson>MartinMichlmayr>BdaleGarbee>MosheZadka>NoneOfTheAbove
+23:BdaleGarbee>MartinMichlmayr>BrandenRobinson>MosheZadka>NoneOfTheAbove
+22:MartinMichlmayr>BdaleGarbee>BrandenRobinson>MosheZadka>NoneOfTheAbove
+22:BdaleGarbee>BrandenRobinson>MartinMichlmayr>MosheZadka>NoneOfTheAbove
+20:MartinMichlmayr>BdaleGarbee>BrandenRobinson>NoneOfTheAbove>MosheZadka
+17:MartinMichlmayr>BrandenRobinson>BdaleGarbee>NoneOfTheAbove>MosheZadka
+16:BdaleGarbee>BrandenRobinson>MartinMichlmayr>NoneOfTheAbove>MosheZadka
+15:BrandenRobinson>BdaleGarbee>MartinMichlmayr>NoneOfTheAbove>MosheZadka
+14:MartinMichlmayr>BrandenRobinson>BdaleGarbee>MosheZadka>NoneOfTheAbove
+14:BdaleGarbee>MartinMichlmayr>BrandenRobinson>NoneOfTheAbove>MosheZadka
+12:BrandenRobinson>BdaleGarbee>MosheZadka>MartinMichlmayr>NoneOfTheAbove
+10:BdaleGarbee>MartinMichlmayr>MosheZadka>BrandenRobinson>NoneOfTheAbove
+10:BdaleGarbee>BrandenRobinson>MosheZadka=MartinMichlmayr=NoneOfTheAbove
+9:MartinMichlmayr>BdaleGarbee>MosheZadka>BrandenRobinson>NoneOfTheAbove
+9:BdaleGarbee>MartinMichlmayr>NoneOfTheAbove>MosheZadka>BrandenRobinson
+8:BdaleGarbee>MartinMichlmayr>MosheZadka>NoneOfTheAbove>BrandenRobinson
+8:MartinMichlmayr>BdaleGarbee>NoneOfTheAbove>MosheZadka=BrandenRobinson
+7:BdaleGarbee>BrandenRobinson>MosheZadka>MartinMichlmayr>NoneOfTheAbove
+7:BrandenRobinson>BdaleGarbee>NoneOfTheAbove>MosheZadka=MartinMichlmayr
+6:BrandenRobinson>MartinMichlmayr>MosheZadka>BdaleGarbee>NoneOfTheAbove
+6:MartinMichlmayr>BdaleGarbee>NoneOfTheAbove>BrandenRobinson>MosheZadka
+6:MartinMichlmayr>BdaleGarbee>BrandenRobinson>MosheZadka=NoneOfTheAbove
+5:BdaleGarbee>NoneOfTheAbove>MosheZadka>MartinMichlmayr>BrandenRobinson
+5:BrandenRobinson>MosheZadka>BdaleGarbee>MartinMichlmayr>NoneOfTheAbove
+5:MartinMichlmayr>BrandenRobinson>MosheZadka>BdaleGarbee>NoneOfTheAbove
+5:BdaleGarbee>MartinMichlmayr>NoneOfTheAbove>MosheZadka=BrandenRobinson
+5:BrandenRobinson>BdaleGarbee>MosheZadka=MartinMichlmayr=NoneOfTheAbove
+4:BrandenRobinson>MartinMichlmayr>NoneOfTheAbove>MosheZadka>BdaleGarbee
+4:BdaleGarbee>MartinMichlmayr>NoneOfTheAbove>BrandenRobinson>MosheZadka
+4:MartinMichlmayr>MosheZadka>BdaleGarbee>BrandenRobinson>NoneOfTheAbove
+4:MosheZadka>MartinMichlmayr>BdaleGarbee>BrandenRobinson>NoneOfTheAbove
+4:BrandenRobinson>NoneOfTheAbove>MartinMichlmayr>BdaleGarbee>MosheZadka
+4:BdaleGarbee>MosheZadka>MartinMichlmayr>NoneOfTheAbove>BrandenRobinson
+4:BdaleGarbee>BrandenRobinson>MartinMichlmayr>MosheZadka=NoneOfTheAbove
+4:BdaleGarbee>MartinMichlmayr>BrandenRobinson>MosheZadka=NoneOfTheAbove
+4:BrandenRobinson>BdaleGarbee>MartinMichlmayr>MosheZadka=NoneOfTheAbove
+3:BrandenRobinson>MartinMichlmayr>NoneOfTheAbove>BdaleGarbee>MosheZadka
+3:BdaleGarbee>BrandenRobinson>NoneOfTheAbove>MartinMichlmayr>MosheZadka
+3:MartinMichlmayr>BdaleGarbee>MosheZadka>NoneOfTheAbove>BrandenRobinson
+3:MartinMichlmayr>BrandenRobinson>NoneOfTheAbove>MosheZadka=BdaleGarbee
+3:MartinMichlmayr>BrandenRobinson>BdaleGarbee>MosheZadka=NoneOfTheAbove
+3:MartinMichlmayr>BdaleGarbee>MosheZadka=BrandenRobinson=NoneOfTheAbove
+3:BrandenRobinson>NoneOfTheAbove>MosheZadka=BdaleGarbee=MartinMichlmayr
+3:BdaleGarbee>MosheZadka=BrandenRobinson=MartinMichlmayr=NoneOfTheAbove
+2:MartinMichlmayr>MosheZadka>BdaleGarbee>NoneOfTheAbove>BrandenRobinson
+2:BdaleGarbee>MosheZadka>BrandenRobinson>MartinMichlmayr>NoneOfTheAbove
+2:MartinMichlmayr>BrandenRobinson>NoneOfTheAbove>BdaleGarbee>MosheZadka
+2:BdaleGarbee>BrandenRobinson>MosheZadka>NoneOfTheAbove>MartinMichlmayr
+2:MosheZadka>BdaleGarbee>BrandenRobinson>MartinMichlmayr>NoneOfTheAbove
+2:BrandenRobinson>BdaleGarbee>NoneOfTheAbove>MartinMichlmayr>MosheZadka
+2:BrandenRobinson>BdaleGarbee>NoneOfTheAbove>MosheZadka>MartinMichlmayr
+2:MartinMichlmayr>BdaleGarbee>NoneOfTheAbove>MosheZadka>BrandenRobinson
+2:BdaleGarbee>BrandenRobinson>NoneOfTheAbove>MosheZadka=MartinMichlmayr
+2:BdaleGarbee>MartinMichlmayr>MosheZadka=BrandenRobinson=NoneOfTheAbove
+2:MartinMichlmayr>BrandenRobinson>MosheZadka=BdaleGarbee=NoneOfTheAbove
+2:BrandenRobinson>MosheZadka=BdaleGarbee=MartinMichlmayr=NoneOfTheAbove
+2:MartinMichlmayr>MosheZadka=BdaleGarbee=BrandenRobinson=NoneOfTheAbove
+1:BdaleGarbee>BrandenRobinson>NoneOfTheAbove>MosheZadka>MartinMichlmayr
+1:MartinMichlmayr>MosheZadka>BrandenRobinson>NoneOfTheAbove>BdaleGarbee
+1:MosheZadka>BrandenRobinson>BdaleGarbee>MartinMichlmayr>NoneOfTheAbove
+1:BdaleGarbee>NoneOfTheAbove>MartinMichlmayr>BrandenRobinson>MosheZadka
+1:BdaleGarbee>MosheZadka>BrandenRobinson>NoneOfTheAbove>MartinMichlmayr
+1:MartinMichlmayr>BrandenRobinson>NoneOfTheAbove>MosheZadka>BdaleGarbee
+1:MosheZadka>MartinMichlmayr>BrandenRobinson>BdaleGarbee>NoneOfTheAbove
+1:BdaleGarbee>MosheZadka>MartinMichlmayr>BrandenRobinson>NoneOfTheAbove
+1:NoneOfTheAbove>MosheZadka>BdaleGarbee>BrandenRobinson>MartinMichlmayr
+1:MartinMichlmayr>NoneOfTheAbove>BdaleGarbee>MosheZadka>BrandenRobinson
+1:BrandenRobinson>NoneOfTheAbove>MartinMichlmayr>MosheZadka>BdaleGarbee
+1:BrandenRobinson>NoneOfTheAbove>MosheZadka>BdaleGarbee>MartinMichlmayr
+1:MosheZadka>MartinMichlmayr>BdaleGarbee>NoneOfTheAbove>BrandenRobinson
+1:MartinMichlmayr>BrandenRobinson>MosheZadka>BdaleGarbee=NoneOfTheAbove
+1:BrandenRobinson>MartinMichlmayr>NoneOfTheAbove>MosheZadka=BdaleGarbee
+1:MartinMichlmayr>BdaleGarbee>MosheZadka>BrandenRobinson=NoneOfTheAbove
+1:MosheZadka>MartinMichlmayr>BdaleGarbee>BrandenRobinson=NoneOfTheAbove
+1:MartinMichlmayr>NoneOfTheAbove>BdaleGarbee>MosheZadka=BrandenRobinson
+1:MosheZadka>BdaleGarbee>NoneOfTheAbove>BrandenRobinson=MartinMichlmayr
+1:BrandenRobinson>MosheZadka>BdaleGarbee=MartinMichlmayr=NoneOfTheAbove
+1:MartinMichlmayr>NoneOfTheAbove>MosheZadka=BdaleGarbee=BrandenRobinson
+1:BdaleGarbee>NoneOfTheAbove>MosheZadka=BrandenRobinson=MartinMichlmayr
+1:MosheZadka>BdaleGarbee=BrandenRobinson=MartinMichlmayr=NoneOfTheAbove
+1:NoneOfTheAbove>MosheZadka=BdaleGarbee=BrandenRobinson=MartinMichlmayr

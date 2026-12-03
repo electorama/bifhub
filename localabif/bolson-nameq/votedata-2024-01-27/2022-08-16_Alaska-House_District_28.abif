@@ -1,0 +1,17 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5187}
+#------ candlines ------
+=[Menard, Steve]:[Menard, Steve]
+=[Sumner, Jesse M.]:[Sumner, Jesse M.]
+=[Allen, Rachel M.]:[Allen, Rachel M.]
+=[Wright, Jessica]:[Wright, Jessica]
+#------- votelines ------
+1401:[Menard, Steve]
+1364:[Sumner, Jesse M.]
+1052:
+737:[Wright, Jessica]
+627:[Allen, Rachel M.]
+3:[Menard, Steve]=[Sumner, Jesse M.]=[Allen, Rachel M.]=[Wright, Jessica]
+2:[Allen, Rachel M.]=[Wright, Jessica]
+1:[Menard, Steve]=[Wright, Jessica]

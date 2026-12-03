@@ -1,0 +1,13 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 13677}
+#------ candlines ------
+=[Cacy, Roselynn]:[Cacy, Roselynn]
+=[Giessel, Cathy]:[Giessel, Cathy]
+=[Holland, Roger]:[Holland, Roger]
+#------- votelines ------
+4441:[Giessel, Cathy]
+4195:[Cacy, Roselynn]
+3824:[Holland, Roger]
+1216:
+1:[Cacy, Roselynn]=[Giessel, Cathy]

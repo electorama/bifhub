@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 782}
+#------ candlines ------
+=[Timothy Rosen]:[Timothy Rosen]
+=[Angelo King]:[Angelo King]
+#------- votelines ------
+252:[Timothy Rosen]>[Angelo King]
+197:[Timothy Rosen]
+149:[Angelo King]
+128:[Angelo King]>[Timothy Rosen]
+15:[Timothy Rosen]
+9:[Timothy Rosen]
+8:[Timothy Rosen]>[Angelo King]
+8:[Angelo King]
+6:[Timothy Rosen]>[Angelo King]
+4:[Angelo King]
+4:[Angelo King]>[Timothy Rosen]
+2:[Angelo King]>[Timothy Rosen]

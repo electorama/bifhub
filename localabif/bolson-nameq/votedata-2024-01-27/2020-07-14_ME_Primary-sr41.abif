@@ -1,0 +1,32 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 2638}
+#------ candlines ------
+=[Zager, Samuel Lewis]:[Zager, Samuel Lewis]
+=[Grant, Benjamin K.]:[Grant, Benjamin K.]
+=[Davis, Laurie J.]:[Davis, Laurie J.]
+#------- votelines ------
+558:[Zager, Samuel Lewis]>[Grant, Benjamin K.]>[Davis, Laurie J.]
+412:[Grant, Benjamin K.]>[Zager, Samuel Lewis]>[Davis, Laurie J.]
+337:[Zager, Samuel Lewis]>[Davis, Laurie J.]>[Grant, Benjamin K.]
+227:[Grant, Benjamin K.]>[Davis, Laurie J.]>[Zager, Samuel Lewis]
+183:[Zager, Samuel Lewis]
+147:[Grant, Benjamin K.]
+146:[Davis, Laurie J.]>[Grant, Benjamin K.]>[Zager, Samuel Lewis]
+138:[Davis, Laurie J.]>[Zager, Samuel Lewis]>[Grant, Benjamin K.]
+120:[Zager, Samuel Lewis]>[Grant, Benjamin K.]
+114:
+104:[Grant, Benjamin K.]>[Zager, Samuel Lewis]
+55:[Davis, Laurie J.]
+35:[Zager, Samuel Lewis]>[Davis, Laurie J.]
+22:[Grant, Benjamin K.]>[Davis, Laurie J.]
+20:[Davis, Laurie J.]>[Zager, Samuel Lewis]
+9:[Davis, Laurie J.]>[Grant, Benjamin K.]
+3:[Zager, Samuel Lewis]
+2:[Zager, Samuel Lewis]>[Davis, Laurie J.]
+1:[Zager, Samuel Lewis]>[Grant, Benjamin K.]
+1:[Davis, Laurie J.]>[Zager, Samuel Lewis]
+1:[Zager, Samuel Lewis]
+1:[Zager, Samuel Lewis]>[Davis, Laurie J.]
+1:[Davis, Laurie J.]>[Grant, Benjamin K.]
+1:[Grant, Benjamin K.]

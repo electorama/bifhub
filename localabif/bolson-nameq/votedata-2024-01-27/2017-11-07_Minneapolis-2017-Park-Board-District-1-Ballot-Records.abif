@@ -1,0 +1,60 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 14303}
+#------ candlines ------
+=[Chris Meyer]:[Chris Meyer]
+=[Mohamed Issa Barre]:[Mohamed Issa Barre]
+=[Billy Menz]:[Billy Menz]
+=UWI:[UWI]
+#------- votelines ------
+2196:[Chris Meyer]
+1924:[Billy Menz]
+1648:[Chris Meyer]>[Billy Menz]>[Mohamed Issa Barre]
+1264:[Billy Menz]>[Chris Meyer]>[Mohamed Issa Barre]
+1204:[Chris Meyer]>[Billy Menz]
+1168:[Mohamed Issa Barre]
+928:[Chris Meyer]>[Mohamed Issa Barre]>[Billy Menz]
+837:[Billy Menz]>[Chris Meyer]
+731:[Mohamed Issa Barre]>[Chris Meyer]>[Billy Menz]
+666:[Billy Menz]>[Mohamed Issa Barre]>[Chris Meyer]
+646:[Mohamed Issa Barre]>[Billy Menz]>[Chris Meyer]
+300:[Billy Menz]>[Mohamed Issa Barre]
+266:[Chris Meyer]>[Mohamed Issa Barre]
+108:[Mohamed Issa Barre]>[Chris Meyer]
+102:[Mohamed Issa Barre]>[Billy Menz]
+73:UWI
+59:[Chris Meyer]>[Billy Menz]>UWI
+31:[Billy Menz]>[Chris Meyer]>UWI
+23:[Chris Meyer]>UWI
+16:[Billy Menz]>UWI
+14:[Mohamed Issa Barre]>UWI
+14:[Billy Menz]>[Mohamed Issa Barre]>UWI
+12:[Chris Meyer]>[Mohamed Issa Barre]>UWI
+11:[Chris Meyer]>[Billy Menz]
+8:[Billy Menz]>[Chris Meyer]
+5:[Chris Meyer]>[Mohamed Issa Barre]
+5:[Billy Menz]>[Mohamed Issa Barre]
+5:[Mohamed Issa Barre]>[Billy Menz]>UWI
+4:[Mohamed Issa Barre]>[Chris Meyer]>UWI
+4:[Mohamed Issa Barre]>[Chris Meyer]
+3:[Mohamed Issa Barre]
+3:[Mohamed Issa Barre]
+3:UWI>[Chris Meyer]>[Billy Menz]
+2:[Chris Meyer]
+2:UWI>[Billy Menz]>[Chris Meyer]
+2:[Mohamed Issa Barre]>[Billy Menz]
+2:[Billy Menz]>[Chris Meyer]
+1:[Billy Menz]>UWI>[Mohamed Issa Barre]
+1:UWI>[Mohamed Issa Barre]
+1:[Chris Meyer]>UWI>[Mohamed Issa Barre]
+1:UWI>[Mohamed Issa Barre]>[Billy Menz]
+1:[Chris Meyer]>[Billy Menz]
+1:[Chris Meyer]
+1:UWI>[Billy Menz]
+1:[Billy Menz]
+1:[Billy Menz]
+1:[Mohamed Issa Barre]>[Chris Meyer]
+1:[Chris Meyer]>UWI>[Billy Menz]
+1:UWI>[Billy Menz]>[Mohamed Issa Barre]
+1:[Mohamed Issa Barre]>UWI>[Billy Menz]
+1:[Mohamed Issa Barre]>UWI>[Chris Meyer]

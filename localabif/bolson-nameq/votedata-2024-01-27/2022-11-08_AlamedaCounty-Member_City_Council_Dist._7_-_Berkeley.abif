@@ -1,0 +1,16 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 783}
+#------ candlines ------
+=[RIGEL ROBINSON]:[RIGEL ROBINSON]
+=Write-in:[Write-in]
+#------- votelines ------
+687:[RIGEL ROBINSON]
+40:[RIGEL ROBINSON]
+21:Write-in
+13:Write-in>[RIGEL ROBINSON]
+8:[RIGEL ROBINSON]
+8:[RIGEL ROBINSON]
+4:[RIGEL ROBINSON]>Write-in
+1:[RIGEL ROBINSON]
+1:Write-in>[RIGEL ROBINSON]

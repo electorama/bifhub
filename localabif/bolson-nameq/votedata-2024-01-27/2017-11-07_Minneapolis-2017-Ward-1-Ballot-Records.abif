@@ -1,0 +1,61 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8734}
+#------ candlines ------
+=[Kevin Reich]:[Kevin Reich]
+=[Jillia Pessenda]:[Jillia Pessenda]
+=[John Hayden]:[John Hayden]
+=UWI:[UWI]
+#------- votelines ------
+1236:[Kevin Reich]
+1116:[Jillia Pessenda]>[Kevin Reich]>[John Hayden]
+1082:[Jillia Pessenda]>[Kevin Reich]
+1052:[Kevin Reich]>[Jillia Pessenda]>[John Hayden]
+936:[Kevin Reich]>[Jillia Pessenda]
+868:[Jillia Pessenda]
+428:[Jillia Pessenda]>[John Hayden]>[Kevin Reich]
+420:[Kevin Reich]>[John Hayden]>[Jillia Pessenda]
+303:[John Hayden]
+260:[Kevin Reich]>[John Hayden]
+221:[Jillia Pessenda]>[John Hayden]
+172:[John Hayden]>[Jillia Pessenda]>[Kevin Reich]
+145:[John Hayden]>[Kevin Reich]>[Jillia Pessenda]
+117:[John Hayden]>[Kevin Reich]
+80:[John Hayden]>[Jillia Pessenda]
+42:[Jillia Pessenda]>[Kevin Reich]>UWI
+30:[Kevin Reich]>[John Hayden]>UWI
+30:[Jillia Pessenda]>UWI
+29:[Kevin Reich]>[Jillia Pessenda]>UWI
+22:[Jillia Pessenda]>[John Hayden]>UWI
+22:[Kevin Reich]>UWI
+12:[Jillia Pessenda]>[Kevin Reich]
+11:[John Hayden]>[Kevin Reich]>UWI
+10:[Kevin Reich]>[John Hayden]
+10:[John Hayden]>[Jillia Pessenda]>UWI
+10:[John Hayden]>UWI
+9:UWI
+8:[Jillia Pessenda]>UWI>[Kevin Reich]
+8:[Kevin Reich]>[Jillia Pessenda]
+5:[Jillia Pessenda]>[John Hayden]
+4:[Jillia Pessenda]>UWI>[John Hayden]
+4:[Kevin Reich]>UWI>[John Hayden]
+3:[Kevin Reich]>UWI>[Jillia Pessenda]
+3:[Jillia Pessenda]
+2:[Kevin Reich]>UWI
+2:UWI>[Jillia Pessenda]>[Kevin Reich]
+2:UWI>[Kevin Reich]>[Jillia Pessenda]
+2:[John Hayden]
+2:UWI>[Jillia Pessenda]
+2:[Jillia Pessenda]
+2:[John Hayden]>[Kevin Reich]
+2:UWI>[John Hayden]>[Kevin Reich]
+1:[Jillia Pessenda]>[John Hayden]
+1:UWI>[Kevin Reich]>[John Hayden]
+1:[Jillia Pessenda]>UWI
+1:UWI
+1:[John Hayden]>UWI
+1:[Kevin Reich]
+1:[Jillia Pessenda]>[Kevin Reich]
+1:[Kevin Reich]>[John Hayden]
+1:UWI>[Kevin Reich]
+1:[Kevin Reich]>[Jillia Pessenda]

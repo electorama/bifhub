@@ -1,0 +1,94 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 9592}
+#------ candlines ------
+=[Ginger Jentzen]:[Ginger Jentzen]
+=[Samantha Pree-Stinson]:[Samantha Pree-Stinson]
+=[Steve Fletcher]:[Steve Fletcher]
+=[Tim Bildsoe]:[Tim Bildsoe]
+=UWI:[UWI]
+#------- votelines ------
+783:[Ginger Jentzen]
+695:[Tim Bildsoe]>[Steve Fletcher]
+624:[Tim Bildsoe]
+574:[Tim Bildsoe]>[Steve Fletcher]>[Samantha Pree-Stinson]
+538:[Ginger Jentzen]>[Samantha Pree-Stinson]>[Steve Fletcher]
+522:[Steve Fletcher]>[Tim Bildsoe]
+422:[Steve Fletcher]>[Tim Bildsoe]>[Samantha Pree-Stinson]
+421:[Ginger Jentzen]>[Steve Fletcher]>[Samantha Pree-Stinson]
+406:[Steve Fletcher]
+376:[Ginger Jentzen]>[Steve Fletcher]>[Tim Bildsoe]
+293:[Ginger Jentzen]>[Samantha Pree-Stinson]
+271:[Steve Fletcher]>[Tim Bildsoe]>[Ginger Jentzen]
+255:[Ginger Jentzen]>[Tim Bildsoe]>[Steve Fletcher]
+243:[Steve Fletcher]>[Samantha Pree-Stinson]>[Ginger Jentzen]
+221:[Ginger Jentzen]>[Steve Fletcher]
+204:[Ginger Jentzen]>[Samantha Pree-Stinson]>[Tim Bildsoe]
+204:[Steve Fletcher]>[Ginger Jentzen]>[Samantha Pree-Stinson]
+201:[Tim Bildsoe]>[Steve Fletcher]>[Ginger Jentzen]
+161:[Samantha Pree-Stinson]>[Steve Fletcher]>[Tim Bildsoe]
+159:[Steve Fletcher]>[Samantha Pree-Stinson]>[Tim Bildsoe]
+156:[Steve Fletcher]>[Ginger Jentzen]>[Tim Bildsoe]
+153:[Samantha Pree-Stinson]>[Ginger Jentzen]>[Steve Fletcher]
+146:[Steve Fletcher]>[Ginger Jentzen]
+145:[Samantha Pree-Stinson]>[Steve Fletcher]>[Ginger Jentzen]
+134:[Samantha Pree-Stinson]
+131:[Tim Bildsoe]>[Samantha Pree-Stinson]>[Steve Fletcher]
+119:[Steve Fletcher]>[Samantha Pree-Stinson]
+111:[Samantha Pree-Stinson]>[Tim Bildsoe]>[Steve Fletcher]
+89:[Tim Bildsoe]>[Ginger Jentzen]>[Steve Fletcher]
+82:[Samantha Pree-Stinson]>[Ginger Jentzen]
+81:[Samantha Pree-Stinson]>[Steve Fletcher]
+77:[Ginger Jentzen]>[Tim Bildsoe]>[Samantha Pree-Stinson]
+57:[Tim Bildsoe]>[Samantha Pree-Stinson]
+56:[Samantha Pree-Stinson]>[Ginger Jentzen]>[Tim Bildsoe]
+56:[Ginger Jentzen]>[Tim Bildsoe]
+46:[Tim Bildsoe]>[Ginger Jentzen]>[Samantha Pree-Stinson]
+44:[Tim Bildsoe]>[Ginger Jentzen]
+38:[Tim Bildsoe]>[Steve Fletcher]>UWI
+36:[Samantha Pree-Stinson]>[Tim Bildsoe]
+32:[Tim Bildsoe]>[Samantha Pree-Stinson]>[Ginger Jentzen]
+30:[Samantha Pree-Stinson]>[Tim Bildsoe]>[Ginger Jentzen]
+29:[Steve Fletcher]>[Tim Bildsoe]>UWI
+28:[Ginger Jentzen]>[Samantha Pree-Stinson]>UWI
+21:UWI
+15:[Ginger Jentzen]>UWI
+10:[Steve Fletcher]>[Samantha Pree-Stinson]>UWI
+7:[Tim Bildsoe]>UWI
+7:[Ginger Jentzen]>[Steve Fletcher]>UWI
+7:[Samantha Pree-Stinson]>[Ginger Jentzen]>UWI
+6:[Steve Fletcher]>[Tim Bildsoe]
+6:[Ginger Jentzen]>[Tim Bildsoe]
+6:[Ginger Jentzen]
+4:[Ginger Jentzen]>UWI>[Samantha Pree-Stinson]
+3:[Samantha Pree-Stinson]>[Steve Fletcher]
+3:[Tim Bildsoe]>[Ginger Jentzen]
+3:[Tim Bildsoe]>[Steve Fletcher]
+3:[Steve Fletcher]>UWI
+3:UWI>[Tim Bildsoe]>[Steve Fletcher]
+3:[Steve Fletcher]>UWI>[Samantha Pree-Stinson]
+3:[Ginger Jentzen]>UWI>[Tim Bildsoe]
+2:[Steve Fletcher]>UWI>[Tim Bildsoe]
+2:[Samantha Pree-Stinson]>[Ginger Jentzen]
+2:[Tim Bildsoe]>[Samantha Pree-Stinson]
+2:[Samantha Pree-Stinson]>UWI
+2:[Tim Bildsoe]>[Ginger Jentzen]>UWI
+2:[Steve Fletcher]
+2:[Samantha Pree-Stinson]>[Steve Fletcher]>UWI
+2:[Ginger Jentzen]>[Samantha Pree-Stinson]
+2:[Steve Fletcher]>[Ginger Jentzen]>UWI
+1:[Steve Fletcher]>[Ginger Jentzen]
+1:[Tim Bildsoe]>[Steve Fletcher]
+1:[Tim Bildsoe]>UWI>[Steve Fletcher]
+1:UWI>[Steve Fletcher]>[Tim Bildsoe]
+1:[Ginger Jentzen]>[Steve Fletcher]
+1:[Tim Bildsoe]>[Samantha Pree-Stinson]>UWI
+1:[Steve Fletcher]>[Samantha Pree-Stinson]
+1:[Ginger Jentzen]
+1:[Steve Fletcher]
+1:[Samantha Pree-Stinson]>[Tim Bildsoe]
+1:UWI>[Tim Bildsoe]
+1:[Tim Bildsoe]
+1:[Samantha Pree-Stinson]>[Steve Fletcher]
+1:[Steve Fletcher]>[Samantha Pree-Stinson]
+1:UWI>[Ginger Jentzen]

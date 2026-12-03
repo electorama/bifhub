@@ -1,0 +1,32 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 2358}
+#------ candlines ------
+=[Arford, Poppy]:[Arford, Poppy]
+=[Perreault, Corinne Ann]:[Perreault, Corinne Ann]
+=[Wilson, Katherine E.]:[Wilson, Katherine E.]
+#------- votelines ------
+346:[Arford, Poppy]>[Perreault, Corinne Ann]>[Wilson, Katherine E.]
+267:[Arford, Poppy]>[Wilson, Katherine E.]>[Perreault, Corinne Ann]
+237:[Perreault, Corinne Ann]>[Arford, Poppy]>[Wilson, Katherine E.]
+230:[Wilson, Katherine E.]>[Perreault, Corinne Ann]>[Arford, Poppy]
+219:[Wilson, Katherine E.]>[Arford, Poppy]>[Perreault, Corinne Ann]
+194:[Perreault, Corinne Ann]>[Wilson, Katherine E.]>[Arford, Poppy]
+186:
+178:[Arford, Poppy]
+139:[Wilson, Katherine E.]
+92:[Perreault, Corinne Ann]
+60:[Arford, Poppy]>[Perreault, Corinne Ann]
+52:[Perreault, Corinne Ann]>[Arford, Poppy]
+46:[Arford, Poppy]>[Wilson, Katherine E.]
+41:[Wilson, Katherine E.]>[Arford, Poppy]
+35:[Perreault, Corinne Ann]>[Wilson, Katherine E.]
+27:[Wilson, Katherine E.]>[Perreault, Corinne Ann]
+2:[Perreault, Corinne Ann]>[Arford, Poppy]
+1:[Perreault, Corinne Ann]
+1:[Arford, Poppy]>[Wilson, Katherine E.]
+1:[Arford, Poppy]>[Perreault, Corinne Ann]
+1:[Perreault, Corinne Ann]
+1:[Wilson, Katherine E.]>[Arford, Poppy]
+1:[Perreault, Corinne Ann]>[Wilson, Katherine E.]
+1:[Perreault, Corinne Ann]>[Wilson, Katherine E.]

@@ -1,0 +1,16 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 266693}
+#------ candlines ------
+=[Walker/Drygas]:[Walker/Drygas]
+=[Pierce/Grunwald]:[Pierce/Grunwald]
+=[Gara/Cook]:[Gara/Cook]
+=[Dunleavy/Dahlstrom]:[Dunleavy/Dahlstrom]
+=Write-in:[Write-in]
+#------- votelines ------
+132473:[Dunleavy/Dahlstrom]
+63810:[Gara/Cook]
+54625:[Walker/Drygas]
+11806:[Pierce/Grunwald]
+3197:
+782:Write-in

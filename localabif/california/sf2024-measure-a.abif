@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 409515}
+{emptyballotcount: 32107}
+{contestid: 39}
+{ballot_type: "choose_one"}
+{title: "MEASURE A (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=BONDS_YES:[BONDS - YES]
+=BONDS_NO:[BONDS - NO]
+#------- votelines ------
+282723:BONDS_YES
+94150:BONDS_NO
+32107:
+535:BONDS_YES=BONDS_NO

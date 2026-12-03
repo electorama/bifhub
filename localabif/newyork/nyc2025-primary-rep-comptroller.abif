@@ -1,0 +1,41 @@
+#------- metadata -------
+{ballotcount: 1114433}
+{title: "NYC 2025 Democratic Primary - REP Comptroller"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary REP Comptroller"}
+{emptyballotcount: 1083893}
+#------ candlines ------
+=DM254170:[Danniel Maio]
+=PK254631:[Peter Kefalas]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+8863:PK254631
+8268:PK254631>DM254170
+4920:DM254170
+4419:DM254170>PK254631
+1153:CANDWrite-in
+665:PK254631>DM254170>CANDWrite-in
+469:PK254631
+340:DM254170
+293:CANDWrite-in>DM254170>PK254631
+276:DM254170>PK254631>CANDWrite-in
+187:CANDWrite-in>PK254631>DM254170
+103:PK254631>CANDWrite-in>DM254170
+88:CANDWrite-in
+82:PK254631>CANDWrite-in
+61:DM254170>CANDWrite-in>PK254631
+56:DM254170>CANDWrite-in
+49:DM254170>PK254631
+44:PK254631>DM254170
+43:PK254631
+39:CANDWrite-in>DM254170
+36:CANDWrite-in>PK254631
+31:DM254170
+18:PK254631>DM254170
+13:CANDWrite-in
+13:DM254170>PK254631
+4:PK254631>CANDWrite-in
+2:PK254631>CANDWrite-in
+2:CANDWrite-in>DM254170
+1:DM254170>CANDWrite-in
+1:DM254170>CANDWrite-in
+1:CANDWrite-in>PK254631

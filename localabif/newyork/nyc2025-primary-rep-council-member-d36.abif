@@ -1,0 +1,36 @@
+#------- metadata -------
+{ballotcount: 396591}
+{title: "NYC 2025 Democratic Primary - REP Council Member District 36 (District 36)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary REP Council Member District 36"}
+{emptyballotcount: 366134}
+#------ candlines ------
+=CAO254313:[Chi Ajani Osse]
+=RS255787:[Reginald Swiney]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+16874:CAO254313
+6554:CAO254313>RS255787
+3804:RS255787
+2268:RS255787>CAO254313
+192:CANDWrite-in
+166:RS255787
+135:CAO254313
+108:CAO254313>RS255787>CANDWrite-in
+69:RS255787>CAO254313>CANDWrite-in
+52:CAO254313>CANDWrite-in
+39:CAO254313>CANDWrite-in>RS255787
+30:RS255787>CAO254313
+27:CAO254313>RS255787
+24:RS255787
+21:CAO254313
+16:CANDWrite-in>CAO254313>RS255787
+14:RS255787>CANDWrite-in
+14:RS255787>CANDWrite-in>CAO254313
+13:CANDWrite-in>RS255787
+11:CANDWrite-in>CAO254313
+6:RS255787>CAO254313
+6:CAO254313>CANDWrite-in
+5:CANDWrite-in>RS255787>CAO254313
+4:CAO254313>RS255787
+3:RS255787>CANDWrite-in
+2:CANDWrite-in>CAO254313

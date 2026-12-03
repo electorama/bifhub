@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 409893}
+{emptyballotcount: 27536}
+{contestid: 34}
+{ballot_type: "choose_one"}
+{title: "PROPOSITION 32 (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+271110:YES
+110754:NO
+27536:
+493:YES=NO

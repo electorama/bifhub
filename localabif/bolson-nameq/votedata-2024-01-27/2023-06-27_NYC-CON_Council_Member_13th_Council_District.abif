@@ -1,0 +1,29 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 112}
+#------ candlines ------
+=[George Havranek]:[George Havranek]
+=[Hasime Samantha Zherka]:[Hasime Samantha Zherka]
+=[Kristy Marmorato]:[Kristy Marmorato]
+#------- votelines ------
+19:[Kristy Marmorato]>[George Havranek]>[Hasime Samantha Zherka]
+18:[Kristy Marmorato]
+12:[Kristy Marmorato]>[Hasime Samantha Zherka]>[George Havranek]
+9:[George Havranek]>[Hasime Samantha Zherka]>[Kristy Marmorato]
+8:[George Havranek]
+7:[George Havranek]>[Kristy Marmorato]>[Hasime Samantha Zherka]
+5:[Hasime Samantha Zherka]>[Kristy Marmorato]>[George Havranek]
+5:[George Havranek]>[Kristy Marmorato]
+4:[Hasime Samantha Zherka]>[George Havranek]
+4:[George Havranek]>[Hasime Samantha Zherka]
+4:[Hasime Samantha Zherka]>[George Havranek]>[Kristy Marmorato]
+3:[Kristy Marmorato]>[Hasime Samantha Zherka]>[George Havranek]
+2:[George Havranek]>[Kristy Marmorato]
+2:[Kristy Marmorato]
+2:[Hasime Samantha Zherka]>[Kristy Marmorato]
+2:[Kristy Marmorato]>[Hasime Samantha Zherka]
+2:[Kristy Marmorato]>[George Havranek]
+1:[George Havranek]
+1:[Kristy Marmorato]
+1:[George Havranek]>[Kristy Marmorato]>[Hasime Samantha Zherka]
+1:[Hasime Samantha Zherka]

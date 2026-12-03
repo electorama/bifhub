@@ -1,0 +1,64 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 21990}
+#------ candlines ------
+=[Steffanie Musich]:[Steffanie Musich]
+=[Charles Rodgers]:[Charles Rodgers]
+=[Justin Cermak]:[Justin Cermak]
+=UWI:[UWI]
+#------- votelines ------
+7975:[Steffanie Musich]
+2782:[Charles Rodgers]
+1842:[Steffanie Musich]>[Charles Rodgers]
+1484:[Steffanie Musich]>[Justin Cermak]>[Charles Rodgers]
+1432:[Steffanie Musich]>[Charles Rodgers]>[Justin Cermak]
+1163:[Charles Rodgers]>[Steffanie Musich]
+1108:[Justin Cermak]
+716:[Charles Rodgers]>[Steffanie Musich]>[Justin Cermak]
+611:[Justin Cermak]>[Steffanie Musich]>[Charles Rodgers]
+582:[Charles Rodgers]>[Justin Cermak]>[Steffanie Musich]
+529:[Charles Rodgers]>[Justin Cermak]
+462:[Steffanie Musich]>[Justin Cermak]
+384:[Justin Cermak]>[Charles Rodgers]>[Steffanie Musich]
+280:[Justin Cermak]>[Steffanie Musich]
+244:[Justin Cermak]>[Charles Rodgers]
+89:UWI
+54:[Steffanie Musich]>UWI
+42:[Charles Rodgers]>[Justin Cermak]>UWI
+30:[Steffanie Musich]>[Charles Rodgers]>UWI
+29:[Charles Rodgers]>[Steffanie Musich]>UWI
+20:[Charles Rodgers]>UWI
+13:[Steffanie Musich]>[Charles Rodgers]
+13:[Steffanie Musich]>[Justin Cermak]>UWI
+12:[Justin Cermak]>[Charles Rodgers]>UWI
+12:[Charles Rodgers]>[Steffanie Musich]
+9:[Steffanie Musich]>[Justin Cermak]
+8:[Justin Cermak]>[Steffanie Musich]>UWI
+8:[Justin Cermak]>UWI
+6:[Steffanie Musich]
+6:[Justin Cermak]>[Steffanie Musich]
+4:UWI>[Steffanie Musich]>[Charles Rodgers]
+4:[Steffanie Musich]>UWI>[Charles Rodgers]
+4:[Charles Rodgers]>[Justin Cermak]
+3:[Justin Cermak]>[Charles Rodgers]
+3:[Steffanie Musich]
+3:[Charles Rodgers]>UWI>[Justin Cermak]
+2:UWI>[Steffanie Musich]
+2:UWI>[Justin Cermak]>[Charles Rodgers]
+2:[Charles Rodgers]>UWI>[Steffanie Musich]
+2:[Justin Cermak]
+2:[Steffanie Musich]>[Justin Cermak]
+1:[Justin Cermak]>[Charles Rodgers]
+1:[Justin Cermak]>UWI>[Steffanie Musich]
+1:UWI>[Charles Rodgers]
+1:[Charles Rodgers]
+1:UWI>[Charles Rodgers]
+1:UWI>[Steffanie Musich]
+1:UWI>[Charles Rodgers]>[Steffanie Musich]
+1:UWI>[Charles Rodgers]>[Justin Cermak]
+1:[Steffanie Musich]>UWI
+1:UWI>[Justin Cermak]
+1:[Steffanie Musich]>[Charles Rodgers]
+1:UWI>[Justin Cermak]>[Steffanie Musich]
+1:UWI>[Steffanie Musich]>[Justin Cermak]
+1:[Charles Rodgers]

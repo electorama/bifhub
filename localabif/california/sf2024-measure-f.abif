@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 409515}
+{emptyballotcount: 47660}
+{contestid: 44}
+{ballot_type: "choose_one"}
+{title: "MEASURE F (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+197459:NO
+163648:YES
+47660:
+748:YES=NO

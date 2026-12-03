@@ -1,0 +1,81 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 4216}
+#------ candlines ------
+=[Jeremiah Ellison]:[Jeremiah Ellison]
+=[Raeisha (RA) Williams]:[Raeisha (RA) Williams]
+=[Cathy Spann]:[Cathy Spann]
+=[Blong Yang]:[Blong Yang]
+=UWI:[UWI]
+#------- votelines ------
+609:[Blong Yang]
+416:[Jeremiah Ellison]
+301:[Jeremiah Ellison]>[Raeisha (RA) Williams]>[Blong Yang]
+275:[Jeremiah Ellison]>[Raeisha (RA) Williams]>[Cathy Spann]
+267:[Jeremiah Ellison]>[Blong Yang]>[Raeisha (RA) Williams]
+234:[Blong Yang]>[Jeremiah Ellison]>[Raeisha (RA) Williams]
+191:[Jeremiah Ellison]>[Blong Yang]
+172:[Jeremiah Ellison]>[Raeisha (RA) Williams]
+172:[Blong Yang]>[Jeremiah Ellison]
+156:[Blong Yang]>[Jeremiah Ellison]>[Cathy Spann]
+121:[Jeremiah Ellison]>[Blong Yang]>[Cathy Spann]
+116:[Jeremiah Ellison]>[Cathy Spann]>[Raeisha (RA) Williams]
+101:[Blong Yang]>[Raeisha (RA) Williams]>[Jeremiah Ellison]
+94:[Raeisha (RA) Williams]>[Jeremiah Ellison]>[Blong Yang]
+86:[Raeisha (RA) Williams]
+77:[Blong Yang]>[Cathy Spann]>[Raeisha (RA) Williams]
+76:[Blong Yang]>[Cathy Spann]>[Jeremiah Ellison]
+71:[Raeisha (RA) Williams]>[Jeremiah Ellison]>[Cathy Spann]
+64:[Blong Yang]>[Raeisha (RA) Williams]>[Cathy Spann]
+58:[Raeisha (RA) Williams]>[Blong Yang]>[Jeremiah Ellison]
+54:[Blong Yang]>[Cathy Spann]
+51:[Jeremiah Ellison]>[Cathy Spann]>[Blong Yang]
+47:[Raeisha (RA) Williams]>[Jeremiah Ellison]
+32:[Jeremiah Ellison]>[Cathy Spann]
+31:[Blong Yang]>[Raeisha (RA) Williams]
+31:[Raeisha (RA) Williams]>[Cathy Spann]>[Jeremiah Ellison]
+30:[Cathy Spann]
+25:[Cathy Spann]>[Jeremiah Ellison]>[Raeisha (RA) Williams]
+21:[Cathy Spann]>[Raeisha (RA) Williams]>[Jeremiah Ellison]
+20:[Cathy Spann]>[Jeremiah Ellison]>[Blong Yang]
+20:[Cathy Spann]>[Blong Yang]>[Jeremiah Ellison]
+17:[Raeisha (RA) Williams]>[Blong Yang]>[Cathy Spann]
+14:[Raeisha (RA) Williams]>[Cathy Spann]>[Blong Yang]
+11:[Cathy Spann]>[Blong Yang]
+11:[Raeisha (RA) Williams]>[Blong Yang]
+10:[Jeremiah Ellison]>[Raeisha (RA) Williams]
+9:[Jeremiah Ellison]>[Raeisha (RA) Williams]>UWI
+9:[Cathy Spann]>[Raeisha (RA) Williams]>[Blong Yang]
+8:[Blong Yang]>[Jeremiah Ellison]
+8:[Cathy Spann]>[Blong Yang]>[Raeisha (RA) Williams]
+7:[Blong Yang]>UWI
+7:[Jeremiah Ellison]>[Blong Yang]>UWI
+7:[Cathy Spann]>[Jeremiah Ellison]
+7:UWI
+6:[Blong Yang]
+6:[Blong Yang]>[Jeremiah Ellison]>UWI
+6:[Raeisha (RA) Williams]>[Cathy Spann]
+6:[Jeremiah Ellison]>UWI
+5:[Blong Yang]>[Cathy Spann]>UWI
+5:[Blong Yang]
+4:[Raeisha (RA) Williams]>[Jeremiah Ellison]>UWI
+4:[Jeremiah Ellison]
+4:[Raeisha (RA) Williams]>[Jeremiah Ellison]
+3:[Jeremiah Ellison]>[Cathy Spann]>UWI
+3:[Blong Yang]>[Raeisha (RA) Williams]>UWI
+2:[Cathy Spann]>[Blong Yang]
+2:[Cathy Spann]>[Blong Yang]>UWI
+2:[Jeremiah Ellison]>[Cathy Spann]
+2:[Jeremiah Ellison]>[Blong Yang]
+1:[Jeremiah Ellison]>[Raeisha (RA) Williams]
+1:[Jeremiah Ellison]
+1:[Raeisha (RA) Williams]
+1:[Blong Yang]>UWI>[Jeremiah Ellison]
+1:[Blong Yang]>[Cathy Spann]
+1:[Cathy Spann]>UWI
+1:UWI>[Jeremiah Ellison]>[Raeisha (RA) Williams]
+1:[Cathy Spann]>[Raeisha (RA) Williams]
+1:[Cathy Spann]>[Jeremiah Ellison]
+1:[Cathy Spann]>[Raeisha (RA) Williams]
+1:[Raeisha (RA) Williams]
+1:[Blong Yang]>[Jeremiah Ellison]

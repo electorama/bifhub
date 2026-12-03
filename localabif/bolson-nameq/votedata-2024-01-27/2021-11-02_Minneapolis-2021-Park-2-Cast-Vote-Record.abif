@@ -1,0 +1,60 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 10811}
+#------ candlines ------
+=[Becka Thompson]:[Becka Thompson]
+=[Mike Shelton]:[Mike Shelton]
+=[Eric Moran]:[Eric Moran]
+=UWI:[UWI]
+#------- votelines ------
+2017:[Becka Thompson]
+1417:[Mike Shelton]
+1318:[Eric Moran]
+1016:[Becka Thompson]>[Eric Moran]>[Mike Shelton]
+926:[Becka Thompson]>[Mike Shelton]>[Eric Moran]
+667:[Mike Shelton]>[Eric Moran]>[Becka Thompson]
+637:[Mike Shelton]>[Becka Thompson]>[Eric Moran]
+563:[Eric Moran]>[Becka Thompson]>[Mike Shelton]
+469:[Eric Moran]>[Mike Shelton]
+431:[Eric Moran]>[Mike Shelton]>[Becka Thompson]
+267:[Becka Thompson]>[Mike Shelton]
+224:[Mike Shelton]>[Eric Moran]
+222:[Eric Moran]>[Becka Thompson]
+215:[Mike Shelton]>[Becka Thompson]
+207:[Becka Thompson]>[Eric Moran]
+64:UWI
+15:[Eric Moran]>[Mike Shelton]>UWI
+14:[Becka Thompson]>UWI
+10:[Mike Shelton]>UWI
+9:[Mike Shelton]>[Becka Thompson]
+8:[Eric Moran]>UWI
+8:[Mike Shelton]
+8:[Becka Thompson]>[Mike Shelton]
+7:[Mike Shelton]>[Eric Moran]>UWI
+7:[Mike Shelton]>[Becka Thompson]>UWI
+5:[Mike Shelton]>[Eric Moran]
+5:[Becka Thompson]>[Eric Moran]
+5:[Eric Moran]>[Mike Shelton]
+5:[Becka Thompson]>[Eric Moran]>UWI
+5:[Eric Moran]>[Becka Thompson]
+4:[Eric Moran]
+4:[Becka Thompson]>[Mike Shelton]>UWI
+4:[Becka Thompson]
+4:[Becka Thompson]
+3:[Eric Moran]>[Becka Thompson]>UWI
+2:UWI>[Becka Thompson]
+2:[Mike Shelton]>[Eric Moran]
+2:UWI>[Becka Thompson]>[Mike Shelton]
+2:UWI>[Becka Thompson]
+2:[Mike Shelton]
+1:UWI>[Eric Moran]>[Mike Shelton]
+1:[Becka Thompson]>UWI>[Mike Shelton]
+1:[Eric Moran]>[Mike Shelton]
+1:[Becka Thompson]>[Mike Shelton]
+1:[Eric Moran]>[Becka Thompson]
+1:[Eric Moran]>UWI>[Mike Shelton]
+1:[Mike Shelton]>UWI
+1:[Mike Shelton]>UWI>[Becka Thompson]
+1:UWI
+1:UWI>[Mike Shelton]>[Eric Moran]
+1:[Eric Moran]>UWI>[Becka Thompson]

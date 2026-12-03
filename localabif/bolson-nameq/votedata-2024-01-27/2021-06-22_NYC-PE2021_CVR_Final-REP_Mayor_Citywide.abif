@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 58790}
+#------ candlines ------
+=[Curtis A. Sliwa]:[Curtis A. Sliwa]
+=[Fernando Mateo]:[Fernando Mateo]
+#------- votelines ------
+19258:[Curtis A. Sliwa]
+18556:[Curtis A. Sliwa]>[Fernando Mateo]
+8427:[Fernando Mateo]>[Curtis A. Sliwa]
+7009:[Fernando Mateo]
+1789:[Curtis A. Sliwa]
+761:[Curtis A. Sliwa]>[Fernando Mateo]
+653:[Curtis A. Sliwa]>[Fernando Mateo]
+652:[Fernando Mateo]>[Curtis A. Sliwa]
+629:[Fernando Mateo]
+449:[Curtis A. Sliwa]
+348:[Fernando Mateo]>[Curtis A. Sliwa]
+259:[Fernando Mateo]

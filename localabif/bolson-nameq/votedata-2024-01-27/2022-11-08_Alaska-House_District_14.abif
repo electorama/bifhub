@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6155}
+#------ candlines ------
+=[Galvin, Alyse S.]:[Galvin, Alyse S.]
+=[Danger, Nicholas]:[Danger, Nicholas]
+=Write-in:[Write-in]
+#------- votelines ------
+3803:[Galvin, Alyse S.]
+1854:[Danger, Nicholas]
+470:
+28:Write-in

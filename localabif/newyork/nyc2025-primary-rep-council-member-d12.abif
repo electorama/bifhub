@@ -1,0 +1,38 @@
+#------- metadata -------
+{ballotcount: 117938}
+{title: "NYC 2025 Democratic Primary - REP Council Member District 12 (District 12)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary REP Council Member District 12"}
+{emptyballotcount: 99801}
+#------ candlines ------
+=AK254301:[Andy King]
+=KCR254489:[Kevin C. Riley]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+9283:KCR254489
+3957:KCR254489>AK254301
+2678:AK254301
+1501:AK254301>KCR254489
+221:KCR254489
+86:KCR254489>AK254301>CANDWrite-in
+80:CANDWrite-in
+74:AK254301
+44:AK254301>KCR254489>CANDWrite-in
+43:KCR254489
+28:KCR254489>CANDWrite-in>AK254301
+23:KCR254489>AK254301
+19:AK254301>KCR254489
+16:KCR254489>CANDWrite-in
+14:AK254301
+12:AK254301>CANDWrite-in
+10:CANDWrite-in>KCR254489>AK254301
+10:CANDWrite-in>KCR254489
+10:CANDWrite-in>AK254301
+8:AK254301>CANDWrite-in>KCR254489
+4:CANDWrite-in
+4:CANDWrite-in>AK254301>KCR254489
+4:KCR254489>AK254301
+3:AK254301>KCR254489
+2:KCR254489>CANDWrite-in
+1:AK254301>CANDWrite-in
+1:KCR254489>CANDWrite-in
+1:CANDWrite-in>KCR254489

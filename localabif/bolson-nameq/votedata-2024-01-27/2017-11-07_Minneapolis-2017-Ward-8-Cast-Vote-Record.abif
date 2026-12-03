@@ -1,0 +1,88 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7898}
+#------ candlines ------
+=[Andrea Jenkins]:[Andrea Jenkins]
+=[Terry White]:[Terry White]
+=[April Kane]:[April Kane]
+=[David Holsinger]:[David Holsinger]
+=UWI:[UWI]
+#------- votelines ------
+1767:[Andrea Jenkins]
+1098:[Andrea Jenkins]>[April Kane]>[Terry White]
+828:[Andrea Jenkins]>[April Kane]
+792:[Andrea Jenkins]>[Terry White]>[April Kane]
+782:[Andrea Jenkins]>[Terry White]
+267:[Terry White]>[Andrea Jenkins]>[April Kane]
+249:[April Kane]>[Andrea Jenkins]>[Terry White]
+202:[April Kane]>[Andrea Jenkins]
+192:[Terry White]>[Andrea Jenkins]
+192:[Andrea Jenkins]>[April Kane]>[David Holsinger]
+191:[Terry White]
+131:[David Holsinger]
+122:[Andrea Jenkins]>[Terry White]>[David Holsinger]
+98:[April Kane]
+96:[Terry White]>[April Kane]>[Andrea Jenkins]
+67:[April Kane]>[Andrea Jenkins]>[David Holsinger]
+60:[Terry White]>[David Holsinger]>[April Kane]
+51:[David Holsinger]>[Terry White]
+47:[Terry White]>[April Kane]>[David Holsinger]
+42:[Terry White]>[Andrea Jenkins]>[David Holsinger]
+39:[Terry White]>[David Holsinger]
+38:[David Holsinger]>[Terry White]>[Andrea Jenkins]
+38:[David Holsinger]>[Terry White]>[April Kane]
+35:[Andrea Jenkins]>[David Holsinger]>[Terry White]
+33:[Terry White]>[April Kane]
+31:[Andrea Jenkins]>[David Holsinger]>[April Kane]
+27:[David Holsinger]>[Andrea Jenkins]>[April Kane]
+27:[Andrea Jenkins]>[April Kane]>UWI
+27:[April Kane]>[Terry White]>[Andrea Jenkins]
+26:[Andrea Jenkins]>[David Holsinger]
+26:[Andrea Jenkins]>UWI
+24:[Terry White]>[David Holsinger]>[Andrea Jenkins]
+23:[David Holsinger]>[April Kane]>[Andrea Jenkins]
+18:[David Holsinger]>[Andrea Jenkins]>[Terry White]
+17:[David Holsinger]>[Andrea Jenkins]
+15:[April Kane]>[Terry White]>[David Holsinger]
+15:[Andrea Jenkins]>[Terry White]>UWI
+12:UWI
+12:[David Holsinger]>[April Kane]
+12:[David Holsinger]>UWI
+12:[April Kane]>[Andrea Jenkins]>UWI
+11:[April Kane]>[David Holsinger]>[Terry White]
+9:[David Holsinger]>[April Kane]>[Terry White]
+8:[Andrea Jenkins]>[April Kane]
+8:[Andrea Jenkins]>[Terry White]
+8:[April Kane]>[David Holsinger]>[Andrea Jenkins]
+6:[April Kane]>[David Holsinger]
+6:[Terry White]>[Andrea Jenkins]>UWI
+6:[David Holsinger]>[Terry White]>UWI
+5:[April Kane]>[Terry White]
+5:[April Kane]>[Andrea Jenkins]
+5:[Terry White]>[Andrea Jenkins]
+3:[April Kane]
+3:[April Kane]>[Terry White]>UWI
+3:[Andrea Jenkins]
+2:[April Kane]
+2:[David Holsinger]>[April Kane]>UWI
+2:[Terry White]>[David Holsinger]>UWI
+2:[Terry White]
+2:UWI>[Andrea Jenkins]
+2:[David Holsinger]
+2:[Andrea Jenkins]>UWI>[Terry White]
+2:[Andrea Jenkins]>UWI>[April Kane]
+1:UWI>[Terry White]>[Andrea Jenkins]
+1:[Terry White]>[April Kane]>UWI
+1:[Andrea Jenkins]
+1:[David Holsinger]>[Andrea Jenkins]>UWI
+1:[Terry White]>UWI
+1:[April Kane]>UWI>[Andrea Jenkins]
+1:UWI>[David Holsinger]
+1:[David Holsinger]>[Andrea Jenkins]
+1:[David Holsinger]>[Andrea Jenkins]
+1:[April Kane]>[Terry White]
+1:UWI>[David Holsinger]
+1:[Andrea Jenkins]>[David Holsinger]
+1:[Terry White]>UWI>[Andrea Jenkins]
+1:[David Holsinger]>[April Kane]
+1:[April Kane]>[David Holsinger]

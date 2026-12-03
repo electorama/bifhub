@@ -1,0 +1,36 @@
+#------- metadata -------
+{ballotcount: 117938}
+{title: "NYC 2025 Democratic Primary - DEM Council Member District 16 (District 16)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Council Member District 16"}
+{emptyballotcount: 107715}
+#------ candlines ------
+=AVS254700:[Althea V. Stevens]
+=STJ258629:[Shakur T. Joseph]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+4838:AVS254700
+2212:AVS254700>STJ258629
+1741:STJ258629
+1004:STJ258629>AVS254700
+87:AVS254700
+76:CANDWrite-in
+51:AVS254700>STJ258629>CANDWrite-in
+48:STJ258629>AVS254700>CANDWrite-in
+46:STJ258629
+16:AVS254700>CANDWrite-in>STJ258629
+16:AVS254700
+15:CANDWrite-in>AVS254700>STJ258629
+12:AVS254700>STJ258629
+10:AVS254700>CANDWrite-in
+10:STJ258629
+8:CANDWrite-in>STJ258629>AVS254700
+8:STJ258629>AVS254700
+8:STJ258629>CANDWrite-in>AVS254700
+6:STJ258629>CANDWrite-in
+3:CANDWrite-in>AVS254700
+2:CANDWrite-in>STJ258629
+2:STJ258629>AVS254700
+1:AVS254700>STJ258629
+1:AVS254700>CANDWrite-in
+1:AVS254700>CANDWrite-in
+1:CANDWrite-in>AVS254700

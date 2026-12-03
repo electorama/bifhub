@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 825}
+#------ candlines ------
+=[Vito LaBella]:[Vito LaBella]
+=[Ying Tan]:[Ying Tan]
+#------- votelines ------
+255:[Ying Tan]
+213:[Vito LaBella]
+138:[Vito LaBella]>[Ying Tan]
+133:[Ying Tan]>[Vito LaBella]
+28:[Ying Tan]
+26:[Vito LaBella]
+13:[Vito LaBella]>[Ying Tan]
+5:[Ying Tan]>[Vito LaBella]
+4:[Vito LaBella]
+4:[Ying Tan]>[Vito LaBella]
+4:[Ying Tan]
+2:[Vito LaBella]>[Ying Tan]

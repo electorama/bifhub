@@ -1,0 +1,24 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 3281}
+#------ candlines ------
+=[KATE HARRISON]:[KATE HARRISON]
+=Write-in:[Write-in]
+#------- votelines ------
+3018:[KATE HARRISON]
+58:Write-in
+57:[KATE HARRISON]
+51:[KATE HARRISON]
+26:[KATE HARRISON]>Write-in
+24:Write-in>[KATE HARRISON]
+20:[KATE HARRISON]
+9:Write-in>[KATE HARRISON]
+6:[KATE HARRISON]
+3:[KATE HARRISON]>Write-in
+2:[KATE HARRISON]=Write-in
+2:Write-in>[KATE HARRISON]
+1:[KATE HARRISON]>Write-in
+1:Write-in
+1:[KATE HARRISON]>Write-in
+1:Write-in>[KATE HARRISON]
+1:[KATE HARRISON]=Write-in

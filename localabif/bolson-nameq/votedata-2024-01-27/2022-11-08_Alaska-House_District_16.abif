@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8068}
+#------ candlines ------
+=[Armstrong, Jennifer "Jennie"]:[Armstrong, Jennifer "Jennie"]
+=[Vazquez, Liz]:[Vazquez, Liz]
+=Write-in:[Write-in]
+#------- votelines ------
+4237:[Armstrong, Jennifer "Jennie"]
+3432:[Vazquez, Liz]
+375:
+24:Write-in

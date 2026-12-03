@@ -1,0 +1,26 @@
+#------- metadata -------
+{ballotcount: 410105}
+{emptyballotcount: 104415}
+{contestid: 20}
+{ballot_type: "ranked"}
+{title: "TREASURER (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=JOS_CISNEROS:[JOSÉ CISNEROS]
+=Write_in:[Write-in]
+#------- votelines ------
+295834:JOS_CISNEROS
+104415:
+4179:JOS_CISNEROS
+1551:JOS_CISNEROS
+1176:Write_in
+1080:JOS_CISNEROS>Write_in
+450:JOS_CISNEROS>Write_in
+322:Write_in>JOS_CISNEROS
+314:Write_in>JOS_CISNEROS
+236:Write_in
+221:Write_in
+157:JOS_CISNEROS=Write_in
+78:JOS_CISNEROS>Write_in
+44:Write_in>JOS_CISNEROS
+33:JOS_CISNEROS=Write_in
+15:JOS_CISNEROS=Write_in

@@ -1,0 +1,97 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 24522}
+#------ candlines ------
+=[Bob Fine]:[Bob Fine]
+=[Cathy Abene]:[Cathy Abene]
+=[Risa Hustad]:[Risa Hustad]
+=[Barb Schlaefer]:[Barb Schlaefer]
+=UWI:[UWI]
+#------- votelines ------
+3141:[Bob Fine]
+2459:[Risa Hustad]
+1992:[Cathy Abene]
+1682:[Barb Schlaefer]
+1640:[Risa Hustad]>[Cathy Abene]>[Barb Schlaefer]
+741:[Cathy Abene]>[Barb Schlaefer]
+720:[Barb Schlaefer]>[Cathy Abene]
+675:[Cathy Abene]>[Barb Schlaefer]>[Bob Fine]
+668:[Cathy Abene]>[Barb Schlaefer]>[Risa Hustad]
+639:[Risa Hustad]>[Cathy Abene]
+573:[Cathy Abene]>[Bob Fine]
+553:[Cathy Abene]>[Risa Hustad]>[Barb Schlaefer]
+552:[Bob Fine]>[Barb Schlaefer]>[Cathy Abene]
+552:[Barb Schlaefer]>[Bob Fine]
+541:[Risa Hustad]>[Barb Schlaefer]>[Cathy Abene]
+512:[Bob Fine]>[Cathy Abene]>[Barb Schlaefer]
+487:[Bob Fine]>[Barb Schlaefer]
+482:[Barb Schlaefer]>[Cathy Abene]>[Risa Hustad]
+468:[Barb Schlaefer]>[Cathy Abene]>[Bob Fine]
+467:[Cathy Abene]>[Bob Fine]>[Barb Schlaefer]
+437:[Barb Schlaefer]>[Bob Fine]>[Cathy Abene]
+412:[Barb Schlaefer]>[Risa Hustad]>[Cathy Abene]
+348:[Bob Fine]>[Cathy Abene]
+318:[Cathy Abene]>[Risa Hustad]
+299:[Bob Fine]>[Barb Schlaefer]>[Risa Hustad]
+293:[Risa Hustad]>[Barb Schlaefer]
+252:[Risa Hustad]>[Cathy Abene]>[Bob Fine]
+241:[Bob Fine]>[Cathy Abene]>[Risa Hustad]
+221:[Bob Fine]>[Risa Hustad]>[Cathy Abene]
+207:[Cathy Abene]>[Bob Fine]>[Risa Hustad]
+204:[Bob Fine]>[Risa Hustad]>[Barb Schlaefer]
+203:[Cathy Abene]>[Risa Hustad]>[Bob Fine]
+198:[Risa Hustad]>[Bob Fine]
+194:[Barb Schlaefer]>[Bob Fine]>[Risa Hustad]
+186:[Risa Hustad]>[Barb Schlaefer]>[Bob Fine]
+167:[Risa Hustad]>[Bob Fine]>[Cathy Abene]
+150:[Bob Fine]>[Risa Hustad]
+141:[Barb Schlaefer]>[Risa Hustad]
+141:[Risa Hustad]>[Bob Fine]>[Barb Schlaefer]
+119:[Barb Schlaefer]>[Risa Hustad]>[Bob Fine]
+56:UWI
+23:[Bob Fine]>UWI
+21:[Risa Hustad]>UWI
+11:[Cathy Abene]>[Barb Schlaefer]>UWI
+9:[Cathy Abene]>[Bob Fine]>UWI
+7:[Bob Fine]
+7:[Bob Fine]>[Barb Schlaefer]>UWI
+7:[Cathy Abene]>UWI
+6:[Cathy Abene]>[Risa Hustad]
+6:[Barb Schlaefer]>[Bob Fine]
+6:[Risa Hustad]>[Cathy Abene]>UWI
+6:[Barb Schlaefer]>UWI
+5:[Barb Schlaefer]>[Cathy Abene]
+5:[Bob Fine]>[Barb Schlaefer]
+4:[Risa Hustad]>[Cathy Abene]
+4:[Risa Hustad]
+4:[Bob Fine]>[Risa Hustad]>UWI
+4:[Cathy Abene]>[Bob Fine]
+4:[Bob Fine]>[Cathy Abene]>UWI
+4:[Barb Schlaefer]>[Cathy Abene]>UWI
+4:[Barb Schlaefer]>[Bob Fine]>UWI
+3:[Cathy Abene]
+3:[Barb Schlaefer]>[Risa Hustad]
+3:[Risa Hustad]
+3:[Barb Schlaefer]
+3:[Cathy Abene]>[Barb Schlaefer]
+3:[Risa Hustad]>[Bob Fine]
+2:[Cathy Abene]
+2:[Bob Fine]>[Cathy Abene]
+2:[Barb Schlaefer]
+2:[Barb Schlaefer]>[Risa Hustad]>UWI
+2:[Cathy Abene]>[Risa Hustad]>UWI
+2:UWI>[Risa Hustad]
+1:[Bob Fine]>[Risa Hustad]
+1:[Barb Schlaefer]>[Cathy Abene]
+1:[Cathy Abene]>UWI>[Barb Schlaefer]
+1:[Barb Schlaefer]>[Bob Fine]
+1:[Risa Hustad]>[Barb Schlaefer]
+1:UWI>[Bob Fine]
+1:[Bob Fine]>[Cathy Abene]
+1:[Risa Hustad]>[Barb Schlaefer]
+1:UWI>[Cathy Abene]
+1:UWI>[Bob Fine]>[Risa Hustad]
+1:[Bob Fine]>UWI>[Cathy Abene]
+1:[Risa Hustad]>UWI>[Cathy Abene]
+1:[Bob Fine]
+1:UWI>[Bob Fine]>[Cathy Abene]

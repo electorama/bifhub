@@ -1,0 +1,13 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 9803}
+#------ candlines ------
+=[Bennett, John D.]:[Bennett, John D.]
+=[Myers, Robert H. Jr.]:[Myers, Robert H. Jr.]
+=[Serkov, Arthur P.]:[Serkov, Arthur P.]
+#------- votelines ------
+5506:[Myers, Robert H. Jr.]
+2711:[Bennett, John D.]
+1046:
+539:[Serkov, Arthur P.]
+1:[Myers, Robert H. Jr.]=[Bennett, John D.]=[Serkov, Arthur P.]

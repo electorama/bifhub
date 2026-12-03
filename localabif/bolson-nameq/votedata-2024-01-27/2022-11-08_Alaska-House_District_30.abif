@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8135}
+#------ candlines ------
+=[Holmes, Doyle E.]:[Holmes, Doyle E.]
+=[Mindiola, L. Joy]:[Mindiola, L. Joy]
+=[McCabe, Kevin J.]:[McCabe, Kevin J.]
+=Write-in:[Write-in]
+#------- votelines ------
+3391:[McCabe, Kevin J.]
+2595:[Holmes, Doyle E.]
+1506:[Mindiola, L. Joy]
+597:
+46:Write-in

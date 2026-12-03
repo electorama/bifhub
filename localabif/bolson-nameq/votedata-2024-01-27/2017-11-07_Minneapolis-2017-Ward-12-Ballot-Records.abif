@@ -1,0 +1,47 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 10184}
+#------ candlines ------
+=[Andrew Johnson]:[Andrew Johnson]
+=[Harrison Bullard]:[Harrison Bullard]
+=[Will Jaeger]:[Will Jaeger]
+=UWI:[UWI]
+#------- votelines ------
+5835:[Andrew Johnson]
+1107:[Andrew Johnson]>[Will Jaeger]>[Harrison Bullard]
+1002:[Andrew Johnson]>[Harrison Bullard]>[Will Jaeger]
+448:[Andrew Johnson]>[Will Jaeger]
+317:[Andrew Johnson]>[Harrison Bullard]
+316:[Will Jaeger]
+197:[Will Jaeger]>[Harrison Bullard]>[Andrew Johnson]
+182:[Will Jaeger]>[Andrew Johnson]>[Harrison Bullard]
+124:[Will Jaeger]>[Andrew Johnson]
+105:[Will Jaeger]>[Harrison Bullard]
+93:[Harrison Bullard]>[Will Jaeger]>[Andrew Johnson]
+78:[Harrison Bullard]>[Andrew Johnson]>[Will Jaeger]
+70:[Andrew Johnson]>UWI
+60:[Harrison Bullard]
+45:[Harrison Bullard]>[Will Jaeger]
+29:[Harrison Bullard]>[Andrew Johnson]
+26:[Andrew Johnson]>[Will Jaeger]>UWI
+26:UWI
+24:[Andrew Johnson]>[Harrison Bullard]>UWI
+18:[Will Jaeger]>[Harrison Bullard]>UWI
+17:[Andrew Johnson]>[Will Jaeger]
+10:[Andrew Johnson]>[Harrison Bullard]
+10:[Andrew Johnson]>UWI>[Harrison Bullard]
+8:[Will Jaeger]>UWI
+6:[Andrew Johnson]>UWI>[Will Jaeger]
+5:UWI>[Harrison Bullard]>[Will Jaeger]
+4:[Will Jaeger]>[Andrew Johnson]
+3:UWI>[Andrew Johnson]
+3:[Harrison Bullard]>[Will Jaeger]>UWI
+3:[Harrison Bullard]>UWI
+3:[Harrison Bullard]>[Andrew Johnson]>UWI
+2:[Andrew Johnson]>UWI
+2:[Will Jaeger]>[Andrew Johnson]>UWI
+2:[Harrison Bullard]>[Will Jaeger]
+1:UWI>[Will Jaeger]>[Andrew Johnson]
+1:[Andrew Johnson]
+1:[Will Jaeger]
+1:[Will Jaeger]>[Harrison Bullard]

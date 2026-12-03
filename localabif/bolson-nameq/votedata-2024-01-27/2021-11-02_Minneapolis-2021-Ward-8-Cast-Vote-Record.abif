@@ -1,0 +1,33 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 10648}
+#------ candlines ------
+=[Andrea Jenkins]:[Andrea Jenkins]
+=[Robert "Bob" Sullentrop]:[Robert "Bob" Sullentrop]
+=UWI:[UWI]
+#------- votelines ------
+8319:[Andrea Jenkins]
+1137:[Robert "Bob" Sullentrop]
+383:[Andrea Jenkins]>[Robert "Bob" Sullentrop]
+212:[Andrea Jenkins]>UWI
+208:[Robert "Bob" Sullentrop]>[Andrea Jenkins]
+94:UWI
+87:[Robert "Bob" Sullentrop]>UWI
+55:[Andrea Jenkins]>[Robert "Bob" Sullentrop]>UWI
+26:UWI>[Andrea Jenkins]
+22:[Andrea Jenkins]
+20:[Andrea Jenkins]>[Robert "Bob" Sullentrop]
+19:[Andrea Jenkins]>UWI>[Robert "Bob" Sullentrop]
+18:[Robert "Bob" Sullentrop]>[Andrea Jenkins]>UWI
+11:[Robert "Bob" Sullentrop]>UWI>[Andrea Jenkins]
+8:[Andrea Jenkins]
+6:UWI>[Robert "Bob" Sullentrop]
+5:[Andrea Jenkins]>UWI
+5:[Robert "Bob" Sullentrop]>[Andrea Jenkins]
+4:UWI>[Andrea Jenkins]
+2:UWI>[Robert "Bob" Sullentrop]>[Andrea Jenkins]
+2:[Robert "Bob" Sullentrop]>UWI
+2:[Robert "Bob" Sullentrop]
+1:UWI>[Robert "Bob" Sullentrop]
+1:[Robert "Bob" Sullentrop]>[Andrea Jenkins]
+1:[Andrea Jenkins]>[Robert "Bob" Sullentrop]

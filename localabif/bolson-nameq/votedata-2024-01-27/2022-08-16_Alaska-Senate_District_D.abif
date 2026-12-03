@@ -1,0 +1,13 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 12191}
+#------ candlines ------
+=[Babcock, Tuckerman]:[Babcock, Tuckerman]
+=[Cizek, Andy]:[Cizek, Andy]
+=[Bjorkman, Jesse J.]:[Bjorkman, Jesse J.]
+#------- votelines ------
+5157:[Babcock, Tuckerman]
+3753:[Bjorkman, Jesse J.]
+1737:
+1543:[Cizek, Andy]
+1:[Cizek, Andy]=[Bjorkman, Jesse J.]

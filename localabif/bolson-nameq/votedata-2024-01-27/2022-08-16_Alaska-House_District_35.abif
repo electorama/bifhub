@@ -1,0 +1,16 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5745}
+#------ candlines ------
+=[Carrick, Ashley E.]:[Carrick, Ashley E.]
+=[Parker, Tim]:[Parker, Tim]
+=[McNeill, Ruben A. Jr.]:[McNeill, Ruben A. Jr.]
+=[McKinley, Kevin]:[McKinley, Kevin]
+=[Brown, Kieran C.]:[Brown, Kieran C.]
+#------- votelines ------
+2165:[Carrick, Ashley E.]
+1454:[McKinley, Kevin]
+931:[Parker, Tim]
+621:[McNeill, Ruben A. Jr.]
+468:
+106:[Brown, Kieran C.]

@@ -1,0 +1,35 @@
+#------- metadata -------
+{ballotcount: 396591}
+{title: "NYC 2025 Democratic Primary - DEM Council Member District 33 (District 33)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Council Member District 33"}
+{emptyballotcount: 362442}
+#------ candlines ------
+=LR254271:[Lincoln Restler]
+=SNG258811:[Sabrina N. Gates]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+18976:LR254271
+6420:LR254271>SNG258811
+4061:SNG258811>LR254271
+4023:SNG258811
+133:CANDWrite-in
+87:LR254271>SNG258811>CANDWrite-in
+81:LR254271
+75:LR254271>CANDWrite-in
+60:SNG258811>CANDWrite-in
+45:SNG258811
+35:SNG258811>LR254271>CANDWrite-in
+28:LR254271>CANDWrite-in>SNG258811
+19:LR254271
+17:SNG258811>CANDWrite-in>LR254271
+15:CANDWrite-in>SNG258811
+12:CANDWrite-in>LR254271
+11:CANDWrite-in>SNG258811>LR254271
+10:SNG258811
+10:SNG258811>LR254271
+10:LR254271>SNG258811
+8:CANDWrite-in>LR254271>SNG258811
+5:CANDWrite-in
+4:LR254271>CANDWrite-in
+2:LR254271>SNG258811
+2:SNG258811>LR254271

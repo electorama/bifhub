@@ -1,0 +1,362 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 192289}
+#------ candlines ------
+=[Peltola, Mary S.]:[Peltola, Mary S.]
+=[Begich, Nick]:[Begich, Nick]
+=[Palin, Sarah]:[Palin, Sarah]
+=Write-in:[Write-in]
+#------- votelines ------
+21494:[Peltola, Mary S.]>[Begich, Nick]
+20334:[Palin, Sarah]>[Begich, Nick]
+19451:[Peltola, Mary S.]
+18948:[Palin, Sarah]
+17361:[Begich, Nick]>[Palin, Sarah]
+14575:[Peltola, Mary S.]>[Begich, Nick]>[Palin, Sarah]
+9793:[Begich, Nick]
+9227:[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]
+6450:[Begich, Nick]>[Peltola, Mary S.]>[Palin, Sarah]
+6174:[Begich, Nick]>[Palin, Sarah]>[Peltola, Mary S.]
+5501:[Begich, Nick]>[Peltola, Mary S.]
+3149:[Peltola, Mary S.]>Write-in
+2773:
+2438:[Peltola, Mary S.]>[Palin, Sarah]>[Begich, Nick]
+2396:[Palin, Sarah]>[Peltola, Mary S.]>[Begich, Nick]
+2387:[Peltola, Mary S.]>Write-in>[Begich, Nick]>[Palin, Sarah]
+2136:[Peltola, Mary S.]>Write-in>[Begich, Nick]
+1967:[Peltola, Mary S.]>[Begich, Nick]>Write-in
+1917:[Peltola, Mary S.]>[Begich, Nick]>Write-in>[Palin, Sarah]
+1162:[Palin, Sarah]>[Begich, Nick]>Write-in
+1133:[Begich, Nick]>[Palin, Sarah]>Write-in
+1087:[Peltola, Mary S.]>[Begich, Nick]>[Palin, Sarah]
+1086:[Palin, Sarah]
+901:[Peltola, Mary S.]>[Palin, Sarah]
+833:[Palin, Sarah]>[Begich, Nick]>Write-in>[Peltola, Mary S.]
+744:[Begich, Nick]>[Peltola, Mary S.]>Write-in>[Palin, Sarah]
+697:[Begich, Nick]>[Peltola, Mary S.]>[Palin, Sarah]
+558:[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]
+509:[Begich, Nick]>[Palin, Sarah]>Write-in>[Peltola, Mary S.]
+507:[Begich, Nick]>[Peltola, Mary S.]>Write-in
+498:Write-in
+493:[Peltola, Mary S.]>Write-in>[Palin, Sarah]>[Begich, Nick]
+489:[Peltola, Mary S.]
+464:[Palin, Sarah]>[Peltola, Mary S.]
+461:[Peltola, Mary S.]>[Begich, Nick]>[Palin, Sarah]
+461:[Palin, Sarah]>Write-in
+413:[Begich, Nick]>Write-in
+391:[Begich, Nick]
+386:Write-in>[Peltola, Mary S.]>[Begich, Nick]>[Palin, Sarah]
+329:[Begich, Nick]>Write-in>[Peltola, Mary S.]>[Palin, Sarah]
+293:[Peltola, Mary S.]>[Begich, Nick]>[Palin, Sarah]>Write-in
+291:[Palin, Sarah]>Write-in>[Begich, Nick]
+287:[Palin, Sarah]>Write-in>[Begich, Nick]>[Peltola, Mary S.]
+284:[Begich, Nick]>[Peltola, Mary S.]>[Palin, Sarah]
+281:[Begich, Nick]>[Palin, Sarah]>[Peltola, Mary S.]
+280:[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]>Write-in
+273:[Begich, Nick]>Write-in>[Palin, Sarah]
+257:Write-in>[Begich, Nick]>[Peltola, Mary S.]>[Palin, Sarah]
+251:[Peltola, Mary S.]>Write-in>[Palin, Sarah]
+241:Write-in>[Peltola, Mary S.]>[Begich, Nick]
+229:[Palin, Sarah]
+226:Write-in>[Peltola, Mary S.]
+219:Write-in>[Begich, Nick]
+214:Write-in>[Begich, Nick]>[Palin, Sarah]
+203:[Begich, Nick]>Write-in>[Palin, Sarah]>[Peltola, Mary S.]
+181:Write-in>[Begich, Nick]>[Palin, Sarah]>[Peltola, Mary S.]
+180:[Begich, Nick]>[Palin, Sarah]>[Peltola, Mary S.]>Write-in
+179:[Begich, Nick]
+174:[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]
+153:[Begich, Nick]>Write-in>[Peltola, Mary S.]
+145:Write-in>[Begich, Nick]>[Peltola, Mary S.]
+144:[Palin, Sarah]>[Peltola, Mary S.]>[Begich, Nick]
+136:[Begich, Nick]>[Peltola, Mary S.]>[Palin, Sarah]>Write-in
+132:[Palin, Sarah]>[Begich, Nick]
+130:Write-in>[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]
+127:[Palin, Sarah]
+125:[Palin, Sarah]>[Begich, Nick]
+123:[Begich, Nick]>[Palin, Sarah]
+121:[Begich, Nick]>[Palin, Sarah]
+119:[Palin, Sarah]>Write-in>[Peltola, Mary S.]>[Begich, Nick]
+115:Write-in>[Palin, Sarah]>[Begich, Nick]
+113:[Palin, Sarah]>[Begich, Nick]
+112:[Begich, Nick]>[Palin, Sarah]
+110:[Peltola, Mary S.]>[Begich, Nick]
+108:[Palin, Sarah]>[Peltola, Mary S.]>[Begich, Nick]
+106:[Begich, Nick]>[Palin, Sarah]
+100:Write-in>[Palin, Sarah]
+98:Write-in>[Peltola, Mary S.]>[Palin, Sarah]>[Begich, Nick]
+96:[Peltola, Mary S.]
+83:[Palin, Sarah]>[Begich, Nick]
+78:[Peltola, Mary S.]>[Palin, Sarah]>[Begich, Nick]>Write-in
+78:[Begich, Nick]>[Peltola, Mary S.]
+77:[Palin, Sarah]>[Peltola, Mary S.]>[Begich, Nick]>Write-in
+77:[Peltola, Mary S.]>[Palin, Sarah]>Write-in
+75:[Begich, Nick]>[Palin, Sarah]>[Peltola, Mary S.]
+73:[Palin, Sarah]>[Begich, Nick]
+72:[Begich, Nick]>[Palin, Sarah]
+71:[Palin, Sarah]>[Begich, Nick]>Write-in
+69:[Peltola, Mary S.]
+68:[Peltola, Mary S.]>[Palin, Sarah]>Write-in>[Begich, Nick]
+67:[Palin, Sarah]>[Peltola, Mary S.]>Write-in>[Begich, Nick]
+62:[Begich, Nick]
+59:[Peltola, Mary S.]>[Begich, Nick]
+58:[Peltola, Mary S.]>[Palin, Sarah]>[Begich, Nick]
+57:[Begich, Nick]>[Peltola, Mary S.]>[Palin, Sarah]
+56:[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]
+56:[Peltola, Mary S.]>[Begich, Nick]
+54:[Peltola, Mary S.]>[Palin, Sarah]
+50:[Begich, Nick]>[Palin, Sarah]=[Peltola, Mary S.]
+49:[Begich, Nick]>[Peltola, Mary S.]
+47:[Peltola, Mary S.]>[Begich, Nick]
+47:Write-in>[Palin, Sarah]>[Peltola, Mary S.]>[Begich, Nick]
+47:[Begich, Nick]>[Peltola, Mary S.]
+46:[Palin, Sarah]>[Peltola, Mary S.]
+45:[Peltola, Mary S.]>[Palin, Sarah]>[Begich, Nick]
+43:[Palin, Sarah]>[Peltola, Mary S.]=[Begich, Nick]
+41:[Peltola, Mary S.]>[Palin, Sarah]
+41:[Palin, Sarah]>[Peltola, Mary S.]
+40:[Peltola, Mary S.]>[Begich, Nick]>[Palin, Sarah]
+38:[Begich, Nick]>[Peltola, Mary S.]
+38:[Peltola, Mary S.]>[Begich, Nick]>Write-in
+37:[Palin, Sarah]>Write-in
+36:[Begich, Nick]>[Palin, Sarah]>Write-in
+36:[Peltola, Mary S.]>[Palin, Sarah]
+35:[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]
+35:[Begich, Nick]>[Palin, Sarah]>[Peltola, Mary S.]
+33:[Begich, Nick]=[Palin, Sarah]
+33:[Palin, Sarah]>[Peltola, Mary S.]=[Begich, Nick]
+32:[Peltola, Mary S.]>[Begich, Nick]
+30:Write-in
+30:[Palin, Sarah]>[Peltola, Mary S.]>Write-in
+28:[Palin, Sarah]>[Peltola, Mary S.]>[Begich, Nick]
+25:[Palin, Sarah]>Write-in>[Peltola, Mary S.]
+22:[Peltola, Mary S.]>Write-in
+22:[Peltola, Mary S.]>[Begich, Nick]>Write-in
+22:Write-in>[Palin, Sarah]>[Peltola, Mary S.]
+21:[Begich, Nick]>[Peltola, Mary S.]
+20:[Palin, Sarah]>[Peltola, Mary S.]
+20:[Peltola, Mary S.]=[Begich, Nick]
+19:[Begich, Nick]>[Peltola, Mary S.]>Write-in
+19:Write-in>[Peltola, Mary S.]>[Palin, Sarah]
+18:[Palin, Sarah]=Write-in>[Begich, Nick]
+17:[Palin, Sarah]=[Begich, Nick]
+17:[Begich, Nick]=[Peltola, Mary S.]>[Palin, Sarah]
+16:[Peltola, Mary S.]=[Begich, Nick]=[Palin, Sarah]
+15:[Peltola, Mary S.]>[Palin, Sarah]>[Begich, Nick]
+15:[Palin, Sarah]=[Begich, Nick]=[Peltola, Mary S.]
+14:[Peltola, Mary S.]>Write-in>[Begich, Nick]
+14:[Begich, Nick]>[Palin, Sarah]=[Peltola, Mary S.]
+13:[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]
+12:[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]
+12:[Begich, Nick]>[Palin, Sarah]>Write-in
+12:[Palin, Sarah]>Write-in
+12:[Begich, Nick]>[Peltola, Mary S.]=[Palin, Sarah]
+11:[Begich, Nick]>Write-in
+11:[Palin, Sarah]>[Peltola, Mary S.]
+11:[Peltola, Mary S.]>[Begich, Nick]>Write-in=[Palin, Sarah]
+11:[Peltola, Mary S.]>[Palin, Sarah]
+11:[Palin, Sarah]=[Begich, Nick]>[Peltola, Mary S.]
+11:[Peltola, Mary S.]=Write-in>[Begich, Nick]>[Palin, Sarah]
+11:[Palin, Sarah]=[Peltola, Mary S.]=[Begich, Nick]=Write-in
+10:[Palin, Sarah]=Write-in
+10:[Peltola, Mary S.]>[Palin, Sarah]=[Begich, Nick]
+10:[Peltola, Mary S.]>Write-in
+9:Write-in>[Begich, Nick]>[Palin, Sarah]
+9:[Palin, Sarah]>[Peltola, Mary S.]=[Begich, Nick]
+9:[Palin, Sarah]>[Peltola, Mary S.]
+9:[Begich, Nick]>Write-in>[Palin, Sarah]
+9:[Palin, Sarah]>[Begich, Nick]=Write-in
+8:[Begich, Nick]>Write-in>[Palin, Sarah]
+8:[Palin, Sarah]=Write-in>[Begich, Nick]>[Peltola, Mary S.]
+8:Write-in>[Palin, Sarah]
+8:[Palin, Sarah]>Write-in>[Begich, Nick]
+7:[Begich, Nick]=Write-in>[Peltola, Mary S.]>[Palin, Sarah]
+7:[Begich, Nick]>[Peltola, Mary S.]>[Palin, Sarah]=Write-in
+7:[Begich, Nick]>[Peltola, Mary S.]>Write-in
+7:[Peltola, Mary S.]=Write-in
+7:[Palin, Sarah]=[Begich, Nick]
+7:[Begich, Nick]=Write-in>[Peltola, Mary S.]>[Palin, Sarah]
+7:[Palin, Sarah]>[Begich, Nick]>Write-in
+7:[Peltola, Mary S.]>Write-in>[Palin, Sarah]
+7:[Peltola, Mary S.]>Write-in
+7:[Palin, Sarah]=[Peltola, Mary S.]
+7:[Palin, Sarah]=[Begich, Nick]>[Peltola, Mary S.]
+6:[Palin, Sarah]>Write-in>[Begich, Nick]
+6:[Palin, Sarah]>[Begich, Nick]=Write-in>[Peltola, Mary S.]
+6:[Peltola, Mary S.]>[Palin, Sarah]
+6:Write-in>[Begich, Nick]>[Palin, Sarah]
+6:[Palin, Sarah]=[Begich, Nick]>[Peltola, Mary S.]
+6:[Peltola, Mary S.]>[Begich, Nick]>[Palin, Sarah]=Write-in
+5:[Begich, Nick]>Write-in>[Peltola, Mary S.]
+5:[Palin, Sarah]>[Peltola, Mary S.]>Write-in
+5:[Palin, Sarah]>[Begich, Nick]>Write-in
+5:[Begich, Nick]=[Peltola, Mary S.]
+5:[Begich, Nick]>Write-in
+5:[Begich, Nick]=[Peltola, Mary S.]>[Palin, Sarah]
+5:[Peltola, Mary S.]=Write-in>[Begich, Nick]
+5:[Palin, Sarah]>Write-in>[Begich, Nick]
+5:[Begich, Nick]=Write-in>[Palin, Sarah]
+5:[Begich, Nick]=[Peltola, Mary S.]>[Palin, Sarah]
+5:Write-in>[Begich, Nick]>[Peltola, Mary S.]
+5:[Begich, Nick]>[Peltola, Mary S.]=[Palin, Sarah]
+5:[Begich, Nick]=[Peltola, Mary S.]>[Palin, Sarah]
+4:[Begich, Nick]>Write-in>[Palin, Sarah]
+4:Write-in>[Palin, Sarah]
+4:[Peltola, Mary S.]>[Palin, Sarah]>Write-in
+4:[Peltola, Mary S.]=[Palin, Sarah]>[Begich, Nick]
+4:[Palin, Sarah]=[Peltola, Mary S.]>[Begich, Nick]
+4:[Palin, Sarah]>Write-in
+4:[Palin, Sarah]=[Peltola, Mary S.]
+4:[Palin, Sarah]>[Peltola, Mary S.]=[Begich, Nick]
+4:[Peltola, Mary S.]=Write-in>[Palin, Sarah]>[Begich, Nick]
+4:Write-in>[Palin, Sarah]>[Peltola, Mary S.]
+4:[Peltola, Mary S.]=Write-in>[Begich, Nick]>[Palin, Sarah]
+4:Write-in>[Peltola, Mary S.]
+4:[Begich, Nick]>[Palin, Sarah]=[Peltola, Mary S.]
+4:[Begich, Nick]=[Peltola, Mary S.]=[Palin, Sarah]
+4:[Peltola, Mary S.]>Write-in>[Palin, Sarah]
+4:Write-in>[Peltola, Mary S.]>[Begich, Nick]
+4:Write-in>[Peltola, Mary S.]>[Palin, Sarah]
+3:[Begich, Nick]=Write-in>[Peltola, Mary S.]
+3:[Peltola, Mary S.]>Write-in>[Begich, Nick]
+3:[Peltola, Mary S.]>Write-in>[Begich, Nick]=[Palin, Sarah]
+3:[Begich, Nick]>[Palin, Sarah]>Write-in
+3:[Palin, Sarah]=[Peltola, Mary S.]=[Begich, Nick]=Write-in
+3:[Palin, Sarah]>[Peltola, Mary S.]=[Begich, Nick]=Write-in
+3:[Palin, Sarah]>[Peltola, Mary S.]>[Begich, Nick]=Write-in
+3:[Peltola, Mary S.]>Write-in>[Begich, Nick]
+3:[Peltola, Mary S.]=[Begich, Nick]=[Palin, Sarah]
+3:[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]
+3:Write-in>[Palin, Sarah]>[Begich, Nick]
+3:[Palin, Sarah]>Write-in
+3:[Begich, Nick]>Write-in>[Peltola, Mary S.]
+3:[Begich, Nick]>[Peltola, Mary S.]=Write-in
+3:Write-in>[Begich, Nick]>[Palin, Sarah]
+3:[Peltola, Mary S.]>[Begich, Nick]>Write-in
+3:[Begich, Nick]>[Peltola, Mary S.]>[Palin, Sarah]=Write-in
+3:[Palin, Sarah]=Write-in
+3:Write-in
+3:[Begich, Nick]>[Palin, Sarah]=Write-in>[Peltola, Mary S.]
+3:[Peltola, Mary S.]>[Palin, Sarah]>[Begich, Nick]=Write-in
+3:[Palin, Sarah]>Write-in>[Peltola, Mary S.]
+2:Write-in>[Peltola, Mary S.]
+2:[Palin, Sarah]>Write-in>[Peltola, Mary S.]=[Begich, Nick]
+2:[Palin, Sarah]=[Begich, Nick]
+2:[Palin, Sarah]=Write-in>[Begich, Nick]>[Peltola, Mary S.]
+2:Write-in>[Peltola, Mary S.]=[Begich, Nick]=[Palin, Sarah]
+2:[Peltola, Mary S.]>Write-in
+2:Write-in>[Peltola, Mary S.]>[Palin, Sarah]
+2:[Palin, Sarah]>Write-in>[Peltola, Mary S.]
+2:[Peltola, Mary S.]>[Palin, Sarah]>Write-in
+2:Write-in>[Peltola, Mary S.]
+2:[Palin, Sarah]>Write-in>[Peltola, Mary S.]
+2:[Begich, Nick]=[Peltola, Mary S.]
+2:Write-in>[Begich, Nick]
+2:[Palin, Sarah]>[Peltola, Mary S.]=[Begich, Nick]
+2:[Begich, Nick]>Write-in
+2:[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]
+2:[Peltola, Mary S.]=Write-in>[Begich, Nick]=[Palin, Sarah]
+2:[Peltola, Mary S.]>[Palin, Sarah]>Write-in
+2:[Palin, Sarah]>[Peltola, Mary S.]=[Begich, Nick]=Write-in
+2:Write-in>[Palin, Sarah]
+2:Write-in>[Palin, Sarah]
+2:[Palin, Sarah]>[Peltola, Mary S.]>Write-in
+2:[Begich, Nick]>Write-in
+2:Write-in>[Begich, Nick]>[Peltola, Mary S.]
+2:[Begich, Nick]=Write-in
+2:[Peltola, Mary S.]>[Begich, Nick]=Write-in>[Palin, Sarah]
+2:[Peltola, Mary S.]>[Begich, Nick]>[Palin, Sarah]=Write-in
+2:[Peltola, Mary S.]>Write-in=[Begich, Nick]
+2:[Peltola, Mary S.]>[Palin, Sarah]=Write-in>[Begich, Nick]
+2:[Begich, Nick]>[Palin, Sarah]=[Peltola, Mary S.]=Write-in
+2:[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]=Write-in
+2:[Begich, Nick]>[Palin, Sarah]=Write-in
+2:Write-in>[Begich, Nick]>[Peltola, Mary S.]=[Palin, Sarah]
+2:[Palin, Sarah]>[Begich, Nick]>Write-in=[Peltola, Mary S.]
+2:[Palin, Sarah]=Write-in>[Peltola, Mary S.]>[Begich, Nick]
+2:[Peltola, Mary S.]>[Begich, Nick]>Write-in=[Palin, Sarah]
+2:[Palin, Sarah]=[Peltola, Mary S.]>[Begich, Nick]
+2:Write-in>[Begich, Nick]>[Peltola, Mary S.]
+2:[Palin, Sarah]=Write-in>[Peltola, Mary S.]
+1:Write-in=[Begich, Nick]
+1:Write-in>[Peltola, Mary S.]
+1:[Palin, Sarah]>Write-in>[Peltola, Mary S.]=[Begich, Nick]
+1:Write-in>[Begich, Nick]
+1:[Begich, Nick]>[Peltola, Mary S.]=Write-in>[Palin, Sarah]
+1:[Peltola, Mary S.]=Write-in>[Begich, Nick]>[Palin, Sarah]
+1:Write-in>[Palin, Sarah]
+1:[Begich, Nick]>Write-in
+1:[Palin, Sarah]>[Begich, Nick]=Write-in>[Peltola, Mary S.]
+1:[Peltola, Mary S.]=[Begich, Nick]>[Palin, Sarah]
+1:[Peltola, Mary S.]>[Begich, Nick]=Write-in
+1:[Begich, Nick]=Write-in>[Palin, Sarah]>[Peltola, Mary S.]
+1:[Begich, Nick]>[Peltola, Mary S.]>Write-in
+1:Write-in>[Peltola, Mary S.]>[Begich, Nick]
+1:[Peltola, Mary S.]>Write-in
+1:[Begich, Nick]=[Palin, Sarah]=Write-in
+1:Write-in>[Begich, Nick]=[Palin, Sarah]
+1:[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]=Write-in
+1:[Palin, Sarah]>Write-in
+1:Write-in>[Palin, Sarah]>[Begich, Nick]
+1:[Begich, Nick]>[Palin, Sarah]=[Peltola, Mary S.]=Write-in
+1:[Palin, Sarah]=[Begich, Nick]>[Peltola, Mary S.]
+1:Write-in>[Palin, Sarah]>[Begich, Nick]=[Peltola, Mary S.]
+1:Write-in>[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]
+1:[Begich, Nick]=Write-in>[Palin, Sarah]>[Peltola, Mary S.]
+1:[Palin, Sarah]=[Peltola, Mary S.]>[Begich, Nick]
+1:[Palin, Sarah]=[Peltola, Mary S.]>[Begich, Nick]
+1:[Peltola, Mary S.]=Write-in>[Begich, Nick]
+1:[Peltola, Mary S.]=Write-in>[Palin, Sarah]
+1:[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]>Write-in
+1:Write-in>[Begich, Nick]>[Peltola, Mary S.]=[Palin, Sarah]
+1:[Palin, Sarah]=Write-in>[Peltola, Mary S.]>[Begich, Nick]
+1:[Palin, Sarah]=[Peltola, Mary S.]>[Begich, Nick]
+1:[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]=Write-in
+1:[Palin, Sarah]>[Begich, Nick]=[Peltola, Mary S.]
+1:[Begich, Nick]>[Peltola, Mary S.]=Write-in>[Palin, Sarah]
+1:[Peltola, Mary S.]=Write-in>[Begich, Nick]>[Palin, Sarah]
+1:[Peltola, Mary S.]=Write-in
+1:[Peltola, Mary S.]=[Begich, Nick]=Write-in>[Palin, Sarah]
+1:[Peltola, Mary S.]>[Palin, Sarah]=[Begich, Nick]>Write-in
+1:[Palin, Sarah]>[Begich, Nick]>[Peltola, Mary S.]=Write-in
+1:[Palin, Sarah]=[Peltola, Mary S.]>Write-in>[Begich, Nick]
+1:[Palin, Sarah]>[Peltola, Mary S.]>Write-in
+1:Write-in>[Palin, Sarah]>[Peltola, Mary S.]
+1:[Peltola, Mary S.]=Write-in>[Begich, Nick]
+1:[Begich, Nick]=Write-in>[Palin, Sarah]
+1:[Palin, Sarah]>Write-in=[Begich, Nick]
+1:[Peltola, Mary S.]>Write-in=[Begich, Nick]>[Palin, Sarah]
+1:[Begich, Nick]>Write-in>[Peltola, Mary S.]=[Palin, Sarah]
+1:[Peltola, Mary S.]>[Palin, Sarah]=Write-in
+1:Write-in=[Palin, Sarah]=[Peltola, Mary S.]>[Begich, Nick]
+1:[Palin, Sarah]>Write-in=[Begich, Nick]>[Peltola, Mary S.]
+1:[Palin, Sarah]>[Peltola, Mary S.]>[Begich, Nick]=Write-in
+1:[Peltola, Mary S.]>[Palin, Sarah]=Write-in>[Begich, Nick]
+1:Write-in>[Palin, Sarah]=[Begich, Nick]=[Peltola, Mary S.]
+1:[Begich, Nick]>[Palin, Sarah]>[Peltola, Mary S.]=Write-in
+1:Write-in>[Peltola, Mary S.]>[Begich, Nick]
+1:[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]=Write-in
+1:[Palin, Sarah]>[Begich, Nick]=Write-in>[Peltola, Mary S.]
+1:[Begich, Nick]=Write-in>[Peltola, Mary S.]>[Palin, Sarah]
+1:[Peltola, Mary S.]=[Begich, Nick]=[Palin, Sarah]>Write-in
+1:[Palin, Sarah]=[Peltola, Mary S.]
+1:[Peltola, Mary S.]>[Begich, Nick]=Write-in
+1:[Palin, Sarah]>[Begich, Nick]=Write-in
+1:[Begich, Nick]=[Palin, Sarah]>Write-in>[Peltola, Mary S.]
+1:[Begich, Nick]=Write-in
+1:[Palin, Sarah]>[Begich, Nick]=Write-in
+1:Write-in>[Peltola, Mary S.]=[Begich, Nick]>[Palin, Sarah]
+1:Write-in>[Begich, Nick]
+1:Write-in>[Peltola, Mary S.]=[Palin, Sarah]>[Begich, Nick]
+1:[Peltola, Mary S.]=Write-in>[Palin, Sarah]>[Begich, Nick]
+1:Write-in>[Begich, Nick]=[Palin, Sarah]
+1:[Peltola, Mary S.]=[Palin, Sarah]>[Begich, Nick]>Write-in
+1:[Begich, Nick]=Write-in>[Peltola, Mary S.]
+1:[Palin, Sarah]>[Begich, Nick]=Write-in
+1:[Begich, Nick]>[Palin, Sarah]>[Peltola, Mary S.]=Write-in
+1:[Palin, Sarah]=Write-in>[Begich, Nick]>[Peltola, Mary S.]
+1:[Begich, Nick]>[Palin, Sarah]=[Peltola, Mary S.]=Write-in
+1:[Begich, Nick]>Write-in=[Peltola, Mary S.]>[Palin, Sarah]
+1:Write-in>[Peltola, Mary S.]>[Begich, Nick]=[Palin, Sarah]
+1:[Palin, Sarah]=Write-in>[Begich, Nick]>[Peltola, Mary S.]
+1:Write-in>[Peltola, Mary S.]=[Begich, Nick]>[Palin, Sarah]

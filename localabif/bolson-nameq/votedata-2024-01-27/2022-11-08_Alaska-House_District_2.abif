@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7567}
+#------ candlines ------
+=[Himschoot, Rebecca]:[Himschoot, Rebecca]
+=[Skaflestad, Kenny]:[Skaflestad, Kenny]
+=Write-in:[Write-in]
+#------- votelines ------
+4151:[Himschoot, Rebecca]
+2942:[Skaflestad, Kenny]
+448:
+26:Write-in

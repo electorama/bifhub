@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 1459}
+#------ candlines ------
+=[Dany Chen]:[Dany Chen]
+=[Yu-Ching James Pai]:[Yu-Ching James Pai]
+#------- votelines ------
+717:[Yu-Ching James Pai]
+477:[Dany Chen]
+138:[Dany Chen]>[Yu-Ching James Pai]
+88:[Yu-Ching James Pai]>[Dany Chen]
+16:[Dany Chen]
+5:[Dany Chen]>[Yu-Ching James Pai]
+5:[Yu-Ching James Pai]
+3:[Yu-Ching James Pai]>[Dany Chen]
+3:[Yu-Ching James Pai]
+3:[Dany Chen]
+2:[Yu-Ching James Pai]>[Dany Chen]
+2:[Dany Chen]>[Yu-Ching James Pai]

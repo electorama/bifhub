@@ -1,0 +1,10 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8793}
+#------ candlines ------
+=[Carpenter, Ben]:[Carpenter, Ben]
+=Write-in:[Write-in]
+#------- votelines ------
+6907:[Carpenter, Ben]
+1643:
+243:Write-in

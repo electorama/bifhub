@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 768}
+#------ candlines ------
+=[Heshy Tischler]:[Heshy Tischler]
+=[Kalman Yeger]:[Kalman Yeger]
+#------- votelines ------
+224:[Kalman Yeger]
+196:[Heshy Tischler]
+136:[Kalman Yeger]>[Heshy Tischler]
+117:[Heshy Tischler]>[Kalman Yeger]
+37:[Heshy Tischler]
+25:[Kalman Yeger]
+7:[Heshy Tischler]
+7:[Heshy Tischler]>[Kalman Yeger]
+6:[Kalman Yeger]
+6:[Kalman Yeger]>[Heshy Tischler]
+4:[Kalman Yeger]>[Heshy Tischler]
+3:[Heshy Tischler]>[Kalman Yeger]

@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 369231}
+{emptyballotcount: 30012}
+{contestid: 5}
+{ballot_type: "choose_one"}
+{title: "UNITED STATES REPRESENTATIVE, DISTRICT 11 (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=BRUCE_LOU:[BRUCE LOU]
+=NANCY_PELOSI:[NANCY PELOSI]
+#------- votelines ------
+274722:NANCY_PELOSI
+64286:BRUCE_LOU
+30012:
+211:BRUCE_LOU=NANCY_PELOSI

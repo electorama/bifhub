@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 3964}
+#------ candlines ------
+=[Wright, Stanley A.]:[Wright, Stanley A.]
+=[Eischeid, Ted J.]:[Eischeid, Ted J.]
+=Write-in:[Write-in]
+#------- votelines ------
+1915:[Wright, Stanley A.]
+1843:[Eischeid, Ted J.]
+192:
+14:Write-in

@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 412121}
+{emptyballotcount: 34559}
+{contestid: 2}
+{ballot_type: "choose_one"}
+{title: "UNITED STATES SENATOR (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=STEVE_GARVEY:[STEVE GARVEY]
+=ADAM_B_SCHIFF:[ADAM B. SCHIFF]
+#------- votelines ------
+310803:ADAM_B_SCHIFF
+66382:STEVE_GARVEY
+34559:
+377:STEVE_GARVEY=ADAM_B_SCHIFF

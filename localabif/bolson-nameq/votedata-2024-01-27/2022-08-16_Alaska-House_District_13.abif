@@ -1,0 +1,13 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 4076}
+#------ candlines ------
+=[Josephson, Andy]:[Josephson, Andy]
+=[Henslee, Katherine J. "Kathy"]:[Henslee, Katherine J. "Kathy"]
+=[Huit, Timothy R.]:[Huit, Timothy R.]
+#------- votelines ------
+1781:[Josephson, Andy]
+1781:[Henslee, Katherine J. "Kathy"]
+269:
+244:[Huit, Timothy R.]
+1:[Henslee, Katherine J. "Kathy"]=[Huit, Timothy R.]

@@ -1,0 +1,16 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7910}
+#------ candlines ------
+=[LIZ WIELINSKI]:[LIZ WIELINSKI]
+=UWI:[UWI]
+#------- votelines ------
+7520:[LIZ WIELINSKI]
+159:UWI
+159:[LIZ WIELINSKI]>UWI
+28:UWI>[LIZ WIELINSKI]
+13:UWI>[LIZ WIELINSKI]
+12:[LIZ WIELINSKI]
+10:[LIZ WIELINSKI]
+7:[LIZ WIELINSKI]>UWI
+2:UWI

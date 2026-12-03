@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5330}
+#------ candlines ------
+=[LeBon, Barton S.]:[LeBon, Barton S.]
+=[Dibert, Maxine L.]:[Dibert, Maxine L.]
+=[Nash, Kelly]:[Nash, Kelly]
+=Write-in:[Write-in]
+#------- votelines ------
+2469:[Dibert, Maxine L.]
+1479:[LeBon, Barton S.]
+1040:[Nash, Kelly]
+303:
+39:Write-in

@@ -1,0 +1,32 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 2547}
+#------ candlines ------
+=[Abbott, Heather]:[Abbott, Heather]
+=[Bell, Arthur L.]:[Bell, Arthur L.]
+=[Fromuth, Peter J.]:[Fromuth, Peter J.]
+#------- votelines ------
+410:[Abbott, Heather]>[Bell, Arthur L.]>[Fromuth, Peter J.]
+398:[Bell, Arthur L.]>[Abbott, Heather]>[Fromuth, Peter J.]
+304:[Bell, Arthur L.]>[Fromuth, Peter J.]>[Abbott, Heather]
+238:[Fromuth, Peter J.]>[Bell, Arthur L.]>[Abbott, Heather]
+236:[Abbott, Heather]>[Fromuth, Peter J.]>[Bell, Arthur L.]
+199:[Fromuth, Peter J.]>[Abbott, Heather]>[Bell, Arthur L.]
+176:[Bell, Arthur L.]
+159:[Abbott, Heather]
+120:
+69:[Fromuth, Peter J.]
+52:[Bell, Arthur L.]>[Fromuth, Peter J.]
+45:[Fromuth, Peter J.]>[Bell, Arthur L.]
+44:[Abbott, Heather]>[Bell, Arthur L.]
+37:[Bell, Arthur L.]>[Abbott, Heather]
+29:[Fromuth, Peter J.]>[Abbott, Heather]
+22:[Abbott, Heather]>[Fromuth, Peter J.]
+2:[Bell, Arthur L.]
+1:[Bell, Arthur L.]
+1:[Fromuth, Peter J.]
+1:[Abbott, Heather]>[Bell, Arthur L.]
+1:[Bell, Arthur L.]>[Abbott, Heather]
+1:[Abbott, Heather]>[Fromuth, Peter J.]
+1:[Bell, Arthur L.]>[Fromuth, Peter J.]
+1:[Fromuth, Peter J.]>[Bell, Arthur L.]

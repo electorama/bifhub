@@ -1,0 +1,10 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 3665}
+#------ candlines ------
+=[Edgmon, Bryce]:[Edgmon, Bryce]
+=Write-in:[Write-in]
+#------- votelines ------
+2869:[Edgmon, Bryce]
+702:
+94:Write-in

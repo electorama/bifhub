@@ -1,0 +1,73 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 43661}
+#------ candlines ------
+=[Al Rose]:[Al Rose]
+=[Joyce McDonald]:[Joyce McDonald]
+=[Carolyn Merrival]:[Carolyn Merrival]
+=Write-In:[Write-In]
+#------- votelines ------
+9911:[Joyce McDonald]
+4175:[Al Rose]>[Carolyn Merrival]>[Joyce McDonald]
+3917:[Joyce McDonald]>[Al Rose]>[Carolyn Merrival]
+3644:
+3435:[Joyce McDonald]>[Carolyn Merrival]>[Al Rose]
+2927:[Al Rose]
+2856:[Carolyn Merrival]>[Al Rose]>[Joyce McDonald]
+2439:[Al Rose]>[Carolyn Merrival]
+1667:[Carolyn Merrival]>[Al Rose]
+1599:[Carolyn Merrival]
+1541:[Al Rose]>[Joyce McDonald]>[Carolyn Merrival]
+991:[Joyce McDonald]
+903:[Joyce McDonald]>[Al Rose]
+879:[Carolyn Merrival]>[Joyce McDonald]>[Al Rose]
+520:[Al Rose]>[Joyce McDonald]
+364:[Joyce McDonald]>[Carolyn Merrival]
+290:[Al Rose]
+193:[Carolyn Merrival]
+189:[Carolyn Merrival]>[Joyce McDonald]
+143:[Joyce McDonald]>Write-In
+131:[Al Rose]>[Carolyn Merrival]>Write-In
+119:[Carolyn Merrival]>[Al Rose]
+93:[Al Rose]>[Carolyn Merrival]
+86:[Carolyn Merrival]>[Al Rose]>Write-In
+83:[Joyce McDonald]
+74:[Al Rose]>[Carolyn Merrival]
+58:[Al Rose]>[Joyce McDonald]
+36:[Joyce McDonald]>Write-In
+34:[Carolyn Merrival]>[Joyce McDonald]
+31:[Al Rose]
+30:[Al Rose]>[Joyce McDonald]
+29:[Joyce McDonald]>[Al Rose]
+29:[Carolyn Merrival]>[Al Rose]
+27:[Joyce McDonald]>[Carolyn Merrival]
+23:[Joyce McDonald]>[Al Rose]>Write-In
+22:Write-In
+21:Write-In
+19:[Joyce McDonald]>[Carolyn Merrival]
+17:[Carolyn Merrival]
+14:[Joyce McDonald]>[Al Rose]
+14:[Joyce McDonald]>Write-In>[Al Rose]
+11:[Carolyn Merrival]>[Joyce McDonald]
+11:[Joyce McDonald]>[Carolyn Merrival]>Write-In
+9:[Al Rose]>[Joyce McDonald]>Write-In
+8:Write-In>[Carolyn Merrival]>[Al Rose]
+7:[Joyce McDonald]>Write-In>[Carolyn Merrival]
+5:Write-In>[Joyce McDonald]
+5:[Carolyn Merrival]>[Joyce McDonald]>Write-In
+5:[Al Rose]>Write-In
+4:[Carolyn Merrival]>Write-In
+4:Write-In>[Al Rose]>[Carolyn Merrival]
+3:[Joyce McDonald]>Write-In
+2:[Al Rose]>Write-In>[Carolyn Merrival]
+2:[Al Rose]>Write-In>[Joyce McDonald]
+2:Write-In>[Al Rose]>[Joyce McDonald]
+2:[Al Rose]>Write-In
+1:[Al Rose]>Write-In
+1:[Carolyn Merrival]>Write-In>[Al Rose]
+1:[Carolyn Merrival]>Write-In>[Joyce McDonald]
+1:Write-In>[Joyce McDonald]
+1:Write-In>[Al Rose]
+1:Write-In
+1:Write-In>[Joyce McDonald]>[Al Rose]
+1:[Carolyn Merrival]>Write-In

@@ -1,0 +1,15 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6476}
+#------ candlines ------
+=[Tarr, Geran]:[Tarr, Geran]
+=[Dunbar, Forrest]:[Dunbar, Forrest]
+=[Satterfield, Andrew E.]:[Satterfield, Andrew E.]
+=[Cason, Drew]:[Cason, Drew]
+#------- votelines ------
+2947:[Dunbar, Forrest]
+1904:[Satterfield, Andrew E.]
+916:[Tarr, Geran]
+507:
+201:[Cason, Drew]
+1:[Dunbar, Forrest]=[Tarr, Geran]

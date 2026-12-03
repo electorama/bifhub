@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 16332}
+#------ candlines ------
+=[McCarty, Ken]:[McCarty, Ken]
+=[Merrick, Kelly R.]:[Merrick, Kelly R.]
+=Write-in:[Write-in]
+#------- votelines ------
+8497:[Merrick, Kelly R.]
+6025:[McCarty, Ken]
+1654:
+156:Write-in

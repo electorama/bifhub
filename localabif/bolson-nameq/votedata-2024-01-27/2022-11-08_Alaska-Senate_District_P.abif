@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8736}
+#------ candlines ------
+=[Kawasaki, Scott]:[Kawasaki, Scott]
+=[Matherly, Jim]:[Matherly, Jim]
+=[Jafre, Alex N.]:[Jafre, Alex N.]
+=Write-in:[Write-in]
+#------- votelines ------
+4274:[Kawasaki, Scott]
+3509:[Matherly, Jim]
+539:[Jafre, Alex N.]
+379:
+35:Write-in

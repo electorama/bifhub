@@ -1,0 +1,25 @@
+#------- metadata -------
+{ballotcount: 34982}
+{emptyballotcount: 1315}
+{ballot_type: "choose_many"}
+{max_rating: 1}
+{contest_native_id: "8b8b3d14-0f63-486d-aa7c-94f034f8d628"}
+{election_name: "2025 St. Louis Primary Election"}
+{election_date: "2025-03-04"}
+{jurisdiction: "St. Louis, Missouri"}
+{source_url: "https://github.com/fsargent/approval-vote/raw/refs/heads/main/st-louis-cvr/data/CVRExport-8-27-2025.zip"}
+{ext_url_01: "https://github.com/fsargent/approval-vote/tree/main/st-louis-cvr"}
+{title: "2025 St. Louis Primary Election (2025-03-04; COMPTROLLER)"}
+{contestid: 2}
+#------ candlines ------
+=Donna_M_c_Baringer:[Donna M.c. Baringer]
+=Darlene_Green:[Darlene Green]
+=Celeste_Metcalf:[Celeste Metcalf]
+#------- votelines ------
+12241:Darlene_Green/1
+11240:Donna_M_c_Baringer/1
+3384:Celeste_Metcalf/1
+2886:Celeste_Metcalf/1=Donna_M_c_Baringer/1
+1629:Darlene_Green/1=Donna_M_c_Baringer/1
+1353:Celeste_Metcalf/1=Darlene_Green/1
+934:Celeste_Metcalf/1=Darlene_Green/1=Donna_M_c_Baringer/1

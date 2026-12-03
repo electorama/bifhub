@@ -1,0 +1,11 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 4229}
+#------ candlines ------
+=[Keppel, Willy]:[Keppel, Willy]
+=[Hoffman, Lyman F.]:[Hoffman, Lyman F.]
+#------- votelines ------
+2386:[Hoffman, Lyman F.]
+1217:[Keppel, Willy]
+625:
+1:[Hoffman, Lyman F.]=[Keppel, Willy]

@@ -1,0 +1,34 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 1838}
+#------ candlines ------
+=[Pieh, Wendy]:[Pieh, Wendy]
+=[Crafts, Lydia V.]:[Crafts, Lydia V.]
+=[Levesque, David J.]:[Levesque, David J.]
+#------- votelines ------
+426:[Crafts, Lydia V.]>[Pieh, Wendy]>[Levesque, David J.]
+288:[Pieh, Wendy]>[Crafts, Lydia V.]>[Levesque, David J.]
+259:[Crafts, Lydia V.]>[Levesque, David J.]>[Pieh, Wendy]
+134:[Pieh, Wendy]
+127:[Crafts, Lydia V.]
+121:[Levesque, David J.]>[Crafts, Lydia V.]>[Pieh, Wendy]
+118:[Pieh, Wendy]>[Levesque, David J.]>[Crafts, Lydia V.]
+77:[Crafts, Lydia V.]>[Pieh, Wendy]
+68:[Levesque, David J.]>[Pieh, Wendy]>[Crafts, Lydia V.]
+54:[Pieh, Wendy]>[Crafts, Lydia V.]
+51:
+37:[Levesque, David J.]
+27:[Crafts, Lydia V.]>[Levesque, David J.]
+16:[Levesque, David J.]>[Pieh, Wendy]
+14:[Pieh, Wendy]>[Levesque, David J.]
+8:[Levesque, David J.]>[Crafts, Lydia V.]
+2:[Crafts, Lydia V.]>[Pieh, Wendy]
+2:[Crafts, Lydia V.]>[Levesque, David J.]
+2:[Levesque, David J.]>[Pieh, Wendy]
+1:[Pieh, Wendy]>[Levesque, David J.]
+1:[Pieh, Wendy]>[Crafts, Lydia V.]
+1:[Pieh, Wendy]
+1:[Pieh, Wendy]>[Levesque, David J.]
+1:[Levesque, David J.]
+1:[Crafts, Lydia V.]
+1:[Pieh, Wendy]

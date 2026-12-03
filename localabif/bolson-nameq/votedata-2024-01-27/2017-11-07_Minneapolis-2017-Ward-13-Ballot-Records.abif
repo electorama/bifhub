@@ -1,0 +1,33 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 11315}
+#------ candlines ------
+=[Linea Palmisano]:[Linea Palmisano]
+=[Bob Reuer]:[Bob Reuer]
+=UWI:[UWI]
+#------- votelines ------
+7090:[Linea Palmisano]
+1969:[Linea Palmisano]>[Bob Reuer]
+1206:[Bob Reuer]
+482:[Bob Reuer]>[Linea Palmisano]
+161:[Linea Palmisano]>[Bob Reuer]>UWI
+123:[Linea Palmisano]>UWI
+80:[Bob Reuer]>UWI
+44:UWI
+42:[Bob Reuer]>[Linea Palmisano]>UWI
+34:[Linea Palmisano]>[Bob Reuer]
+22:[Linea Palmisano]>UWI>[Bob Reuer]
+13:[Bob Reuer]>[Linea Palmisano]
+10:UWI>[Linea Palmisano]
+8:[Bob Reuer]>UWI>[Linea Palmisano]
+5:[Linea Palmisano]>UWI
+5:[Linea Palmisano]
+4:UWI>[Bob Reuer]>[Linea Palmisano]
+4:UWI>[Linea Palmisano]>[Bob Reuer]
+3:UWI>[Bob Reuer]
+2:[Linea Palmisano]
+2:UWI>[Linea Palmisano]
+2:[Bob Reuer]
+2:[Bob Reuer]
+1:UWI>[Bob Reuer]
+1:[Bob Reuer]>UWI

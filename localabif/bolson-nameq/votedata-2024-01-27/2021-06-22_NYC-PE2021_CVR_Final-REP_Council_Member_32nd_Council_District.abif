@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 2882}
+#------ candlines ------
+=[Joann Ariola]:[Joann Ariola]
+=[Stephen A. Sirgiovanni]:[Stephen A. Sirgiovanni]
+#------- votelines ------
+1330:[Joann Ariola]
+914:[Joann Ariola]>[Stephen A. Sirgiovanni]
+273:[Stephen A. Sirgiovanni]
+186:[Stephen A. Sirgiovanni]>[Joann Ariola]
+102:[Joann Ariola]
+15:[Stephen A. Sirgiovanni]
+14:[Joann Ariola]
+11:[Joann Ariola]>[Stephen A. Sirgiovanni]
+11:[Joann Ariola]>[Stephen A. Sirgiovanni]
+11:[Stephen A. Sirgiovanni]>[Joann Ariola]
+8:[Stephen A. Sirgiovanni]>[Joann Ariola]
+7:[Stephen A. Sirgiovanni]

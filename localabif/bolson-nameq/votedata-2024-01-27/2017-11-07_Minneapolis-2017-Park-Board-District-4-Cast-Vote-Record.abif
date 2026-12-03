@@ -1,0 +1,33 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 13513}
+#------ candlines ------
+=[Tom Nordyke]:[Tom Nordyke]
+=[Jono Cowgill]:[Jono Cowgill]
+=UWI:[UWI]
+#------- votelines ------
+3772:[Tom Nordyke]
+3470:[Jono Cowgill]
+3002:[Jono Cowgill]>[Tom Nordyke]
+2589:[Tom Nordyke]>[Jono Cowgill]
+216:[Jono Cowgill]>[Tom Nordyke]>UWI
+161:[Tom Nordyke]>[Jono Cowgill]>UWI
+85:UWI
+71:[Jono Cowgill]>UWI
+56:[Tom Nordyke]>UWI
+17:[Tom Nordyke]>[Jono Cowgill]
+14:[Jono Cowgill]>UWI>[Tom Nordyke]
+12:[Jono Cowgill]>[Tom Nordyke]
+11:UWI>[Jono Cowgill]>[Tom Nordyke]
+9:[Tom Nordyke]
+7:[Tom Nordyke]>UWI>[Jono Cowgill]
+4:[Jono Cowgill]
+3:[Tom Nordyke]
+3:UWI>[Tom Nordyke]
+2:[Jono Cowgill]>[Tom Nordyke]
+2:UWI>[Tom Nordyke]>[Jono Cowgill]
+2:[Jono Cowgill]>UWI
+2:UWI
+1:[Jono Cowgill]
+1:UWI
+1:[Tom Nordyke]>[Jono Cowgill]

@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 11512}
+#------ candlines ------
+=[Bishop, Click]:[Bishop, Click]
+=[Williams, Robert "Bert"]:[Williams, Robert "Bert"]
+=[Verhagen, Elijah M.]:[Verhagen, Elijah M.]
+#------- votelines ------
+5726:[Bishop, Click]
+2535:[Verhagen, Elijah M.]
+1784:[Williams, Robert "Bert"]
+1465:
+1:[Verhagen, Elijah M.]=[Williams, Robert "Bert"]=[Bishop, Click]
+1:[Verhagen, Elijah M.]=[Bishop, Click]

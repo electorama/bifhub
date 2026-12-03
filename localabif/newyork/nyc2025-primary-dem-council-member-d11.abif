@@ -1,0 +1,36 @@
+#------- metadata -------
+{ballotcount: 117938}
+{title: "NYC 2025 Democratic Primary - DEM Council Member District 11 (District 11)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Council Member District 11"}
+{emptyballotcount: 98363}
+#------ candlines ------
+=ED254520:[Eric Dinowitz]
+=DH256525:[Danielle Herbert-Guggenheim]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+9689:ED254520
+3922:ED254520>DH256525
+3141:DH256525
+2168:DH256525>ED254520
+183:ED254520
+83:CANDWrite-in
+70:ED254520>DH256525>CANDWrite-in
+58:DH256525>CANDWrite-in
+41:DH256525
+37:ED254520>CANDWrite-in
+37:DH256525>ED254520>CANDWrite-in
+28:ED254520
+17:ED254520>CANDWrite-in>DH256525
+14:DH256525>CANDWrite-in>ED254520
+14:DH256525>ED254520
+11:CANDWrite-in>ED254520
+11:ED254520>DH256525
+10:CANDWrite-in>DH256525>ED254520
+8:DH256525
+8:CANDWrite-in>ED254520>DH256525
+8:ED254520>DH256525
+7:CANDWrite-in>DH256525
+4:DH256525>ED254520
+3:DH256525>CANDWrite-in
+2:ED254520>CANDWrite-in
+1:CANDWrite-in

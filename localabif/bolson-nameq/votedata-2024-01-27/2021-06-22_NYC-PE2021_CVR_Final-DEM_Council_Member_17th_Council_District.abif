@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 9022}
+#------ candlines ------
+=[Helen Hines]:[Helen Hines]
+=[Rafael Salamanca Jr.]:[Rafael Salamanca Jr.]
+#------- votelines ------
+2711:[Rafael Salamanca Jr.]
+2415:[Rafael Salamanca Jr.]>[Helen Hines]
+1846:[Helen Hines]>[Rafael Salamanca Jr.]
+1511:[Helen Hines]
+126:[Rafael Salamanca Jr.]
+76:[Rafael Salamanca Jr.]>[Helen Hines]
+71:[Rafael Salamanca Jr.]
+70:[Helen Hines]
+54:[Rafael Salamanca Jr.]>[Helen Hines]
+51:[Helen Hines]>[Rafael Salamanca Jr.]
+49:[Helen Hines]>[Rafael Salamanca Jr.]
+42:[Helen Hines]

@@ -1,0 +1,132 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 95625}
+#------ candlines ------
+=[Steve Brandt]:[Steve Brandt]
+=[Pine Salica]:[Pine Salica]
+=[Samantha "Sam" Pree-Stinson]:[Samantha "Sam" Pree-Stinson]
+=[Kevin Nikiforakis]:[Kevin Nikiforakis]
+=UWI:[UWI]
+#------- votelines ------
+23119:[Steve Brandt]
+9273:[Samantha "Sam" Pree-Stinson]
+5358:[Pine Salica]>[Samantha "Sam" Pree-Stinson]>[Steve Brandt]
+4829:[Pine Salica]
+4228:[Steve Brandt]>[Pine Salica]
+3324:[Pine Salica]>[Samantha "Sam" Pree-Stinson]
+3318:[Samantha "Sam" Pree-Stinson]>[Pine Salica]>[Steve Brandt]
+3148:[Samantha "Sam" Pree-Stinson]>[Pine Salica]
+2578:[Steve Brandt]>[Samantha "Sam" Pree-Stinson]
+2505:[Pine Salica]>[Steve Brandt]
+2389:[Steve Brandt]>[Samantha "Sam" Pree-Stinson]>[Pine Salica]
+2361:[Samantha "Sam" Pree-Stinson]>[Pine Salica]>[Kevin Nikiforakis]
+2250:[Steve Brandt]>[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]
+2235:[Kevin Nikiforakis]
+2229:[Steve Brandt]>[Pine Salica]>[Samantha "Sam" Pree-Stinson]
+2140:[Pine Salica]>[Steve Brandt]>[Samantha "Sam" Pree-Stinson]
+2013:[Samantha "Sam" Pree-Stinson]>[Steve Brandt]>[Pine Salica]
+1716:[Steve Brandt]>[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]
+1697:[Samantha "Sam" Pree-Stinson]>[Steve Brandt]
+1441:[Samantha "Sam" Pree-Stinson]>[Steve Brandt]>[Kevin Nikiforakis]
+1405:[Steve Brandt]>[Kevin Nikiforakis]
+1306:[Steve Brandt]>[Kevin Nikiforakis]>[Pine Salica]
+1042:[Pine Salica]>[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]
+914:[Steve Brandt]>[Pine Salica]>[Kevin Nikiforakis]
+881:[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]>[Steve Brandt]
+847:[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]>[Pine Salica]
+672:UWI
+643:[Pine Salica]>[Steve Brandt]>[Kevin Nikiforakis]
+607:[Kevin Nikiforakis]>[Steve Brandt]>[Samantha "Sam" Pree-Stinson]
+530:[Kevin Nikiforakis]>[Steve Brandt]>[Pine Salica]
+517:[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]>[Pine Salica]
+452:[Kevin Nikiforakis]>[Steve Brandt]
+428:[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]>[Steve Brandt]
+368:[Pine Salica]>[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]
+311:[Kevin Nikiforakis]>[Pine Salica]>[Samantha "Sam" Pree-Stinson]
+285:[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]
+279:[Kevin Nikiforakis]>[Pine Salica]>[Steve Brandt]
+231:[Pine Salica]>[Kevin Nikiforakis]>[Steve Brandt]
+203:[Steve Brandt]>UWI
+203:[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]
+124:[Pine Salica]>[Kevin Nikiforakis]
+111:[Kevin Nikiforakis]>[Pine Salica]
+84:[Samantha "Sam" Pree-Stinson]>[Pine Salica]>UWI
+80:[Samantha "Sam" Pree-Stinson]>UWI
+77:[Pine Salica]>[Samantha "Sam" Pree-Stinson]>UWI
+76:[Steve Brandt]>[Kevin Nikiforakis]>UWI
+65:[Steve Brandt]>[Pine Salica]>UWI
+37:[Pine Salica]>UWI
+36:[Samantha "Sam" Pree-Stinson]>[Steve Brandt]>UWI
+35:[Steve Brandt]>[Kevin Nikiforakis]
+35:[Steve Brandt]>[Samantha "Sam" Pree-Stinson]>UWI
+34:[Pine Salica]>[Steve Brandt]>UWI
+32:[Samantha "Sam" Pree-Stinson]
+30:[Steve Brandt]
+28:[Samantha "Sam" Pree-Stinson]>[Steve Brandt]
+27:[Steve Brandt]>[Samantha "Sam" Pree-Stinson]
+26:[Kevin Nikiforakis]>UWI
+24:[Kevin Nikiforakis]>[Steve Brandt]>UWI
+24:[Samantha "Sam" Pree-Stinson]>[Pine Salica]
+22:[Pine Salica]
+20:[Steve Brandt]>[Pine Salica]
+18:[Kevin Nikiforakis]
+16:[Kevin Nikiforakis]>[Steve Brandt]
+16:[Steve Brandt]
+15:[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]
+12:UWI>[Samantha "Sam" Pree-Stinson]>[Pine Salica]
+12:[Kevin Nikiforakis]>[Pine Salica]
+11:[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]
+11:[Pine Salica]>[Samantha "Sam" Pree-Stinson]
+10:[Pine Salica]>[Steve Brandt]
+10:UWI>[Steve Brandt]>[Kevin Nikiforakis]
+9:[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]
+9:[Kevin Nikiforakis]
+9:[Pine Salica]
+8:UWI>[Steve Brandt]
+7:[Pine Salica]>[Kevin Nikiforakis]>UWI
+7:UWI>[Steve Brandt]>[Pine Salica]
+7:[Samantha "Sam" Pree-Stinson]>[Pine Salica]
+6:UWI>[Steve Brandt]>[Samantha "Sam" Pree-Stinson]
+6:[Steve Brandt]>[Pine Salica]
+6:[Steve Brandt]>UWI>[Samantha "Sam" Pree-Stinson]
+6:[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]>UWI
+6:[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]>UWI
+6:[Samantha "Sam" Pree-Stinson]>[Steve Brandt]
+5:UWI>[Pine Salica]>[Samantha "Sam" Pree-Stinson]
+5:[Pine Salica]>[Kevin Nikiforakis]
+5:[Steve Brandt]>[Kevin Nikiforakis]
+5:[Samantha "Sam" Pree-Stinson]>UWI>[Pine Salica]
+5:[Kevin Nikiforakis]>[Pine Salica]>UWI
+4:[Steve Brandt]>UWI>[Kevin Nikiforakis]
+4:[Steve Brandt]>[Samantha "Sam" Pree-Stinson]
+4:UWI>[Pine Salica]>[Steve Brandt]
+4:UWI>[Steve Brandt]
+4:UWI
+4:[Samantha "Sam" Pree-Stinson]
+4:UWI>[Samantha "Sam" Pree-Stinson]
+3:[Steve Brandt]>UWI>[Pine Salica]
+3:UWI
+3:[Pine Salica]>[Steve Brandt]
+3:UWI>[Kevin Nikiforakis]
+3:UWI>[Pine Salica]
+3:[Samantha "Sam" Pree-Stinson]>UWI>[Kevin Nikiforakis]
+3:[Pine Salica]>UWI>[Steve Brandt]
+2:[Steve Brandt]>UWI
+2:[Kevin Nikiforakis]>[Steve Brandt]
+2:UWI>[Kevin Nikiforakis]>[Steve Brandt]
+2:UWI>[Kevin Nikiforakis]
+2:UWI>[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]
+2:[Kevin Nikiforakis]>[Pine Salica]
+2:[Pine Salica]>[Kevin Nikiforakis]
+1:UWI>[Samantha "Sam" Pree-Stinson]
+1:[Pine Salica]>[Samantha "Sam" Pree-Stinson]
+1:[Samantha "Sam" Pree-Stinson]>[Kevin Nikiforakis]
+1:[Pine Salica]>UWI>[Samantha "Sam" Pree-Stinson]
+1:[Kevin Nikiforakis]>UWI>[Pine Salica]
+1:UWI>[Pine Salica]>[Kevin Nikiforakis]
+1:[Samantha "Sam" Pree-Stinson]>UWI>[Steve Brandt]
+1:UWI>[Kevin Nikiforakis]>[Pine Salica]
+1:[Samantha "Sam" Pree-Stinson]>UWI
+1:[Kevin Nikiforakis]>UWI
+1:[Steve Brandt]>UWI
+1:UWI>[Kevin Nikiforakis]>[Samantha "Sam" Pree-Stinson]

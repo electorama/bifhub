@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5632}
+#------ candlines ------
+=[Hopkins, Grier H.]:[Hopkins, Grier H.]
+=[Tomaszewski, Frank J.]:[Tomaszewski, Frank J.]
+=[DeMars, Nate]:[DeMars, Nate]
+#------- votelines ------
+2340:[Hopkins, Grier H.]
+2166:[Tomaszewski, Frank J.]
+738:[DeMars, Nate]
+388:

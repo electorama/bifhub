@@ -1,0 +1,19 @@
+#------- metadata -------
+{ballotcount: 14663}
+{emptyballotcount: 4682}
+{contestid: 16}
+{ballot_type: "choose_one"}
+{title: "BART BOARD OF DIRECTORS, DISTRICT 7 (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=VICTOR_E_FLORES:[VICTOR E. FLORES]
+=DANA_LANG:[DANA LANG]
+=Write_in:[Write-in]
+#------- votelines ------
+5837:VICTOR_E_FLORES
+4682:
+3970:DANA_LANG
+123:Write_in
+19:VICTOR_E_FLORES=DANA_LANG
+16:DANA_LANG=Write_in
+9:VICTOR_E_FLORES=Write_in
+7:VICTOR_E_FLORES=DANA_LANG=Write_in

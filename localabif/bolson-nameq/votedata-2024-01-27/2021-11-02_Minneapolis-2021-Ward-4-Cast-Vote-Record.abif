@@ -1,0 +1,52 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7261}
+#------ candlines ------
+=[LaTrisha Vetaw]:[LaTrisha Vetaw]
+=[Phillipe M. Cunningham]:[Phillipe M. Cunningham]
+=[Leslie Davis]:[Leslie Davis]
+=UWI:[UWI]
+#------- votelines ------
+2130:[LaTrisha Vetaw]
+944:[Phillipe M. Cunningham]
+640:[LaTrisha Vetaw]>[Phillipe M. Cunningham]>[Leslie Davis]
+599:[Phillipe M. Cunningham]>[LaTrisha Vetaw]
+589:[LaTrisha Vetaw]>[Phillipe M. Cunningham]
+501:[LaTrisha Vetaw]>[Leslie Davis]>[Phillipe M. Cunningham]
+404:[Phillipe M. Cunningham]>[LaTrisha Vetaw]>[Leslie Davis]
+361:[LaTrisha Vetaw]>[Leslie Davis]
+304:[Leslie Davis]
+117:[Phillipe M. Cunningham]>[Leslie Davis]>[LaTrisha Vetaw]
+115:[Leslie Davis]>[LaTrisha Vetaw]>[Phillipe M. Cunningham]
+86:[Leslie Davis]>[LaTrisha Vetaw]
+80:[Leslie Davis]>[Phillipe M. Cunningham]>[LaTrisha Vetaw]
+72:[LaTrisha Vetaw]>[Leslie Davis]>UWI
+55:[Phillipe M. Cunningham]>[Leslie Davis]
+35:[LaTrisha Vetaw]>UWI
+32:[Phillipe M. Cunningham]>[LaTrisha Vetaw]>UWI
+31:[LaTrisha Vetaw]>[Phillipe M. Cunningham]>UWI
+24:[Phillipe M. Cunningham]>UWI
+20:[Leslie Davis]>[Phillipe M. Cunningham]
+16:UWI
+14:[Leslie Davis]>UWI
+13:[Phillipe M. Cunningham]>[LaTrisha Vetaw]
+12:[LaTrisha Vetaw]>[Phillipe M. Cunningham]
+11:[LaTrisha Vetaw]>[Leslie Davis]
+8:[Leslie Davis]>[LaTrisha Vetaw]>UWI
+7:[Phillipe M. Cunningham]>[Leslie Davis]>UWI
+6:[LaTrisha Vetaw]
+5:[LaTrisha Vetaw]>UWI>[Leslie Davis]
+4:[Leslie Davis]
+4:[Leslie Davis]>[Phillipe M. Cunningham]
+4:[Phillipe M. Cunningham]
+3:[LaTrisha Vetaw]
+3:[LaTrisha Vetaw]>UWI>[Phillipe M. Cunningham]
+3:[Leslie Davis]>[LaTrisha Vetaw]
+2:UWI>[Phillipe M. Cunningham]
+1:UWI>[Phillipe M. Cunningham]
+1:[Phillipe M. Cunningham]>UWI>[LaTrisha Vetaw]
+1:[LaTrisha Vetaw]>UWI
+1:UWI>[Leslie Davis]
+1:UWI
+1:[Leslie Davis]>[Phillipe M. Cunningham]>UWI
+1:UWI

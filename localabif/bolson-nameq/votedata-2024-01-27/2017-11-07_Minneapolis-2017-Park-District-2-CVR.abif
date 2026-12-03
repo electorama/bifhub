@@ -1,0 +1,32 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8934}
+#------ candlines ------
+=[Kale Severson]:[Kale Severson]
+=[Mike Talley Tate]:[Mike Talley Tate]
+=UWI:[UWI]
+#------- votelines ------
+2405:[Kale Severson]>[Mike Talley Tate]
+2385:[Kale Severson]
+1814:[Mike Talley Tate]
+1720:[Mike Talley Tate]>[Kale Severson]
+186:[Kale Severson]>[Mike Talley Tate]>UWI
+135:[Mike Talley Tate]>[Kale Severson]>UWI
+55:UWI
+50:[Kale Severson]>UWI
+37:[Mike Talley Tate]>UWI
+36:[Kale Severson]>[Mike Talley Tate]
+33:[Mike Talley Tate]>[Kale Severson]
+18:[Mike Talley Tate]>UWI>[Kale Severson]
+12:[Mike Talley Tate]
+9:[Kale Severson]>UWI>[Mike Talley Tate]
+7:[Kale Severson]
+5:[Kale Severson]
+5:UWI>[Kale Severson]>[Mike Talley Tate]
+5:UWI>[Mike Talley Tate]>[Kale Severson]
+4:[Mike Talley Tate]>UWI
+4:[Kale Severson]>[Mike Talley Tate]
+3:[Mike Talley Tate]
+2:UWI>[Mike Talley Tate]
+2:[Mike Talley Tate]>[Kale Severson]
+2:[Kale Severson]>UWI

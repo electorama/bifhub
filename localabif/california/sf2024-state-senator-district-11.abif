@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 412121}
+{emptyballotcount: 42901}
+{contestid: 9}
+{ballot_type: "choose_one"}
+{title: "STATE SENATOR, DISTRICT 11 (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=SCOTT_WIENER:[SCOTT WIENER]
+=YVETTE_CORKREAN:[YVETTE CORKREAN]
+#------- votelines ------
+290964:SCOTT_WIENER
+77874:YVETTE_CORKREAN
+42901:
+382:SCOTT_WIENER=YVETTE_CORKREAN

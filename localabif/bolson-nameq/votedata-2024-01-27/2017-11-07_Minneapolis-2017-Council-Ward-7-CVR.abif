@@ -1,0 +1,95 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 9090}
+#------ candlines ------
+=[Lisa Goodman]:[Lisa Goodman]
+=[Janne Flisrand]:[Janne Flisrand]
+=[Joe Kovacs]:[Joe Kovacs]
+=[Teqen Zéa-Aida]:[Teqen Zéa-Aida]
+=UWI:[UWI]
+#------- votelines ------
+1919:[Lisa Goodman]
+1003:[Lisa Goodman]>[Janne Flisrand]>[Teqen Zéa-Aida]
+642:[Janne Flisrand]>[Teqen Zéa-Aida]>[Lisa Goodman]
+595:[Lisa Goodman]>[Janne Flisrand]
+582:[Janne Flisrand]>[Lisa Goodman]>[Teqen Zéa-Aida]
+522:[Janne Flisrand]
+462:[Lisa Goodman]>[Teqen Zéa-Aida]>[Janne Flisrand]
+431:[Janne Flisrand]>[Teqen Zéa-Aida]
+357:[Janne Flisrand]>[Lisa Goodman]
+243:[Teqen Zéa-Aida]>[Janne Flisrand]>[Lisa Goodman]
+238:[Teqen Zéa-Aida]>[Lisa Goodman]>[Janne Flisrand]
+234:[Joe Kovacs]
+210:[Lisa Goodman]>[Joe Kovacs]
+177:[Lisa Goodman]>[Teqen Zéa-Aida]
+130:[Teqen Zéa-Aida]
+126:[Joe Kovacs]>[Lisa Goodman]
+120:[Teqen Zéa-Aida]>[Janne Flisrand]
+105:[Lisa Goodman]>[Janne Flisrand]>[Joe Kovacs]
+93:[Lisa Goodman]>[Joe Kovacs]>[Janne Flisrand]
+90:[Janne Flisrand]>[Teqen Zéa-Aida]>[Joe Kovacs]
+70:[Lisa Goodman]>[Joe Kovacs]>[Teqen Zéa-Aida]
+61:[Joe Kovacs]>[Lisa Goodman]>[Janne Flisrand]
+56:[Lisa Goodman]>[Teqen Zéa-Aida]>[Joe Kovacs]
+48:[Teqen Zéa-Aida]>[Lisa Goodman]
+44:[Janne Flisrand]>[Lisa Goodman]>[Joe Kovacs]
+44:[Janne Flisrand]>[Joe Kovacs]>[Teqen Zéa-Aida]
+40:[Janne Flisrand]>[Teqen Zéa-Aida]>UWI
+39:[Teqen Zéa-Aida]>[Janne Flisrand]>[Joe Kovacs]
+32:[Joe Kovacs]>[Janne Flisrand]>[Teqen Zéa-Aida]
+29:[Joe Kovacs]>[Janne Flisrand]>[Lisa Goodman]
+29:[Janne Flisrand]>[Joe Kovacs]>[Lisa Goodman]
+28:[Joe Kovacs]>[Janne Flisrand]
+27:[Janne Flisrand]>[Joe Kovacs]
+22:[Joe Kovacs]>[Lisa Goodman]>[Teqen Zéa-Aida]
+16:[Teqen Zéa-Aida]>[Janne Flisrand]>UWI
+16:[Joe Kovacs]>[Teqen Zéa-Aida]>[Janne Flisrand]
+15:[Joe Kovacs]>[Teqen Zéa-Aida]>[Lisa Goodman]
+14:[Teqen Zéa-Aida]>[Joe Kovacs]>[Janne Flisrand]
+13:[Joe Kovacs]>UWI
+12:[Teqen Zéa-Aida]>[Lisa Goodman]>[Joe Kovacs]
+11:[Lisa Goodman]>UWI
+10:[Lisa Goodman]>[Joe Kovacs]>UWI
+8:[Teqen Zéa-Aida]>[Joe Kovacs]>[Lisa Goodman]
+8:[Janne Flisrand]>[Lisa Goodman]>UWI
+8:[Lisa Goodman]>[Janne Flisrand]
+7:UWI
+7:[Joe Kovacs]>[Teqen Zéa-Aida]
+7:[Lisa Goodman]>[Teqen Zéa-Aida]>UWI
+7:[Joe Kovacs]>[Lisa Goodman]>UWI
+6:[Lisa Goodman]>[Janne Flisrand]>UWI
+6:[Teqen Zéa-Aida]>[Joe Kovacs]
+5:[Teqen Zéa-Aida]>[Lisa Goodman]>UWI
+5:[Janne Flisrand]>UWI
+4:[Janne Flisrand]>[Lisa Goodman]
+4:[Lisa Goodman]
+4:[Lisa Goodman]>[Teqen Zéa-Aida]
+4:[Lisa Goodman]
+4:[Teqen Zéa-Aida]>UWI
+3:[Joe Kovacs]
+3:[Janne Flisrand]>[Joe Kovacs]>UWI
+3:[Teqen Zéa-Aida]>[Lisa Goodman]
+2:[Joe Kovacs]>[Teqen Zéa-Aida]
+2:[Joe Kovacs]>[Janne Flisrand]
+2:[Joe Kovacs]>UWI>[Janne Flisrand]
+2:[Lisa Goodman]>UWI>[Teqen Zéa-Aida]
+2:[Lisa Goodman]>[Joe Kovacs]
+2:[Janne Flisrand]>[Teqen Zéa-Aida]
+2:[Joe Kovacs]>[Janne Flisrand]>UWI
+2:UWI>[Lisa Goodman]>[Janne Flisrand]
+1:UWI>[Lisa Goodman]>[Teqen Zéa-Aida]
+1:[Lisa Goodman]>UWI>[Joe Kovacs]
+1:UWI>[Janne Flisrand]
+1:[Teqen Zéa-Aida]>[Janne Flisrand]
+1:UWI>[Janne Flisrand]>[Lisa Goodman]
+1:[Janne Flisrand]>[Teqen Zéa-Aida]
+1:UWI
+1:[Teqen Zéa-Aida]>UWI>[Janne Flisrand]
+1:[Janne Flisrand]>UWI>[Teqen Zéa-Aida]
+1:[Joe Kovacs]>UWI>[Lisa Goodman]
+1:UWI>[Joe Kovacs]>[Lisa Goodman]
+1:[Lisa Goodman]>UWI>[Janne Flisrand]
+1:[Lisa Goodman]>[Janne Flisrand]
+1:[Janne Flisrand]
+1:[Teqen Zéa-Aida]
+1:[Janne Flisrand]>UWI

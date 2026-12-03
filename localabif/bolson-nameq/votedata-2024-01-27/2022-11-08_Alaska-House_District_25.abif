@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8378}
+#------ candlines ------
+=[Johnson, DeLena M.]:[Johnson, DeLena M.]
+=[Wood, Lawrence D.]:[Wood, Lawrence D.]
+=Write-in:[Write-in]
+#------- votelines ------
+5675:[Johnson, DeLena M.]
+1515:[Wood, Lawrence D.]
+1084:
+104:Write-in

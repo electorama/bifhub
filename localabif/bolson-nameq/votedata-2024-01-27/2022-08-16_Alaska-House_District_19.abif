@@ -1,0 +1,11 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 2606}
+#------ candlines ------
+=[Mina, Genevieve G.]:[Mina, Genevieve G.]
+=[Wyatt, Russell O.]:[Wyatt, Russell O.]
+#------- votelines ------
+1516:[Mina, Genevieve G.]
+638:
+451:[Wyatt, Russell O.]
+1:[Mina, Genevieve G.]=[Wyatt, Russell O.]

@@ -1,0 +1,61 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 16238}
+#------ candlines ------
+=[Steffanie Musich]:[Steffanie Musich]
+=[Bill Shroyer]:[Bill Shroyer]
+=[Andrea Fahrenkrug]:[Andrea Fahrenkrug]
+=UWI:[UWI]
+#------- votelines ------
+4332:[Steffanie Musich]
+2064:[Steffanie Musich]>[Andrea Fahrenkrug]>[Bill Shroyer]
+1406:[Bill Shroyer]
+1260:[Steffanie Musich]>[Bill Shroyer]>[Andrea Fahrenkrug]
+1047:[Andrea Fahrenkrug]>[Steffanie Musich]>[Bill Shroyer]
+1003:[Steffanie Musich]>[Bill Shroyer]
+798:[Bill Shroyer]>[Steffanie Musich]>[Andrea Fahrenkrug]
+687:[Steffanie Musich]>[Andrea Fahrenkrug]
+666:[Andrea Fahrenkrug]
+596:[Bill Shroyer]>[Andrea Fahrenkrug]
+587:[Bill Shroyer]>[Andrea Fahrenkrug]>[Steffanie Musich]
+521:[Bill Shroyer]>[Steffanie Musich]
+397:[Andrea Fahrenkrug]>[Bill Shroyer]>[Steffanie Musich]
+324:[Andrea Fahrenkrug]>[Steffanie Musich]
+214:[Andrea Fahrenkrug]>[Bill Shroyer]
+77:UWI
+49:[Steffanie Musich]>UWI
+34:[Steffanie Musich]>[Bill Shroyer]>UWI
+33:[Bill Shroyer]>[Andrea Fahrenkrug]>UWI
+22:[Bill Shroyer]>UWI
+15:[Steffanie Musich]>[Andrea Fahrenkrug]>UWI
+13:[Bill Shroyer]>[Steffanie Musich]>UWI
+12:[Andrea Fahrenkrug]>[Bill Shroyer]>UWI
+12:[Andrea Fahrenkrug]>[Steffanie Musich]>UWI
+9:[Andrea Fahrenkrug]>UWI
+8:[Steffanie Musich]>[Andrea Fahrenkrug]
+6:[Steffanie Musich]>[Bill Shroyer]
+4:[Bill Shroyer]
+4:[Steffanie Musich]>UWI>[Andrea Fahrenkrug]
+3:[Andrea Fahrenkrug]>[Steffanie Musich]
+3:[Bill Shroyer]>[Andrea Fahrenkrug]
+3:[Andrea Fahrenkrug]>[Bill Shroyer]
+3:[Bill Shroyer]>[Steffanie Musich]
+2:[Steffanie Musich]
+2:UWI>[Steffanie Musich]>[Bill Shroyer]
+2:UWI>[Steffanie Musich]
+2:UWI>[Steffanie Musich]>[Andrea Fahrenkrug]
+2:[Steffanie Musich]>UWI>[Bill Shroyer]
+2:UWI>[Andrea Fahrenkrug]>[Bill Shroyer]
+2:UWI>[Bill Shroyer]>[Steffanie Musich]
+1:[Bill Shroyer]>UWI>[Steffanie Musich]
+1:UWI>[Steffanie Musich]
+1:[Bill Shroyer]>UWI
+1:UWI>[Bill Shroyer]
+1:[Bill Shroyer]>[Andrea Fahrenkrug]
+1:[Andrea Fahrenkrug]
+1:UWI
+1:[Andrea Fahrenkrug]>[Steffanie Musich]
+1:[Bill Shroyer]>UWI>[Andrea Fahrenkrug]
+1:[Andrea Fahrenkrug]>[Bill Shroyer]
+1:UWI>[Bill Shroyer]>[Andrea Fahrenkrug]
+1:[Andrea Fahrenkrug]>UWI>[Steffanie Musich]

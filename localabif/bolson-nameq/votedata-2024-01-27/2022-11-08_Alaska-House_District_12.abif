@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6774}
+#------ candlines ------
+=[McDonald, Jay]:[McDonald, Jay]
+=[Schrage, Calvin R.]:[Schrage, Calvin R.]
+=Write-in:[Write-in]
+#------- votelines ------
+3820:[Schrage, Calvin R.]
+2652:[McDonald, Jay]
+297:
+5:Write-in

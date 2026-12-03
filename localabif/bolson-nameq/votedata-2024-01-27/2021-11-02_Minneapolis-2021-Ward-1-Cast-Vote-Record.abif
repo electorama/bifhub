@@ -1,0 +1,98 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 11438}
+#------ candlines ------
+=[Kevin Reich]:[Kevin Reich]
+=[Calvin L Carpenter]:[Calvin L Carpenter]
+=[Thomas E Wortman]:[Thomas E Wortman]
+=[Elliott Payne]:[Elliott Payne]
+=UWI:[UWI]
+#------- votelines ------
+2504:[Elliott Payne]
+2338:[Kevin Reich]
+1062:[Elliott Payne]>[Kevin Reich]
+949:[Elliott Payne]>[Kevin Reich]>[Thomas E Wortman]
+860:[Kevin Reich]>[Elliott Payne]>[Thomas E Wortman]
+698:[Kevin Reich]>[Elliott Payne]
+374:[Elliott Payne]>[Thomas E Wortman]>[Kevin Reich]
+326:[Calvin L Carpenter]
+315:[Kevin Reich]>[Thomas E Wortman]>[Elliott Payne]
+217:[Elliott Payne]>[Thomas E Wortman]
+156:[Elliott Payne]>[Thomas E Wortman]>[Calvin L Carpenter]
+145:[Kevin Reich]>[Calvin L Carpenter]
+124:[Kevin Reich]>[Thomas E Wortman]
+97:[Kevin Reich]>[Thomas E Wortman]>[Calvin L Carpenter]
+95:[Kevin Reich]>[Calvin L Carpenter]>[Thomas E Wortman]
+94:[Thomas E Wortman]
+91:[Kevin Reich]>[Elliott Payne]>[Calvin L Carpenter]
+78:[Thomas E Wortman]>[Elliott Payne]>[Kevin Reich]
+69:[Kevin Reich]>[Calvin L Carpenter]>[Elliott Payne]
+61:[Calvin L Carpenter]>[Kevin Reich]
+58:[Elliott Payne]>[Kevin Reich]>[Calvin L Carpenter]
+46:[Elliott Payne]>[Calvin L Carpenter]>[Thomas E Wortman]
+45:[Thomas E Wortman]>[Kevin Reich]
+45:[Thomas E Wortman]>[Kevin Reich]>[Elliott Payne]
+41:[Elliott Payne]>[Calvin L Carpenter]>[Kevin Reich]
+40:[Elliott Payne]>UWI
+35:[Calvin L Carpenter]>[Elliott Payne]>[Thomas E Wortman]
+33:[Calvin L Carpenter]>[Kevin Reich]>[Thomas E Wortman]
+31:[Calvin L Carpenter]>[Thomas E Wortman]>[Elliott Payne]
+31:[Calvin L Carpenter]>[Kevin Reich]>[Elliott Payne]
+26:[Calvin L Carpenter]>UWI
+25:[Calvin L Carpenter]>[Thomas E Wortman]>[Kevin Reich]
+25:[Calvin L Carpenter]>[Elliott Payne]>[Kevin Reich]
+20:[Thomas E Wortman]>[Elliott Payne]>[Calvin L Carpenter]
+18:[Thomas E Wortman]>[Kevin Reich]>[Calvin L Carpenter]
+17:[Thomas E Wortman]>[Calvin L Carpenter]>[Elliott Payne]
+17:[Kevin Reich]>UWI
+16:[Elliott Payne]>[Calvin L Carpenter]
+16:[Kevin Reich]>[Calvin L Carpenter]>UWI
+15:UWI
+14:[Thomas E Wortman]>[Elliott Payne]
+14:[Calvin L Carpenter]>[Thomas E Wortman]
+13:[Elliott Payne]>[Kevin Reich]>UWI
+13:[Thomas E Wortman]>[Calvin L Carpenter]>[Kevin Reich]
+11:[Elliott Payne]>[Thomas E Wortman]>UWI
+11:[Elliott Payne]>[Kevin Reich]
+10:[Thomas E Wortman]>[Calvin L Carpenter]
+10:[Kevin Reich]>[Elliott Payne]>UWI
+9:[Calvin L Carpenter]>[Elliott Payne]
+7:[Kevin Reich]>[Thomas E Wortman]
+7:[Kevin Reich]
+6:[Calvin L Carpenter]>[Kevin Reich]>UWI
+4:[Elliott Payne]>[Thomas E Wortman]
+4:[Kevin Reich]>[Elliott Payne]
+3:[Thomas E Wortman]
+3:[Kevin Reich]>[Calvin L Carpenter]
+3:[Kevin Reich]
+3:[Calvin L Carpenter]>[Thomas E Wortman]
+3:[Elliott Payne]
+3:[Calvin L Carpenter]>UWI>[Thomas E Wortman]
+2:[Thomas E Wortman]>UWI
+2:[Elliott Payne]
+2:[Calvin L Carpenter]>UWI>[Kevin Reich]
+2:[Calvin L Carpenter]>[Elliott Payne]>UWI
+2:[Calvin L Carpenter]>[Kevin Reich]
+2:UWI>[Kevin Reich]
+1:[Calvin L Carpenter]
+1:[Elliott Payne]>[Calvin L Carpenter]
+1:[Kevin Reich]>UWI>[Thomas E Wortman]
+1:[Calvin L Carpenter]>[Kevin Reich]
+1:[Kevin Reich]>[Thomas E Wortman]>UWI
+1:[Thomas E Wortman]>[Calvin L Carpenter]
+1:UWI>[Elliott Payne]
+1:[Thomas E Wortman]>[Calvin L Carpenter]>UWI
+1:[Calvin L Carpenter]
+1:[Elliott Payne]>UWI
+1:[Thomas E Wortman]>[Kevin Reich]
+1:[Kevin Reich]>UWI
+1:[Kevin Reich]>UWI>[Elliott Payne]
+1:[Calvin L Carpenter]>UWI
+1:[Thomas E Wortman]>[Elliott Payne]>UWI
+1:[Elliott Payne]>UWI>[Kevin Reich]
+1:UWI>[Thomas E Wortman]>[Kevin Reich]
+1:UWI>[Calvin L Carpenter]
+1:UWI>[Calvin L Carpenter]>[Elliott Payne]
+1:[Elliott Payne]>[Thomas E Wortman]
+1:UWI>[Kevin Reich]>[Calvin L Carpenter]
+1:UWI>[Kevin Reich]>[Elliott Payne]

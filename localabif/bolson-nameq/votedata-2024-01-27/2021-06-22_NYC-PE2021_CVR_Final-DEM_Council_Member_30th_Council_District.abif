@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 9587}
+#------ candlines ------
+=[Robert F. Holden]:[Robert F. Holden]
+=[Juan D. Ardila]:[Juan D. Ardila]
+#------- votelines ------
+3522:[Robert F. Holden]
+2897:[Juan D. Ardila]
+1558:[Robert F. Holden]>[Juan D. Ardila]
+1322:[Juan D. Ardila]>[Robert F. Holden]
+88:[Robert F. Holden]
+59:[Robert F. Holden]>[Juan D. Ardila]
+40:[Juan D. Ardila]>[Robert F. Holden]
+39:[Juan D. Ardila]
+22:[Juan D. Ardila]
+16:[Robert F. Holden]>[Juan D. Ardila]
+14:[Juan D. Ardila]>[Robert F. Holden]
+10:[Robert F. Holden]

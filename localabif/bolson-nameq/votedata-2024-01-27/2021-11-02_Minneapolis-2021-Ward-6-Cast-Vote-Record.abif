@@ -1,0 +1,34 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6311}
+#------ candlines ------
+=[Jamal Osman]:[Jamal Osman]
+=[A. Bihi]:[A. Bihi]
+=UWI:[UWI]
+#------- votelines ------
+2678:[Jamal Osman]
+1833:[A. Bihi]
+956:[Jamal Osman]>[A. Bihi]
+568:[A. Bihi]>[Jamal Osman]
+62:UWI
+42:[Jamal Osman]>[A. Bihi]>UWI
+27:[A. Bihi]>[Jamal Osman]>UWI
+25:[Jamal Osman]>[A. Bihi]
+21:[A. Bihi]>[Jamal Osman]
+20:[Jamal Osman]
+16:[Jamal Osman]>UWI
+14:[A. Bihi]
+13:[A. Bihi]>UWI
+8:[Jamal Osman]
+5:UWI>[A. Bihi]>[Jamal Osman]
+3:[A. Bihi]>UWI>[Jamal Osman]
+3:[Jamal Osman]>UWI>[A. Bihi]
+3:[A. Bihi]>UWI
+2:UWI>[Jamal Osman]>[A. Bihi]
+2:[A. Bihi]
+2:UWI
+2:UWI>[Jamal Osman]
+2:UWI>[Jamal Osman]
+2:[Jamal Osman]>UWI
+1:UWI>[A. Bihi]
+1:UWI>[A. Bihi]

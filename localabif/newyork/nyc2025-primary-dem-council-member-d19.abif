@@ -1,0 +1,35 @@
+#------- metadata -------
+{ballotcount: 238248}
+{title: "NYC 2025 Democratic Primary - DEM Council Member District 19 (District 19)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Council Member District 19"}
+{emptyballotcount: 226669}
+#------ candlines ------
+=BC255955:[Benjamin Chou]
+=AJC258721:[Alexander J. Caruso]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+4506:BC255955
+3012:BC255955>AJC258721
+2246:AJC258721
+1402:AJC258721>BC255955
+80:BC255955>AJC258721>CANDWrite-in
+74:BC255955
+49:CANDWrite-in
+46:AJC258721
+45:AJC258721>BC255955>CANDWrite-in
+16:BC255955>CANDWrite-in
+16:AJC258721>BC255955
+11:BC255955
+10:BC255955>CANDWrite-in>AJC258721
+10:AJC258721>CANDWrite-in
+9:AJC258721>CANDWrite-in>BC255955
+9:AJC258721
+8:BC255955>AJC258721
+6:CANDWrite-in>AJC258721
+5:CANDWrite-in>BC255955>AJC258721
+5:BC255955>AJC258721
+4:CANDWrite-in>AJC258721>BC255955
+4:AJC258721>BC255955
+3:CANDWrite-in
+2:CANDWrite-in>BC255955
+1:BC255955>CANDWrite-in

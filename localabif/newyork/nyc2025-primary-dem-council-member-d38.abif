@@ -1,0 +1,37 @@
+#------- metadata -------
+{ballotcount: 396591}
+{title: "NYC 2025 Democratic Primary - DEM Council Member District 38 (District 38)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Council Member District 38"}
+{emptyballotcount: 382264}
+#------ candlines ------
+=LY257049:[Ling Ye]
+=AA257453:[Alexa Aviles]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+7052:AA257453
+2971:AA257453>LY257049
+2458:LY257049
+1415:LY257049>AA257453
+77:AA257453
+52:CANDWrite-in
+46:LY257049>AA257453>CANDWrite-in
+45:AA257453>CANDWrite-in
+44:AA257453>LY257049>CANDWrite-in
+39:LY257049
+23:AA257453>CANDWrite-in>LY257049
+18:LY257049>CANDWrite-in
+16:LY257049>CANDWrite-in>AA257453
+10:CANDWrite-in>AA257453
+10:AA257453
+10:LY257049>AA257453
+10:AA257453>LY257049
+5:CANDWrite-in>AA257453>LY257049
+4:CANDWrite-in>LY257049>AA257453
+4:CANDWrite-in>LY257049
+4:AA257453>LY257049
+3:AA257453>CANDWrite-in
+3:LY257049
+3:CANDWrite-in
+2:CANDWrite-in
+2:LY257049>AA257453
+1:CANDWrite-in>LY257049

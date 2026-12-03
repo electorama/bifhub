@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 185298}
+{emptyballotcount: 32840}
+{contestid: 13}
+{ballot_type: "choose_one"}
+{title: "STATE ASSEMBLY MEMBER, DISTRICT 19 (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=CATHERINE_STEFANI:[CATHERINE STEFANI]
+=DAVID_E_LEE:[DAVID E. LEE]
+#------- votelines ------
+95349:CATHERINE_STEFANI
+56834:DAVID_E_LEE
+32840:
+275:CATHERINE_STEFANI=DAVID_E_LEE

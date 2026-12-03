@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8220}
+#------ candlines ------
+=[Haase, Elijah D.]:[Haase, Elijah D.]
+=[Rauscher, George]:[Rauscher, George]
+=Write-in:[Write-in]
+#------- votelines ------
+5550:[Rauscher, George]
+1889:[Haase, Elijah D.]
+736:
+45:Write-in

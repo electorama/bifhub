@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 409515}
+{emptyballotcount: 36148}
+{contestid: 53}
+{ballot_type: "choose_one"}
+{title: "MEASURE O (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+312484:YES
+60238:NO
+36148:
+645:YES=NO

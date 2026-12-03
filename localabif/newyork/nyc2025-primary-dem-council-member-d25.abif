@@ -1,0 +1,35 @@
+#------- metadata -------
+{ballotcount: 238248}
+{title: "NYC 2025 Democratic Primary - DEM Council Member District 25 (District 25)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Council Member District 25"}
+{emptyballotcount: 223410}
+#------ candlines ------
+=SK255625:[Shekar Krishnan]
+=RJP258801:[Ricardo J. Pacheco]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+6908:SK255625
+2990:RJP258801
+2769:SK255625>RJP258801
+1543:RJP258801>SK255625
+94:SK255625>RJP258801>CANDWrite-in
+92:RJP258801>SK255625>CANDWrite-in
+77:SK255625
+72:CANDWrite-in
+72:RJP258801
+56:SK255625>CANDWrite-in
+37:SK255625>CANDWrite-in>RJP258801
+26:RJP258801>CANDWrite-in
+22:RJP258801>CANDWrite-in>SK255625
+16:SK255625
+10:CANDWrite-in>SK255625>RJP258801
+10:CANDWrite-in>SK255625
+9:CANDWrite-in>RJP258801
+7:RJP258801>SK255625
+7:SK255625>RJP258801
+6:CANDWrite-in>RJP258801>SK255625
+5:RJP258801>SK255625
+5:RJP258801
+2:SK255625>CANDWrite-in
+2:SK255625>RJP258801
+1:CANDWrite-in

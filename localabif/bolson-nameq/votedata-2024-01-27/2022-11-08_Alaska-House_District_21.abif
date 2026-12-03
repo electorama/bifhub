@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7313}
+#------ candlines ------
+=[Wolfe, Forrest M.]:[Wolfe, Forrest M.]
+=[Mears, Donna C.]:[Mears, Donna C.]
+=Write-in:[Write-in]
+#------- votelines ------
+3574:[Mears, Donna C.]
+3424:[Wolfe, Forrest M.]
+300:
+15:Write-in

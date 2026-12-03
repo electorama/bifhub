@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 3817}
+#------ candlines ------
+=[Foster, Neal W.]:[Foster, Neal W.]
+=[Ivanoff, Tyler L.]:[Ivanoff, Tyler L.]
+=Write-in:[Write-in]
+#------- votelines ------
+1858:[Foster, Neal W.]
+1765:[Ivanoff, Tyler L.]
+171:
+23:Write-in

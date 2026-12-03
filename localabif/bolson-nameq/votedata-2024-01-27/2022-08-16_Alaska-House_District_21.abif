@@ -1,0 +1,13 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5408}
+#------ candlines ------
+=[Mears, Donna C.]:[Mears, Donna C.]
+=[Wolfe, Forrest M.]:[Wolfe, Forrest M.]
+=[Sharrock, Patrick I. "Ian"]:[Sharrock, Patrick I. "Ian"]
+#------- votelines ------
+2344:[Mears, Donna C.]
+2302:[Wolfe, Forrest M.]
+508:
+252:[Sharrock, Patrick I. "Ian"]
+2:[Mears, Donna C.]=[Sharrock, Patrick I. "Ian"]

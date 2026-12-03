@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 2168}
+#------ candlines ------
+=[Stapp, Will B.]:[Stapp, Will B.]
+=[Lawrence, Van]:[Lawrence, Van]
+=[Givens, Timothy W.]:[Givens, Timothy W.]
+#------- votelines ------
+926:[Stapp, Will B.]
+645:[Lawrence, Van]
+393:[Givens, Timothy W.]
+204:

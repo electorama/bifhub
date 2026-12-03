@@ -1,0 +1,99 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 13353}
+#------ candlines ------
+=[Steve Fletcher]:[Steve Fletcher]
+=[Michael Rainville]:[Michael Rainville]
+=[Merv Moorhead]:[Merv Moorhead]
+=[Hope Hennessey]:[Hope Hennessey]
+=UWI:[UWI]
+#------- votelines ------
+2664:[Steve Fletcher]
+2410:[Michael Rainville]
+1324:[Michael Rainville]>[Merv Moorhead]
+785:[Steve Fletcher]>[Michael Rainville]>[Merv Moorhead]
+537:[Steve Fletcher]>[Michael Rainville]
+515:[Michael Rainville]>[Steve Fletcher]>[Merv Moorhead]
+445:[Hope Hennessey]
+430:[Michael Rainville]>[Merv Moorhead]>[Steve Fletcher]
+390:[Michael Rainville]>[Merv Moorhead]>[Hope Hennessey]
+377:[Michael Rainville]>[Steve Fletcher]
+374:[Steve Fletcher]>[Merv Moorhead]>[Michael Rainville]
+340:[Merv Moorhead]>[Michael Rainville]
+230:[Merv Moorhead]
+178:[Steve Fletcher]>[Hope Hennessey]
+175:[Steve Fletcher]>[Merv Moorhead]
+163:[Merv Moorhead]>[Michael Rainville]>[Steve Fletcher]
+155:[Steve Fletcher]>[Michael Rainville]>[Hope Hennessey]
+154:[Michael Rainville]>[Hope Hennessey]>[Merv Moorhead]
+144:[Merv Moorhead]>[Steve Fletcher]>[Michael Rainville]
+122:[Merv Moorhead]>[Michael Rainville]>[Hope Hennessey]
+118:[Michael Rainville]>[Steve Fletcher]>[Hope Hennessey]
+104:[Steve Fletcher]>[Hope Hennessey]>[Merv Moorhead]
+103:[Michael Rainville]>[Hope Hennessey]>[Steve Fletcher]
+96:[Michael Rainville]>[Hope Hennessey]
+94:[Steve Fletcher]>[Hope Hennessey]>[Michael Rainville]
+84:[Hope Hennessey]>[Steve Fletcher]>[Michael Rainville]
+78:[Steve Fletcher]>[Merv Moorhead]>[Hope Hennessey]
+72:[Hope Hennessey]>[Michael Rainville]>[Steve Fletcher]
+56:[Hope Hennessey]>[Merv Moorhead]>[Michael Rainville]
+47:[Hope Hennessey]>[Steve Fletcher]>[Merv Moorhead]
+47:[Hope Hennessey]>[Michael Rainville]>[Merv Moorhead]
+37:UWI
+37:[Merv Moorhead]>[Steve Fletcher]
+34:[Steve Fletcher]>UWI
+31:[Hope Hennessey]>[Michael Rainville]
+30:[Merv Moorhead]>[Steve Fletcher]>[Hope Hennessey]
+28:[Hope Hennessey]>[Steve Fletcher]
+28:[Michael Rainville]>[Merv Moorhead]>UWI
+26:[Merv Moorhead]>[Hope Hennessey]>[Steve Fletcher]
+26:[Merv Moorhead]>[Hope Hennessey]>[Michael Rainville]
+24:[Hope Hennessey]>[Merv Moorhead]>[Steve Fletcher]
+23:[Hope Hennessey]>UWI
+21:[Merv Moorhead]>[Hope Hennessey]
+20:[Michael Rainville]>UWI
+15:[Michael Rainville]
+13:[Michael Rainville]
+13:[Merv Moorhead]>[Michael Rainville]>UWI
+11:[Steve Fletcher]>[Hope Hennessey]>UWI
+9:[Michael Rainville]>[Merv Moorhead]
+8:[Steve Fletcher]>[Michael Rainville]>UWI
+8:[Michael Rainville]>[Steve Fletcher]>UWI
+8:[Hope Hennessey]>[Merv Moorhead]
+7:[Michael Rainville]>[Hope Hennessey]>UWI
+7:[Steve Fletcher]>[Merv Moorhead]>UWI
+6:[Michael Rainville]>[Steve Fletcher]
+6:[Steve Fletcher]>[Michael Rainville]
+6:[Steve Fletcher]
+4:[Merv Moorhead]
+4:[Steve Fletcher]
+4:[Hope Hennessey]
+3:[Steve Fletcher]>UWI>[Hope Hennessey]
+3:[Michael Rainville]>UWI>[Merv Moorhead]
+3:[Hope Hennessey]
+3:[Hope Hennessey]>[Michael Rainville]
+3:[Hope Hennessey]>[Merv Moorhead]>UWI
+2:[Merv Moorhead]>UWI
+2:[Hope Hennessey]>UWI>[Michael Rainville]
+2:UWI>[Hope Hennessey]
+2:[Merv Moorhead]>[Hope Hennessey]>UWI
+2:[Merv Moorhead]>[Steve Fletcher]
+2:[Hope Hennessey]>[Steve Fletcher]>UWI
+2:[Hope Hennessey]>[Steve Fletcher]
+2:[Steve Fletcher]>[Merv Moorhead]
+2:[Steve Fletcher]>[Hope Hennessey]
+1:[Merv Moorhead]>[Michael Rainville]
+1:[Merv Moorhead]
+1:[Steve Fletcher]>[Michael Rainville]
+1:[Merv Moorhead]>[Steve Fletcher]>UWI
+1:[Hope Hennessey]>[Merv Moorhead]
+1:[Steve Fletcher]>UWI
+1:UWI>[Steve Fletcher]
+1:[Michael Rainville]>[Hope Hennessey]
+1:[Hope Hennessey]>[Michael Rainville]>UWI
+1:UWI>[Steve Fletcher]
+1:UWI>[Michael Rainville]>[Merv Moorhead]
+1:[Hope Hennessey]>[Merv Moorhead]
+1:[Hope Hennessey]>UWI
+1:UWI>[Michael Rainville]>[Steve Fletcher]
+1:UWI>[Michael Rainville]

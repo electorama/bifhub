@@ -1,0 +1,11 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5015}
+#------ candlines ------
+=[Tilton, Cathy L.]:[Tilton, Cathy L.]
+=[Stokes, Daniel L.]:[Stokes, Daniel L.]
+#------- votelines ------
+3558:[Tilton, Cathy L.]
+859:[Stokes, Daniel L.]
+597:
+1:[Stokes, Daniel L.]=[Tilton, Cathy L.]

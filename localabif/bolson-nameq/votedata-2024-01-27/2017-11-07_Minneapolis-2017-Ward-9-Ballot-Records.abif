@@ -1,0 +1,93 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5519}
+#------ candlines ------
+=[Mohamed Farah]:[Mohamed Farah]
+=[Alondra Cano]:[Alondra Cano]
+=[Gary Schiff]:[Gary Schiff]
+=UWI:[UWI]
+=[Ronald W. Peterson]:[Ronald W. Peterson]
+#------- votelines ------
+714:[Alondra Cano]
+641:[Alondra Cano]>[Mohamed Farah]>[Gary Schiff]
+571:[Alondra Cano]>[Gary Schiff]>[Mohamed Farah]
+484:[Mohamed Farah]
+359:[Gary Schiff]>[Alondra Cano]>[Mohamed Farah]
+308:[Alondra Cano]>[Mohamed Farah]
+301:[Gary Schiff]>[Mohamed Farah]>[Alondra Cano]
+284:[Gary Schiff]
+254:[Gary Schiff]>[Mohamed Farah]
+244:[Alondra Cano]>[Gary Schiff]
+195:[Mohamed Farah]>[Alondra Cano]>[Gary Schiff]
+156:[Gary Schiff]>[Alondra Cano]
+146:[Mohamed Farah]>[Gary Schiff]>[Alondra Cano]
+97:[Gary Schiff]>[Mohamed Farah]>[Ronald W. Peterson]
+87:[Mohamed Farah]>[Alondra Cano]
+71:[Mohamed Farah]>[Gary Schiff]
+66:[Ronald W. Peterson]
+52:[Gary Schiff]>[Ronald W. Peterson]>[Mohamed Farah]
+30:[Gary Schiff]>[Ronald W. Peterson]
+29:[Alondra Cano]>[Mohamed Farah]>[Ronald W. Peterson]
+27:[Gary Schiff]>[Alondra Cano]>[Ronald W. Peterson]
+26:[Alondra Cano]>[Gary Schiff]>[Ronald W. Peterson]
+23:[Mohamed Farah]>[Gary Schiff]>[Ronald W. Peterson]
+22:[Alondra Cano]>UWI
+19:[Gary Schiff]>[Mohamed Farah]>UWI
+18:[Gary Schiff]>[Ronald W. Peterson]>[Alondra Cano]
+18:[Alondra Cano]>[Mohamed Farah]>UWI
+16:[Mohamed Farah]>[Alondra Cano]>[Ronald W. Peterson]
+15:[Ronald W. Peterson]>[Gary Schiff]
+15:[Mohamed Farah]>[Ronald W. Peterson]>[Alondra Cano]
+14:[Ronald W. Peterson]>[Gary Schiff]>[Mohamed Farah]
+12:[Ronald W. Peterson]>[Mohamed Farah]
+12:[Ronald W. Peterson]>[Gary Schiff]>[Alondra Cano]
+12:[Ronald W. Peterson]>[Mohamed Farah]>[Gary Schiff]
+11:[Alondra Cano]>[Ronald W. Peterson]>[Gary Schiff]
+10:UWI
+10:[Mohamed Farah]>[Ronald W. Peterson]
+9:[Mohamed Farah]>[Ronald W. Peterson]>[Gary Schiff]
+8:[Gary Schiff]>[Alondra Cano]>UWI
+7:[Gary Schiff]>UWI
+7:[Ronald W. Peterson]>[Alondra Cano]>[Mohamed Farah]
+7:[Alondra Cano]>[Gary Schiff]>UWI
+7:[Ronald W. Peterson]>[Mohamed Farah]>[Alondra Cano]
+7:[Ronald W. Peterson]>[Alondra Cano]>[Gary Schiff]
+6:[Alondra Cano]>[Gary Schiff]
+6:[Alondra Cano]>[Mohamed Farah]
+6:[Ronald W. Peterson]>[Alondra Cano]
+5:[Mohamed Farah]>[Gary Schiff]
+5:[Mohamed Farah]
+5:[Alondra Cano]>[Ronald W. Peterson]
+5:[Ronald W. Peterson]>UWI
+5:[Mohamed Farah]>[Alondra Cano]>UWI
+4:[Gary Schiff]>[Ronald W. Peterson]>UWI
+4:[Alondra Cano]>[Ronald W. Peterson]>UWI
+4:[Alondra Cano]>[Ronald W. Peterson]>[Mohamed Farah]
+3:UWI>[Alondra Cano]>[Gary Schiff]
+3:[Alondra Cano]>UWI>[Gary Schiff]
+3:[Gary Schiff]>[Mohamed Farah]
+3:UWI>[Alondra Cano]
+2:UWI>[Alondra Cano]
+2:[Mohamed Farah]
+2:[Gary Schiff]
+2:[Mohamed Farah]>UWI
+2:UWI>[Alondra Cano]>[Mohamed Farah]
+2:[Mohamed Farah]>[Ronald W. Peterson]>UWI
+2:[Mohamed Farah]>[Alondra Cano]
+1:[Mohamed Farah]>[Ronald W. Peterson]
+1:[Ronald W. Peterson]
+1:[Mohamed Farah]>[Alondra Cano]
+1:[Alondra Cano]>[Ronald W. Peterson]
+1:[Gary Schiff]>[Alondra Cano]
+1:UWI>[Mohamed Farah]
+1:[Mohamed Farah]>[Gary Schiff]
+1:[Mohamed Farah]>[Gary Schiff]>UWI
+1:[Gary Schiff]>[Ronald W. Peterson]
+1:[Alondra Cano]>UWI>[Mohamed Farah]
+1:[Mohamed Farah]>UWI>[Alondra Cano]
+1:[Ronald W. Peterson]>[Mohamed Farah]
+1:[Gary Schiff]>UWI>[Mohamed Farah]
+1:[Alondra Cano]>[Gary Schiff]
+1:[Ronald W. Peterson]>[Gary Schiff]>UWI
+1:[Ronald W. Peterson]>[Mohamed Farah]>UWI
+1:[Alondra Cano]>[Ronald W. Peterson]

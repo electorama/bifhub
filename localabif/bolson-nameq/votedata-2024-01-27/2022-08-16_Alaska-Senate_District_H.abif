@@ -1,0 +1,11 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 12100}
+#------ candlines ------
+=[Costello, Mia]:[Costello, Mia]
+=[Claman, Matt]:[Claman, Matt]
+#------- votelines ------
+6022:[Claman, Matt]
+5425:[Costello, Mia]
+652:
+1:[Claman, Matt]=[Costello, Mia]

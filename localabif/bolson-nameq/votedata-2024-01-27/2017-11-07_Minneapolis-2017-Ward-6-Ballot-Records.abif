@@ -1,0 +1,61 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7234}
+#------ candlines ------
+=[Abdi Warsame]:[Abdi Warsame]
+=[Mohamud Noor]:[Mohamud Noor]
+=[Fadumo Yusuf]:[Fadumo Yusuf]
+=UWI:[UWI]
+=[Tiffini Forslund]:[Tiffini Forslund]
+#------- votelines ------
+2727:[Abdi Warsame]
+2060:[Mohamud Noor]
+736:[Mohamud Noor]>[Abdi Warsame]
+465:[Abdi Warsame]>[Mohamud Noor]
+316:[Mohamud Noor]>[Abdi Warsame]>[Fadumo Yusuf]
+245:[Abdi Warsame]>[Mohamud Noor]>[Fadumo Yusuf]
+98:[Mohamud Noor]>[Fadumo Yusuf]>[Abdi Warsame]
+96:[Fadumo Yusuf]
+59:[Abdi Warsame]>[Fadumo Yusuf]>[Mohamud Noor]
+55:[Mohamud Noor]>[Fadumo Yusuf]
+50:[Mohamud Noor]>[Abdi Warsame]>UWI
+47:[Abdi Warsame]>[Mohamud Noor]>UWI
+41:[Abdi Warsame]>[Fadumo Yusuf]
+26:[Fadumo Yusuf]>[Mohamud Noor]>[Abdi Warsame]
+24:[Fadumo Yusuf]>[Abdi Warsame]>[Mohamud Noor]
+21:[Mohamud Noor]>UWI
+19:UWI
+17:[Abdi Warsame]
+16:[Mohamud Noor]
+14:[Fadumo Yusuf]>[Mohamud Noor]
+13:[Fadumo Yusuf]>[Abdi Warsame]
+12:[Mohamud Noor]>[Abdi Warsame]
+11:[Mohamud Noor]>[Fadumo Yusuf]>UWI
+8:[Abdi Warsame]
+7:[Abdi Warsame]>UWI
+7:[Fadumo Yusuf]>UWI
+5:[Abdi Warsame]>[Mohamud Noor]
+3:[Tiffini Forslund]>[Mohamud Noor]
+3:[Mohamud Noor]
+3:[Abdi Warsame]>[Fadumo Yusuf]
+3:[Mohamud Noor]>[Fadumo Yusuf]
+3:[Mohamud Noor]>[Abdi Warsame]>[Tiffini Forslund]
+3:[Mohamud Noor]>UWI>[Abdi Warsame]
+2:UWI>[Mohamud Noor]>[Abdi Warsame]
+2:[Abdi Warsame]>[Fadumo Yusuf]>UWI
+2:[Fadumo Yusuf]>[Mohamud Noor]>UWI
+1:UWI>[Mohamud Noor]
+1:UWI>[Abdi Warsame]
+1:[Tiffini Forslund]>[Fadumo Yusuf]>[Mohamud Noor]
+1:[Mohamud Noor]>[Abdi Warsame]
+1:[Abdi Warsame]>UWI
+1:[Tiffini Forslund]
+1:[Mohamud Noor]>[Tiffini Forslund]
+1:UWI>[Mohamud Noor]
+1:[Tiffini Forslund]>[Mohamud Noor]>UWI
+1:UWI>[Mohamud Noor]>[Fadumo Yusuf]
+1:UWI>[Abdi Warsame]>[Mohamud Noor]
+1:[Abdi Warsame]>[Mohamud Noor]
+1:[Abdi Warsame]>UWI>[Mohamud Noor]
+1:[Fadumo Yusuf]>[Mohamud Noor]
+1:[Mohamud Noor]>[Tiffini Forslund]>UWI

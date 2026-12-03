@@ -1,0 +1,11 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5767}
+#------ candlines ------
+=[Fowler, Angela K. "Fitch"]:[Fowler, Angela K. "Fitch"]
+=[Cronk, Mike]:[Cronk, Mike]
+#------- votelines ------
+3431:[Cronk, Mike]
+1747:[Fowler, Angela K. "Fitch"]
+587:
+2:[Cronk, Mike]=[Fowler, Angela K. "Fitch"]

@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 3396}
+#------ candlines ------
+=[John-Alexander Sakelos]:[John-Alexander Sakelos]
+=[Vickie Paladino]:[Vickie Paladino]
+#------- votelines ------
+895:[Vickie Paladino]
+775:[Vickie Paladino]>[John-Alexander Sakelos]
+766:[John-Alexander Sakelos]>[Vickie Paladino]
+765:[John-Alexander Sakelos]
+61:[Vickie Paladino]
+50:[John-Alexander Sakelos]
+20:[Vickie Paladino]>[John-Alexander Sakelos]
+20:[Vickie Paladino]>[John-Alexander Sakelos]
+17:[John-Alexander Sakelos]>[Vickie Paladino]
+16:[John-Alexander Sakelos]>[Vickie Paladino]
+7:[Vickie Paladino]
+4:[John-Alexander Sakelos]

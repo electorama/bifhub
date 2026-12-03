@@ -1,0 +1,16 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 266797}
+#------ candlines ------
+=[Peltola, Mary S.]:[Peltola, Mary S.]
+=[Bye, Chris]:[Bye, Chris]
+=[Palin, Sarah]:[Palin, Sarah]
+=[Begich, Nick]:[Begich, Nick]
+=Write-in:[Write-in]
+#------- votelines ------
+128397:[Peltola, Mary S.]
+67825:[Palin, Sarah]
+61463:[Begich, Nick]
+4566:[Bye, Chris]
+3439:
+1107:Write-in

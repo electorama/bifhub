@@ -1,0 +1,20 @@
+#------- metadata -------
+{ballotcount: 191007}
+{emptyballotcount: 52193}
+{contestid: 17}
+{ballot_type: "choose_one"}
+{title: "BART BOARD OF DIRECTORS, DISTRICT 9 (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=EDWARD_WRIGHT:[EDWARD WRIGHT]
+=JOE_SANGIRARDI:[JOE SANGIRARDI]
+=Write_in:[Write-in]
+=MICHAEL_PETRELIS:[MICHAEL PETRELIS]
+#------- votelines ------
+86882:EDWARD_WRIGHT
+52193:
+50768:JOE_SANGIRARDI
+751:Write_in
+249:EDWARD_WRIGHT=JOE_SANGIRARDI
+87:JOE_SANGIRARDI=Write_in
+49:EDWARD_WRIGHT=Write_in
+28:EDWARD_WRIGHT=JOE_SANGIRARDI=Write_in

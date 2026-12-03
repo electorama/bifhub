@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 11945}
+#------ candlines ------
+=[Gray-Jackson, Elvi]:[Gray-Jackson, Elvi]
+=[Sanders, Marcus D.]:[Sanders, Marcus D.]
+=Write-in:[Write-in]
+#------- votelines ------
+6324:[Gray-Jackson, Elvi]
+4832:[Sanders, Marcus D.]
+747:
+42:Write-in

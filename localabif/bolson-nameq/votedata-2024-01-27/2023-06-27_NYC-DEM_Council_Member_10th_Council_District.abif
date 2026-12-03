@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6006}
+#------ candlines ------
+=[Carmen N. De La Rosa]:[Carmen N. De La Rosa]
+=[Guillermo A. Perez]:[Guillermo A. Perez]
+#------- votelines ------
+2929:[Carmen N. De La Rosa]
+1666:[Carmen N. De La Rosa]>[Guillermo A. Perez]
+382:[Guillermo A. Perez]
+336:[Carmen N. De La Rosa]
+278:[Guillermo A. Perez]>[Carmen N. De La Rosa]
+114:[Carmen N. De La Rosa]>[Guillermo A. Perez]
+70:[Carmen N. De La Rosa]
+64:[Carmen N. De La Rosa]>[Guillermo A. Perez]
+51:[Guillermo A. Perez]>[Carmen N. De La Rosa]
+49:[Guillermo A. Perez]
+40:[Guillermo A. Perez]>[Carmen N. De La Rosa]
+27:[Guillermo A. Perez]

@@ -1,0 +1,16 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 206117}
+#------ candlines ------
+=[NANCY TUNG]:[NANCY TUNG]
+=[LEIF DAUTCH]:[LEIF DAUTCH]
+=[CHESA BOUDIN]:[CHESA BOUDIN]
+=[SUZY LOFTUS]:[SUZY LOFTUS]
+=Write-in:[Write-in]
+#------- votelines ------
+68436:[CHESA BOUDIN]
+59554:[SUZY LOFTUS]
+36906:[NANCY TUNG]
+26671:[LEIF DAUTCH]
+13460:
+1090:Write-in

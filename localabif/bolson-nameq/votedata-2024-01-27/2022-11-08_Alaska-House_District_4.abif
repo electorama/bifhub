@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7713}
+#------ candlines ------
+=[Hannan, Sara]:[Hannan, Sara]
+=[Harmon, Darrell J.]:[Harmon, Darrell J.]
+=Write-in:[Write-in]
+#------- votelines ------
+5432:[Hannan, Sara]
+1345:[Harmon, Darrell J.]
+849:
+87:Write-in

@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6888}
+#------ candlines ------
+=[Ortiz, Daniel H. "Dan"]:[Ortiz, Daniel H. "Dan"]
+=[Bynum, Jeremy T.]:[Bynum, Jeremy T.]
+=Write-in:[Write-in]
+#------- votelines ------
+3513:[Ortiz, Daniel H. "Dan"]
+3170:[Bynum, Jeremy T.]
+189:
+16:Write-in

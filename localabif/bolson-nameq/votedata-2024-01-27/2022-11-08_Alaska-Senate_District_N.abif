@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 13776}
+#------ candlines ------
+=[Wright, Stephen]:[Wright, Stephen]
+=[Wilson, David S.]:[Wilson, David S.]
+=[Clayton, Scott D.]:[Clayton, Scott D.]
+=Write-in:[Write-in]
+#------- votelines ------
+5133:[Wilson, David S.]
+3347:[Wright, Stephen]
+2923:[Clayton, Scott D.]
+2232:
+141:Write-in

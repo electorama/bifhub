@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 15591}
+#------ candlines ------
+=[Cooper, Jim]:[Cooper, Jim]
+=[Hughes, Shelley]:[Hughes, Shelley]
+=Write-in:[Write-in]
+#------- votelines ------
+11257:[Hughes, Shelley]
+3561:[Cooper, Jim]
+741:
+32:Write-in

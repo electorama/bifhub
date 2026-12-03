@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6678}
+#------ candlines ------
+=[Eastman, David]:[Eastman, David]
+=[Graham, Stuart R. "Stu"]:[Graham, Stuart R. "Stu"]
+=[Carpenter, Brendan R.]:[Carpenter, Brendan R.]
+=Write-in:[Write-in]
+#------- votelines ------
+2856:[Eastman, David]
+1505:[Graham, Stuart R. "Stu"]
+1115:
+1101:[Carpenter, Brendan R.]
+101:Write-in

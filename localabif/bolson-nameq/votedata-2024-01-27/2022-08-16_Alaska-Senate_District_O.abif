@@ -1,0 +1,11 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 11881}
+#------ candlines ------
+=[Massie, Doug A.]:[Massie, Doug A.]
+=[Shower, Michael K.]:[Shower, Michael K.]
+#------- votelines ------
+5007:[Massie, Doug A.]
+4288:[Shower, Michael K.]
+2585:
+1:[Shower, Michael K.]=[Massie, Doug A.]

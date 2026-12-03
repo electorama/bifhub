@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 226823}
+{emptyballotcount: 26353}
+{contestid: 11}
+{ballot_type: "choose_one"}
+{title: "STATE ASSEMBLY MEMBER, DISTRICT 17 (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=MATT_HANEY:[MATT HANEY]
+=MANUEL_NORIS_BARRERA:[MANUEL NORIS-BARRERA]
+#------- votelines ------
+169415:MATT_HANEY
+30874:MANUEL_NORIS_BARRERA
+26353:
+181:MATT_HANEY=MANUEL_NORIS_BARRERA

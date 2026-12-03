@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 2443}
+#------ candlines ------
+=[Inna Vernikov]:[Inna Vernikov]
+=[Igor Kazatsker]:[Igor Kazatsker]
+#------- votelines ------
+1188:[Inna Vernikov]
+491:[Igor Kazatsker]
+289:[Inna Vernikov]>[Igor Kazatsker]
+215:[Inna Vernikov]
+114:[Igor Kazatsker]>[Inna Vernikov]
+86:[Igor Kazatsker]
+18:[Inna Vernikov]
+18:[Inna Vernikov]>[Igor Kazatsker]
+8:[Igor Kazatsker]>[Inna Vernikov]
+7:[Igor Kazatsker]>[Inna Vernikov]
+7:[Igor Kazatsker]
+2:[Inna Vernikov]>[Igor Kazatsker]

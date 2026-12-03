@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6260}
+#------ candlines ------
+=[Vazquez, Liz]:[Vazquez, Liz]
+=[Armstrong, Jennifer "Jennie"]:[Armstrong, Jennifer "Jennie"]
+=[Beckes, Richard "Rick"]:[Beckes, Richard "Rick"]
+=[McKinney, Joel M.]:[McKinney, Joel M.]
+#------- votelines ------
+3107:[Armstrong, Jennifer "Jennie"]
+2012:[Vazquez, Liz]
+590:[McKinney, Joel M.]
+424:
+127:[Beckes, Richard "Rick"]

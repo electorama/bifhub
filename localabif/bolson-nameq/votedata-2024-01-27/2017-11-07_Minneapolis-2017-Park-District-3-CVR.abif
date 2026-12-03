@@ -1,0 +1,61 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 14630}
+#------ candlines ------
+=[Abdi Gurhan Mohamed]:[Abdi Gurhan Mohamed]
+=[AK Hassan]:[AK Hassan]
+=[Charles Exner]:[Charles Exner]
+=UWI:[UWI]
+#------- votelines ------
+3391:[AK Hassan]
+2985:[Abdi Gurhan Mohamed]
+1450:[AK Hassan]>[Abdi Gurhan Mohamed]>[Charles Exner]
+1204:[AK Hassan]>[Abdi Gurhan Mohamed]
+1009:[Abdi Gurhan Mohamed]>[AK Hassan]>[Charles Exner]
+946:[Charles Exner]
+760:[Abdi Gurhan Mohamed]>[AK Hassan]
+633:[AK Hassan]>[Charles Exner]>[Abdi Gurhan Mohamed]
+455:[Charles Exner]>[AK Hassan]>[Abdi Gurhan Mohamed]
+392:[Abdi Gurhan Mohamed]>[Charles Exner]>[AK Hassan]
+302:[Charles Exner]>[Abdi Gurhan Mohamed]>[AK Hassan]
+281:[AK Hassan]>[Charles Exner]
+186:[Charles Exner]>[AK Hassan]
+157:[Abdi Gurhan Mohamed]>[Charles Exner]
+106:[Charles Exner]>[Abdi Gurhan Mohamed]
+43:UWI
+42:[AK Hassan]>[Abdi Gurhan Mohamed]>UWI
+38:[Charles Exner]>UWI
+31:[Abdi Gurhan Mohamed]
+24:[AK Hassan]
+23:[AK Hassan]>UWI
+20:[Abdi Gurhan Mohamed]
+19:[Abdi Gurhan Mohamed]>[AK Hassan]>UWI
+19:[Abdi Gurhan Mohamed]>UWI
+12:[AK Hassan]>[Abdi Gurhan Mohamed]
+12:[Abdi Gurhan Mohamed]>[AK Hassan]
+12:[AK Hassan]>[Charles Exner]>UWI
+11:[AK Hassan]
+11:[Charles Exner]>[AK Hassan]>UWI
+9:[Charles Exner]>[Abdi Gurhan Mohamed]>UWI
+7:[AK Hassan]>[Charles Exner]
+4:[Charles Exner]>UWI>[Abdi Gurhan Mohamed]
+4:[Abdi Gurhan Mohamed]>[Charles Exner]>UWI
+4:UWI>[Charles Exner]
+3:[Charles Exner]
+2:UWI>[AK Hassan]>[Charles Exner]
+2:[AK Hassan]>[Abdi Gurhan Mohamed]
+2:[Charles Exner]>UWI>[AK Hassan]
+2:[Charles Exner]>[AK Hassan]
+2:[Abdi Gurhan Mohamed]>[Charles Exner]
+2:UWI>[Abdi Gurhan Mohamed]
+2:[Charles Exner]>[Abdi Gurhan Mohamed]
+2:[Abdi Gurhan Mohamed]>UWI
+1:[Charles Exner]
+1:UWI>[AK Hassan]
+1:[AK Hassan]>UWI>[Charles Exner]
+1:[Abdi Gurhan Mohamed]>UWI>[Charles Exner]
+1:[Abdi Gurhan Mohamed]>UWI>[AK Hassan]
+1:[Charles Exner]>UWI
+1:[Charles Exner]>[Abdi Gurhan Mohamed]
+1:[AK Hassan]>UWI
+1:[Abdi Gurhan Mohamed]>[AK Hassan]

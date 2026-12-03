@@ -1,0 +1,12 @@
+#------- metadata -------
+{ballotcount: 2}
+{title: "NYC 2025 Democratic Primary - DEM Council Member District 08 (District 08) [2025P2V1_EMG]"}
+{emptyballotcount: 1}
+#------ candlines ------
+=WL254299:[Wilfredo Lopez]
+=EE254459:[Elsie Encarnacion]
+=FC254623:[Federico Colon]
+=RS257729:[Raymond Santana]
+=RGD258739:[Rosa G. Diaz]
+#------- votelines ------
+1:WL254299>FC254623>RGD258739>EE254459>RS257729

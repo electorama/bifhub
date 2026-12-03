@@ -1,0 +1,63 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 15359}
+#------ candlines ------
+=[Nancy Ford]:[Nancy Ford]
+=[Andrew Johnson]:[Andrew Johnson]
+=[David Rosenfeld]:[David Rosenfeld]
+=UWI:[UWI]
+#------- votelines ------
+6124:[Andrew Johnson]
+2391:[Nancy Ford]
+1276:[Andrew Johnson]>[Nancy Ford]
+1090:[Nancy Ford]>[Andrew Johnson]
+881:[Andrew Johnson]>[Nancy Ford]>[David Rosenfeld]
+833:[Andrew Johnson]>[David Rosenfeld]
+647:[Andrew Johnson]>[David Rosenfeld]>[Nancy Ford]
+521:[Nancy Ford]>[Andrew Johnson]>[David Rosenfeld]
+262:[David Rosenfeld]>[Andrew Johnson]
+248:[Nancy Ford]>[David Rosenfeld]>[Andrew Johnson]
+196:[David Rosenfeld]
+170:[Nancy Ford]>[David Rosenfeld]
+161:[David Rosenfeld]>[Andrew Johnson]>[Nancy Ford]
+82:[David Rosenfeld]>[Nancy Ford]>[Andrew Johnson]
+65:[Nancy Ford]>UWI
+46:[Andrew Johnson]>UWI
+46:[Andrew Johnson]>[David Rosenfeld]>UWI
+40:[Andrew Johnson]>[Nancy Ford]>UWI
+37:UWI
+35:[Nancy Ford]>[Andrew Johnson]>UWI
+30:[David Rosenfeld]>[Nancy Ford]
+27:[Nancy Ford]>[David Rosenfeld]>UWI
+22:[David Rosenfeld]>[Andrew Johnson]>UWI
+21:[Andrew Johnson]>[Nancy Ford]
+18:[Andrew Johnson]>[David Rosenfeld]
+8:[Nancy Ford]>UWI>[Andrew Johnson]
+8:[David Rosenfeld]>UWI
+7:[Nancy Ford]>[Andrew Johnson]
+6:[Nancy Ford]
+6:UWI>[Andrew Johnson]
+6:[David Rosenfeld]>[Nancy Ford]
+4:[David Rosenfeld]>[Nancy Ford]>UWI
+4:[Andrew Johnson]>[David Rosenfeld]
+4:[Nancy Ford]
+3:[Andrew Johnson]>UWI>[David Rosenfeld]
+3:UWI>[David Rosenfeld]
+3:[Nancy Ford]>[David Rosenfeld]
+3:[Andrew Johnson]
+3:[Nancy Ford]>UWI>[David Rosenfeld]
+3:[Andrew Johnson]>UWI>[Nancy Ford]
+3:[Andrew Johnson]>[Nancy Ford]
+2:[Andrew Johnson]
+2:[Andrew Johnson]>UWI
+2:UWI>[Nancy Ford]
+1:[David Rosenfeld]>[Andrew Johnson]
+1:[Nancy Ford]>[Andrew Johnson]
+1:[David Rosenfeld]>UWI
+1:UWI>[David Rosenfeld]>[Andrew Johnson]
+1:[Nancy Ford]>UWI
+1:UWI
+1:UWI>[David Rosenfeld]
+1:[David Rosenfeld]>[Andrew Johnson]
+1:UWI>[Nancy Ford]
+1:UWI

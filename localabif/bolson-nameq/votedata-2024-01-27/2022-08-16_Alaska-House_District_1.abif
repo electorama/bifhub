@@ -1,0 +1,13 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 4442}
+#------ candlines ------
+=[Bynum, Jeremy T.]:[Bynum, Jeremy T.]
+=[Meggitt, Shevaun A.]:[Meggitt, Shevaun A.]
+=[Ortiz, Daniel H. "Dan"]:[Ortiz, Daniel H. "Dan"]
+#------- votelines ------
+2174:[Ortiz, Daniel H. "Dan"]
+1811:[Bynum, Jeremy T.]
+294:
+162:[Meggitt, Shevaun A.]
+1:[Meggitt, Shevaun A.]=[Bynum, Jeremy T.]

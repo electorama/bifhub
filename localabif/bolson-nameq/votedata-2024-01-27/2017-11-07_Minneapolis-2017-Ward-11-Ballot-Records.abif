@@ -1,0 +1,53 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 9160}
+#------ candlines ------
+=[Jeremy Schroeder]:[Jeremy Schroeder]
+=[Erica Mauter]:[Erica Mauter]
+=[John Quincy]:[John Quincy]
+=UWI:[UWI]
+#------- votelines ------
+1077:[John Quincy]
+961:[Erica Mauter]>[Jeremy Schroeder]>[John Quincy]
+898:[Jeremy Schroeder]>[Erica Mauter]>[John Quincy]
+770:[John Quincy]>[Jeremy Schroeder]>[Erica Mauter]
+744:[Jeremy Schroeder]>[John Quincy]>[Erica Mauter]
+677:[John Quincy]>[Erica Mauter]>[Jeremy Schroeder]
+601:[Erica Mauter]>[John Quincy]>[Jeremy Schroeder]
+573:[Jeremy Schroeder]
+560:[Jeremy Schroeder]>[Erica Mauter]
+517:[Erica Mauter]>[Jeremy Schroeder]
+406:[John Quincy]>[Jeremy Schroeder]
+391:[Erica Mauter]
+382:[Jeremy Schroeder]>[John Quincy]
+222:[John Quincy]>[Erica Mauter]
+170:[Erica Mauter]>[John Quincy]
+46:[Jeremy Schroeder]>[Erica Mauter]>UWI
+42:[Erica Mauter]>[Jeremy Schroeder]>UWI
+26:UWI
+15:[Jeremy Schroeder]>[John Quincy]>UWI
+13:[John Quincy]>[Jeremy Schroeder]>UWI
+12:[John Quincy]>UWI
+12:[John Quincy]>[Erica Mauter]>UWI
+5:[Jeremy Schroeder]>UWI
+4:UWI>[John Quincy]
+4:[John Quincy]>[Erica Mauter]
+3:[Erica Mauter]>[Jeremy Schroeder]
+3:[Jeremy Schroeder]>[John Quincy]
+3:[John Quincy]>[Jeremy Schroeder]
+2:[Erica Mauter]>[John Quincy]>UWI
+2:[Erica Mauter]>[John Quincy]
+2:[Erica Mauter]>UWI
+2:UWI>[Jeremy Schroeder]>[John Quincy]
+2:[Erica Mauter]>UWI
+2:[Erica Mauter]>UWI>[Jeremy Schroeder]
+2:[John Quincy]>UWI
+1:[Erica Mauter]>UWI>[John Quincy]
+1:[John Quincy]
+1:[Jeremy Schroeder]>UWI>[John Quincy]
+1:UWI>[Erica Mauter]
+1:[Jeremy Schroeder]
+1:UWI>[John Quincy]>[Jeremy Schroeder]
+1:[John Quincy]
+1:[Jeremy Schroeder]>UWI>[Erica Mauter]
+1:[Jeremy Schroeder]>[Erica Mauter]

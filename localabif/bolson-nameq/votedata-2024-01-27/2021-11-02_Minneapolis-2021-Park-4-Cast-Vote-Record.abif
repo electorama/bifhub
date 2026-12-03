@@ -1,0 +1,33 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 19346}
+#------ candlines ------
+=[Elizabeth Shaffer]:[Elizabeth Shaffer]
+=[Jono Cowgill]:[Jono Cowgill]
+=UWI:[UWI]
+#------- votelines ------
+8240:[Elizabeth Shaffer]
+4748:[Jono Cowgill]
+3287:[Elizabeth Shaffer]>[Jono Cowgill]
+2305:[Jono Cowgill]>[Elizabeth Shaffer]
+222:[Elizabeth Shaffer]>[Jono Cowgill]>UWI
+129:[Jono Cowgill]>[Elizabeth Shaffer]>UWI
+106:UWI
+93:[Elizabeth Shaffer]>UWI
+92:[Jono Cowgill]>UWI
+38:[Elizabeth Shaffer]>[Jono Cowgill]
+15:[Jono Cowgill]>[Elizabeth Shaffer]
+12:[Jono Cowgill]>UWI>[Elizabeth Shaffer]
+11:[Elizabeth Shaffer]>UWI>[Jono Cowgill]
+8:UWI>[Elizabeth Shaffer]>[Jono Cowgill]
+7:[Elizabeth Shaffer]
+6:UWI>[Jono Cowgill]>[Elizabeth Shaffer]
+5:[Jono Cowgill]>UWI
+5:[Jono Cowgill]
+4:UWI>[Elizabeth Shaffer]
+4:UWI>[Elizabeth Shaffer]
+2:UWI>[Jono Cowgill]
+2:UWI
+2:[Elizabeth Shaffer]>UWI
+2:UWI
+1:[Jono Cowgill]

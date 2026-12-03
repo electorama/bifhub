@@ -1,0 +1,15 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 9845}
+#------ candlines ------
+=[Wilson, David S.]:[Wilson, David S.]
+=[Wright, Stephen]:[Wright, Stephen]
+=[Clayton, Scott D.]:[Clayton, Scott D.]
+#------- votelines ------
+3584:[Wilson, David S.]
+2123:[Wright, Stephen]
+2109:
+2025:[Clayton, Scott D.]
+2:[Wilson, David S.]=[Wright, Stephen]=[Clayton, Scott D.]
+1:[Wilson, David S.]=[Wright, Stephen]
+1:[Clayton, Scott D.]=[Wright, Stephen]

@@ -1,0 +1,25 @@
+#------- metadata -------
+{ballotcount: 34982}
+{emptyballotcount: 33358}
+{ballot_type: "choose_many"}
+{max_rating: 1}
+{contest_native_id: "812850db-7416-479c-ab15-5669ccec0d2a"}
+{election_name: "2025 St. Louis Primary Election"}
+{election_date: "2025-03-04"}
+{jurisdiction: "St. Louis, Missouri"}
+{source_url: "https://github.com/fsargent/approval-vote/raw/refs/heads/main/st-louis-cvr/data/CVRExport-8-27-2025.zip"}
+{ext_url_01: "https://github.com/fsargent/approval-vote/tree/main/st-louis-cvr"}
+{title: "2025 St. Louis Primary Election (2025-03-04; ALDERMAN - WARD 3)"}
+{contestid: 3}
+#------ candlines ------
+=Dallas_Adams:[Dallas Adams]
+=Shane_Cohn:[Shane Cohn]
+=Inez_Bordeaux:[Inez Bordeaux]
+#------- votelines ------
+663:Shane_Cohn/1
+388:Dallas_Adams/1
+201:Inez_Bordeaux/1
+123:Dallas_Adams/1=Shane_Cohn/1
+114:Dallas_Adams/1=Inez_Bordeaux/1
+69:Dallas_Adams/1=Inez_Bordeaux/1=Shane_Cohn/1
+66:Inez_Bordeaux/1=Shane_Cohn/1

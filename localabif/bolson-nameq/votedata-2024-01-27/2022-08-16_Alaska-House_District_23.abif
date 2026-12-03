@@ -1,0 +1,10 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6020}
+#------ candlines ------
+=[Branson, Roger L.]:[Branson, Roger L.]
+=[Allard, Jamie]:[Allard, Jamie]
+#------- votelines ------
+2864:[Allard, Jamie]
+2178:[Branson, Roger L.]
+978:

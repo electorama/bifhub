@@ -1,0 +1,32 @@
+#------- metadata -------
+{ballotcount: 396591}
+{title: "NYC 2025 Democratic Primary - REP Council Member District 48 (District 48)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary REP Council Member District 48"}
+{emptyballotcount: 392554}
+#------ candlines ------
+=AK258878:[Ari Kagan]
+=IV260019:[Inna Vernikov]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+1812:IV260019
+889:AK258878
+590:IV260019>AK258878
+370:AK258878>IV260019
+182:IV260019
+83:AK258878
+16:IV260019>AK258878>CANDWrite-in
+16:CANDWrite-in
+16:IV260019>CANDWrite-in>AK258878
+13:AK258878>IV260019>CANDWrite-in
+12:IV260019
+9:IV260019>CANDWrite-in
+6:AK258878>CANDWrite-in
+5:AK258878>CANDWrite-in>IV260019
+5:AK258878
+3:CANDWrite-in>IV260019>AK258878
+2:CANDWrite-in>IV260019
+2:CANDWrite-in
+2:AK258878>IV260019
+2:IV260019>AK258878
+1:CANDWrite-in>AK258878>IV260019
+1:IV260019>AK258878

@@ -1,0 +1,86 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7596}
+#------ candlines ------
+=[Lisa Bender]:[Lisa Bender]
+=[Saralyn Romanishan]:[Saralyn Romanishan]
+=[David Schorn]:[David Schorn]
+=[Bruce Lundeen]:[Bruce Lundeen]
+=UWI:[UWI]
+#------- votelines ------
+1837:[Lisa Bender]
+1478:[Lisa Bender]>[Saralyn Romanishan]>[David Schorn]
+817:[Lisa Bender]>[David Schorn]>[Saralyn Romanishan]
+490:[Saralyn Romanishan]>[Lisa Bender]>[David Schorn]
+347:[Lisa Bender]>[Saralyn Romanishan]
+258:[Saralyn Romanishan]>[David Schorn]>[Lisa Bender]
+215:[Saralyn Romanishan]
+198:[Saralyn Romanishan]>[David Schorn]
+194:[Bruce Lundeen]
+164:[Lisa Bender]>[David Schorn]
+163:[Saralyn Romanishan]>[Lisa Bender]
+162:[David Schorn]>[Saralyn Romanishan]>[Lisa Bender]
+134:[David Schorn]
+131:[David Schorn]>[Lisa Bender]>[Saralyn Romanishan]
+117:[Saralyn Romanishan]>[David Schorn]>[Bruce Lundeen]
+79:[David Schorn]>[Saralyn Romanishan]
+66:[David Schorn]>[Saralyn Romanishan]>[Bruce Lundeen]
+50:[Lisa Bender]>UWI
+44:[David Schorn]>[Lisa Bender]
+42:[Bruce Lundeen]>[David Schorn]>[Saralyn Romanishan]
+41:[Lisa Bender]>[David Schorn]>[Bruce Lundeen]
+35:[David Schorn]>[Bruce Lundeen]>[Saralyn Romanishan]
+32:[Lisa Bender]>[Saralyn Romanishan]>[Bruce Lundeen]
+31:[Lisa Bender]>[Bruce Lundeen]
+30:[Saralyn Romanishan]>[David Schorn]>UWI
+29:[Lisa Bender]>[Bruce Lundeen]>[David Schorn]
+29:[Bruce Lundeen]>[Saralyn Romanishan]>[David Schorn]
+29:[Bruce Lundeen]>[David Schorn]>[Lisa Bender]
+28:[Saralyn Romanishan]>[Bruce Lundeen]>[David Schorn]
+24:[Bruce Lundeen]>[Lisa Bender]>[David Schorn]
+24:[Lisa Bender]>[Bruce Lundeen]>[Saralyn Romanishan]
+23:[Bruce Lundeen]>[David Schorn]
+21:[Bruce Lundeen]>[Lisa Bender]
+14:[Bruce Lundeen]>[Saralyn Romanishan]>[Lisa Bender]
+14:[Bruce Lundeen]>[Lisa Bender]>[Saralyn Romanishan]
+13:[Lisa Bender]>[David Schorn]>UWI
+13:UWI
+12:[David Schorn]>[Bruce Lundeen]>[Lisa Bender]
+12:[David Schorn]>[Saralyn Romanishan]>UWI
+12:[David Schorn]>[Bruce Lundeen]
+12:[Saralyn Romanishan]>[Lisa Bender]>[Bruce Lundeen]
+11:[Lisa Bender]>[Saralyn Romanishan]>UWI
+11:[Saralyn Romanishan]>[Lisa Bender]>UWI
+11:[Bruce Lundeen]>UWI
+10:[Saralyn Romanishan]>UWI
+10:[Saralyn Romanishan]>[Bruce Lundeen]
+9:[Saralyn Romanishan]>[Bruce Lundeen]>[Lisa Bender]
+8:[David Schorn]>[Lisa Bender]>[Bruce Lundeen]
+8:[Bruce Lundeen]>[Saralyn Romanishan]
+5:[David Schorn]>UWI
+3:[David Schorn]>[Saralyn Romanishan]
+3:[Lisa Bender]>[Saralyn Romanishan]
+3:[David Schorn]>[Lisa Bender]>UWI
+3:[Bruce Lundeen]
+3:[Saralyn Romanishan]>UWI>[David Schorn]
+3:[Bruce Lundeen]>[David Schorn]>UWI
+3:[Lisa Bender]
+2:[Saralyn Romanishan]>[David Schorn]
+2:[Saralyn Romanishan]>[Lisa Bender]
+2:[Lisa Bender]>UWI>[Saralyn Romanishan]
+2:[Saralyn Romanishan]>UWI>[Lisa Bender]
+2:[Lisa Bender]>UWI>[David Schorn]
+2:UWI>[Saralyn Romanishan]>[Lisa Bender]
+2:[Bruce Lundeen]>[Lisa Bender]
+2:UWI>[David Schorn]>[Lisa Bender]
+2:UWI>[Lisa Bender]>[Saralyn Romanishan]
+1:[David Schorn]>[Bruce Lundeen]
+1:[David Schorn]>[Bruce Lundeen]>UWI
+1:[Bruce Lundeen]>[Lisa Bender]>UWI
+1:[Bruce Lundeen]>UWI
+1:[David Schorn]>[Lisa Bender]
+1:[Saralyn Romanishan]
+1:[Saralyn Romanishan]>UWI
+1:[Lisa Bender]>[Bruce Lundeen]
+1:UWI>[Saralyn Romanishan]
+1:[Lisa Bender]>[David Schorn]

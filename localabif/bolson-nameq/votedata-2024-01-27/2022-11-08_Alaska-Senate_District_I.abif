@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8762}
+#------ candlines ------
+=[Tobin, Löki G.]:[Tobin, Löki G.]
+=[Herndon, Heather]:[Herndon, Heather]
+=Write-in:[Write-in]
+#------- votelines ------
+5011:[Tobin, Löki G.]
+2428:[Herndon, Heather]
+1218:
+105:Write-in

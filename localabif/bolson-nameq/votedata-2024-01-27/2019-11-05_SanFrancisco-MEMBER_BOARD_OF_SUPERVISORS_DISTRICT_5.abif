@@ -1,0 +1,16 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 24765}
+#------ candlines ------
+=[DEAN PRESTON]:[DEAN PRESTON]
+=[VALLIE BROWN]:[VALLIE BROWN]
+=[RYAN LAM]:[RYAN LAM]
+=[NOMVULA O'MEARA]:[NOMVULA O'MEARA]
+=Write-in:[Write-in]
+#------- votelines ------
+11119:[VALLIE BROWN]
+11108:[DEAN PRESTON]
+1062:
+911:[RYAN LAM]
+301:Write-in
+264:[NOMVULA O'MEARA]

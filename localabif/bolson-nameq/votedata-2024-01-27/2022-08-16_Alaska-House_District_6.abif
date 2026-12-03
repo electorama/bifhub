@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7667}
+#------ candlines ------
+=[Flora, Louis A. "Louie"]:[Flora, Louis A. "Louie"]
+=[Vance, Sarah L.]:[Vance, Sarah L.]
+=[Bryant, Ginger]:[Bryant, Ginger]
+#------- votelines ------
+3659:[Vance, Sarah L.]
+2823:[Flora, Louis A. "Louie"]
+615:
+570:[Bryant, Ginger]

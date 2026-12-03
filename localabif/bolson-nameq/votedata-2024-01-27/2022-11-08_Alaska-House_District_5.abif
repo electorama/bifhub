@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5989}
+#------ candlines ------
+=[Stutes, Louise B.]:[Stutes, Louise B.]
+=[Vincent, Benjamin T.]:[Vincent, Benjamin T.]
+=Write-in:[Write-in]
+#------- votelines ------
+3276:[Stutes, Louise B.]
+2071:[Vincent, Benjamin T.]
+613:
+29:Write-in

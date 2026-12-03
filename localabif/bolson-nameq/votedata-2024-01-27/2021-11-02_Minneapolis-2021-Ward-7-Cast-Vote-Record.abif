@@ -1,0 +1,87 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 11655}
+#------ candlines ------
+=[Lisa Goodman]:[Lisa Goodman]
+=[Teqen Zéa-Aida]:[Teqen Zéa-Aida]
+=[Nick Kor]:[Nick Kor]
+=[Joanna Diaz]:[Joanna Diaz]
+=UWI:[UWI]
+#------- votelines ------
+4823:[Lisa Goodman]
+923:[Nick Kor]
+625:[Nick Kor]>[Teqen Zéa-Aida]
+397:[Nick Kor]>[Teqen Zéa-Aida]>[Joanna Diaz]
+393:[Lisa Goodman]>[Nick Kor]
+343:[Lisa Goodman]>[Teqen Zéa-Aida]
+283:[Lisa Goodman]>[Nick Kor]>[Joanna Diaz]
+268:[Lisa Goodman]>[Joanna Diaz]>[Nick Kor]
+266:[Lisa Goodman]>[Joanna Diaz]>[Teqen Zéa-Aida]
+249:[Nick Kor]>[Lisa Goodman]
+213:[Lisa Goodman]>[Joanna Diaz]
+210:[Nick Kor]>[Teqen Zéa-Aida]>[Lisa Goodman]
+209:[Lisa Goodman]>[Nick Kor]>[Teqen Zéa-Aida]
+174:[Nick Kor]>[Joanna Diaz]>[Teqen Zéa-Aida]
+169:[Lisa Goodman]>[Teqen Zéa-Aida]>[Nick Kor]
+165:[Nick Kor]>[Lisa Goodman]>[Teqen Zéa-Aida]
+164:[Lisa Goodman]>[Teqen Zéa-Aida]>[Joanna Diaz]
+158:[Teqen Zéa-Aida]
+133:[Nick Kor]>[Lisa Goodman]>[Joanna Diaz]
+111:[Teqen Zéa-Aida]>[Nick Kor]>[Lisa Goodman]
+108:[Teqen Zéa-Aida]>[Nick Kor]
+105:[Teqen Zéa-Aida]>[Nick Kor]>[Joanna Diaz]
+98:[Joanna Diaz]
+89:[Nick Kor]>[Joanna Diaz]>[Lisa Goodman]
+80:[Teqen Zéa-Aida]>[Lisa Goodman]
+64:[Teqen Zéa-Aida]>[Joanna Diaz]>[Nick Kor]
+63:[Joanna Diaz]>[Teqen Zéa-Aida]>[Lisa Goodman]
+63:[Nick Kor]>[Joanna Diaz]
+62:[Teqen Zéa-Aida]>[Joanna Diaz]>[Lisa Goodman]
+59:[Joanna Diaz]>[Lisa Goodman]
+57:[Teqen Zéa-Aida]>[Lisa Goodman]>[Nick Kor]
+57:[Joanna Diaz]>[Teqen Zéa-Aida]>[Nick Kor]
+57:[Teqen Zéa-Aida]>[Lisa Goodman]>[Joanna Diaz]
+52:UWI
+47:[Lisa Goodman]>UWI
+45:[Joanna Diaz]>[Nick Kor]>[Teqen Zéa-Aida]
+45:[Joanna Diaz]>[Lisa Goodman]>[Teqen Zéa-Aida]
+37:[Joanna Diaz]>[Lisa Goodman]>[Nick Kor]
+27:[Joanna Diaz]>[Teqen Zéa-Aida]
+22:[Joanna Diaz]>[Nick Kor]>[Lisa Goodman]
+21:[Teqen Zéa-Aida]>[Joanna Diaz]
+20:[Joanna Diaz]>[Nick Kor]
+13:[Nick Kor]>[Teqen Zéa-Aida]>UWI
+11:[Nick Kor]>UWI
+7:[Lisa Goodman]>[Teqen Zéa-Aida]
+6:[Lisa Goodman]>[Nick Kor]>UWI
+5:[Lisa Goodman]
+5:[Lisa Goodman]>UWI>[Nick Kor]
+5:[Lisa Goodman]>[Joanna Diaz]>UWI
+4:[Teqen Zéa-Aida]>UWI
+4:[Nick Kor]>[Joanna Diaz]>UWI
+3:UWI>[Lisa Goodman]
+3:[Lisa Goodman]>[Nick Kor]
+3:[Nick Kor]>[Teqen Zéa-Aida]
+3:[Lisa Goodman]
+2:[Nick Kor]>[Joanna Diaz]
+2:UWI
+2:[Nick Kor]>[Lisa Goodman]>UWI
+2:[Nick Kor]>[Lisa Goodman]
+2:[Teqen Zéa-Aida]>[Nick Kor]>UWI
+2:[Nick Kor]>[Joanna Diaz]
+2:UWI>[Lisa Goodman]
+1:[Nick Kor]>[Teqen Zéa-Aida]
+1:[Joanna Diaz]>[Teqen Zéa-Aida]>UWI
+1:[Joanna Diaz]>[Lisa Goodman]>UWI
+1:[Joanna Diaz]
+1:[Joanna Diaz]>[Lisa Goodman]
+1:[Nick Kor]
+1:[Teqen Zéa-Aida]>UWI>[Nick Kor]
+1:[Lisa Goodman]>[Joanna Diaz]
+1:[Joanna Diaz]>UWI
+1:[Nick Kor]>UWI>[Teqen Zéa-Aida]
+1:[Teqen Zéa-Aida]>[Nick Kor]
+1:[Lisa Goodman]>[Teqen Zéa-Aida]>UWI
+1:[Nick Kor]
+1:[Teqen Zéa-Aida]>[Lisa Goodman]>UWI
+1:[Teqen Zéa-Aida]>[Joanna Diaz]>UWI

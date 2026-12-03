@@ -1,0 +1,15 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5329}
+#------ candlines ------
+=[Storm, Caroline]:[Storm, Caroline]
+=[Levi, Sue]:[Levi, Sue]
+=[Johnson, Craig W.]:[Johnson, Craig W.]
+=[Insalaco, Mikel E.]:[Insalaco, Mikel E.]
+#------- votelines ------
+2397:[Johnson, Craig W.]
+1135:[Levi, Sue]
+1090:[Storm, Caroline]
+483:
+223:[Insalaco, Mikel E.]
+1:[Storm, Caroline]=[Johnson, Craig W.]

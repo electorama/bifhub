@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 42890}
+{emptyballotcount: 6724}
+{contestid: 7}
+{ballot_type: "choose_one"}
+{title: "UNITED STATES REPRESENTATIVE, DISTRICT 15 (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=KEVIN_MULLIN:[KEVIN MULLIN]
+=ANNA_CHENG_KRAMER:[ANNA CHENG KRAMER]
+#------- votelines ------
+25268:KEVIN_MULLIN
+10855:ANNA_CHENG_KRAMER
+6724:
+43:ANNA_CHENG_KRAMER=KEVIN_MULLIN

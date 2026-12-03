@@ -1,0 +1,37 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 4474}
+#------ candlines ------
+=[Curry, Glenn Chip]:[Curry, Glenn Chip]
+=[Pattavina, Charles F.]:[Pattavina, Charles F.]
+=[Stanicki, Robyn M.]:[Stanicki, Robyn M.]
+#------- votelines ------
+723:[Curry, Glenn Chip]>[Stanicki, Robyn M.]>[Pattavina, Charles F.]
+606:[Stanicki, Robyn M.]>[Curry, Glenn Chip]>[Pattavina, Charles F.]
+567:[Curry, Glenn Chip]>[Pattavina, Charles F.]>[Stanicki, Robyn M.]
+393:[Stanicki, Robyn M.]>[Pattavina, Charles F.]>[Curry, Glenn Chip]
+388:[Curry, Glenn Chip]
+384:[Pattavina, Charles F.]>[Stanicki, Robyn M.]>[Curry, Glenn Chip]
+339:[Pattavina, Charles F.]>[Curry, Glenn Chip]>[Stanicki, Robyn M.]
+297:
+212:[Pattavina, Charles F.]
+140:[Stanicki, Robyn M.]
+95:[Stanicki, Robyn M.]>[Curry, Glenn Chip]
+89:[Curry, Glenn Chip]>[Stanicki, Robyn M.]
+82:[Curry, Glenn Chip]>[Pattavina, Charles F.]
+47:[Pattavina, Charles F.]>[Stanicki, Robyn M.]
+45:[Pattavina, Charles F.]>[Curry, Glenn Chip]
+43:[Stanicki, Robyn M.]>[Pattavina, Charles F.]
+6:[Curry, Glenn Chip]>[Pattavina, Charles F.]
+3:[Stanicki, Robyn M.]
+2:[Pattavina, Charles F.]>[Curry, Glenn Chip]
+2:[Pattavina, Charles F.]
+2:[Curry, Glenn Chip]>[Stanicki, Robyn M.]
+2:[Stanicki, Robyn M.]>[Pattavina, Charles F.]
+1:[Pattavina, Charles F.]>[Stanicki, Robyn M.]
+1:[Curry, Glenn Chip]>[Stanicki, Robyn M.]
+1:[Stanicki, Robyn M.]
+1:[Pattavina, Charles F.]
+1:[Curry, Glenn Chip]
+1:[Stanicki, Robyn M.]>[Curry, Glenn Chip]
+1:[Curry, Glenn Chip]

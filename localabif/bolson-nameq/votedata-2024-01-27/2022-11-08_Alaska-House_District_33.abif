@@ -1,0 +1,10 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6256}
+#------ candlines ------
+=[Prax, Glenn M. "Mike"]:[Prax, Glenn M. "Mike"]
+=Write-in:[Write-in]
+#------- votelines ------
+5199:[Prax, Glenn M. "Mike"]
+924:
+133:Write-in

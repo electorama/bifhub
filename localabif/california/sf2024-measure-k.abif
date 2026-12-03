@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 409515}
+{emptyballotcount: 32890}
+{contestid: 49}
+{ballot_type: "choose_one"}
+{title: "MEASURE K (SF November 2024 Consolidated General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+205889:YES
+170151:NO
+32890:
+585:YES=NO

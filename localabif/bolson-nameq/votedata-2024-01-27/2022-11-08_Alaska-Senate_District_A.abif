@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 14455}
+#------ candlines ------
+=[Stedman, Bert K.]:[Stedman, Bert K.]
+=[Sheldon, Mike]:[Sheldon, Mike]
+=Write-in:[Write-in]
+#------- votelines ------
+8902:[Stedman, Bert K.]
+3941:[Sheldon, Mike]
+1514:
+98:Write-in

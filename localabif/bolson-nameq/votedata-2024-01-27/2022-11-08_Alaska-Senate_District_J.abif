@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 9197}
+#------ candlines ------
+=[Satterfield, Andrew E.]:[Satterfield, Andrew E.]
+=[Dunbar, Forrest]:[Dunbar, Forrest]
+=[Tarr, Geran]:[Tarr, Geran]
+=Write-in:[Write-in]
+#------- votelines ------
+4306:[Dunbar, Forrest]
+2813:[Satterfield, Andrew E.]
+1443:[Tarr, Geran]
+590:
+45:Write-in

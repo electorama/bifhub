@@ -1,0 +1,36 @@
+#------- metadata -------
+{ballotcount: 325335}
+{title: "NYC 2025 Democratic Primary - DEM Council Member District 03 (District 03)"}
+{description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Council Member District 03"}
+{emptyballotcount: 295770}
+#------ candlines ------
+=EDB254259:[Erik D. Bottcher]
+=JL255877:[Jacqueline Lara]
+=CANDWrite-in:[Candidate Write-in]
+#------- votelines ------
+15907:EDB254259
+5705:EDB254259>JL255877
+3832:JL255877
+3517:JL255877>EDB254259
+136:CANDWrite-in
+90:EDB254259
+73:EDB254259>JL255877>CANDWrite-in
+51:EDB254259>CANDWrite-in
+48:JL255877>EDB254259>CANDWrite-in
+30:JL255877>CANDWrite-in
+29:JL255877
+15:CANDWrite-in>EDB254259
+15:CANDWrite-in>EDB254259>JL255877
+15:EDB254259>CANDWrite-in>JL255877
+14:CANDWrite-in>JL255877
+13:EDB254259>JL255877
+13:JL255877>EDB254259
+12:EDB254259
+11:JL255877>CANDWrite-in>EDB254259
+11:JL255877
+11:CANDWrite-in>JL255877>EDB254259
+7:EDB254259>JL255877
+5:JL255877>EDB254259
+2:JL255877>CANDWrite-in
+2:CANDWrite-in
+1:JL255877>CANDWrite-in

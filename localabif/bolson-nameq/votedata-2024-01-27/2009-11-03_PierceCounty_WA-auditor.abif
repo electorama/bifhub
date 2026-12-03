@@ -1,0 +1,80 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 153611}
+#------ candlines ------
+=[Julie Anderson]:[Julie Anderson]
+=[Jan Shabro]:[Jan Shabro]
+=[Will Baker]:[Will Baker]
+=Write-In:[Write-In]
+#------- votelines ------
+26123:[Julie Anderson]>[Jan Shabro]>[Will Baker]
+24516:[Jan Shabro]>[Julie Anderson]>[Will Baker]
+17726:[Julie Anderson]
+16310:[Jan Shabro]
+11986:[Julie Anderson]>[Will Baker]>[Jan Shabro]
+9723:[Julie Anderson]>[Jan Shabro]
+8162:[Jan Shabro]>[Julie Anderson]
+6356:[Jan Shabro]>[Will Baker]>[Julie Anderson]
+5567:[Will Baker]>[Julie Anderson]>[Jan Shabro]
+5259:[Julie Anderson]
+4552:[Jan Shabro]
+2639:[Will Baker]>[Jan Shabro]>[Julie Anderson]
+2184:[Will Baker]
+2088:[Julie Anderson]>[Will Baker]
+1443:[Will Baker]
+1034:[Julie Anderson]>[Jan Shabro]>Write-In
+1019:[Jan Shabro]>[Julie Anderson]>Write-In
+720:[Jan Shabro]>[Julie Anderson]
+680:[Julie Anderson]>[Jan Shabro]
+520:[Jan Shabro]>[Will Baker]
+486:[Will Baker]>[Julie Anderson]
+381:[Julie Anderson]>[Will Baker]>Write-In
+357:[Julie Anderson]>[Will Baker]
+335:Write-In
+314:[Jan Shabro]>Write-In
+309:[Jan Shabro]>[Julie Anderson]
+291:[Julie Anderson]>Write-In
+288:[Will Baker]>[Julie Anderson]
+277:[Julie Anderson]
+222:[Julie Anderson]>[Jan Shabro]
+217:[Jan Shabro]
+152:[Will Baker]>[Jan Shabro]
+149:[Jan Shabro]>[Will Baker]
+143:[Julie Anderson]>[Will Baker]
+110:[Will Baker]>[Jan Shabro]
+107:Write-In
+95:[Jan Shabro]>[Will Baker]>Write-In
+88:[Jan Shabro]>[Will Baker]
+80:[Will Baker]>[Julie Anderson]>Write-In
+77:[Will Baker]>Write-In
+54:[Will Baker]>[Julie Anderson]
+51:[Will Baker]
+49:Write-In>[Julie Anderson]>[Jan Shabro]
+43:[Julie Anderson]>Write-In
+40:[Julie Anderson]>Write-In>[Jan Shabro]
+40:[Jan Shabro]>Write-In>[Julie Anderson]
+32:[Jan Shabro]>Write-In
+26:[Will Baker]>[Jan Shabro]
+25:Write-In>[Jan Shabro]>[Julie Anderson]
+23:[Julie Anderson]>Write-In>[Will Baker]
+20:[Jan Shabro]>Write-In>[Will Baker]
+12:Write-In>[Will Baker]
+12:[Will Baker]>[Jan Shabro]>Write-In
+10:Write-In>[Will Baker]>[Julie Anderson]
+10:[Julie Anderson]>Write-In
+9:Write-In>[Will Baker]
+8:Write-In>[Julie Anderson]
+8:[Jan Shabro]>Write-In
+8:[Will Baker]>Write-In
+7:Write-In
+6:[Will Baker]>Write-In>[Jan Shabro]
+6:Write-In>[Julie Anderson]>[Will Baker]
+5:[Will Baker]>Write-In>[Julie Anderson]
+4:Write-In>[Will Baker]>[Jan Shabro]
+4:Write-In>[Jan Shabro]
+4:[Will Baker]>Write-In
+3:Write-In>[Julie Anderson]
+3:Write-In>[Jan Shabro]>[Will Baker]
+2:Write-In>[Julie Anderson]
+1:Write-In>[Jan Shabro]
+1:Write-In>[Will Baker]

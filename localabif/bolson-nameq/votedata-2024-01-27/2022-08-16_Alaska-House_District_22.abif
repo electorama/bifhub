@@ -1,0 +1,12 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 2499}
+#------ candlines ------
+=[Wright, Stanley A.]:[Wright, Stanley A.]
+=[Eischeid, Ted J.]:[Eischeid, Ted J.]
+=[Simpson, Lisa]:[Simpson, Lisa]
+#------- votelines ------
+984:[Eischeid, Ted J.]
+804:[Wright, Stanley A.]
+496:[Simpson, Lisa]
+215:

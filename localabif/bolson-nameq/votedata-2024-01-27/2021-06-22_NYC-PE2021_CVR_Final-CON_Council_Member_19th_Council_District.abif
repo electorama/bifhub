@@ -1,0 +1,15 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 119}
+#------ candlines ------
+=[John-Alexander Sakelos]:[John-Alexander Sakelos]
+=[Dawn A. Anatra]:[Dawn A. Anatra]
+#------- votelines ------
+63:[John-Alexander Sakelos]
+37:[John-Alexander Sakelos]>[Dawn A. Anatra]
+7:[John-Alexander Sakelos]
+5:[Dawn A. Anatra]
+4:[Dawn A. Anatra]>[John-Alexander Sakelos]
+1:[John-Alexander Sakelos]>[Dawn A. Anatra]
+1:[John-Alexander Sakelos]
+1:[Dawn A. Anatra]

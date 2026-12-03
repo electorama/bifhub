@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 3870}
+#------ candlines ------
+=[Gray, Andrew T.]:[Gray, Andrew T.]
+=[Bauer, Paul A.]:[Bauer, Paul A.]
+=[Kohlhaas, Scott A.]:[Kohlhaas, Scott A.]
+=[Harary, Jordan I.]:[Harary, Jordan I.]
+#------- votelines ------
+1816:[Gray, Andrew T.]
+1272:[Bauer, Paul A.]
+396:
+200:[Kohlhaas, Scott A.]
+186:[Harary, Jordan I.]

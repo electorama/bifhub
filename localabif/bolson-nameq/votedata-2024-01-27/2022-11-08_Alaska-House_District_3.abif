@@ -1,0 +1,10 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 8804}
+#------ candlines ------
+=[Story, Andrea "Andi"]:[Story, Andrea "Andi"]
+=Write-in:[Write-in]
+#------- votelines ------
+6352:[Story, Andrea "Andi"]
+2149:
+303:Write-in

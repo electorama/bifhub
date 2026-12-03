@@ -1,0 +1,95 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5264}
+#------ candlines ------
+=[Stephanie Gasca]:[Stephanie Gasca]
+=[Dana Hansen]:[Dana Hansen]
+=[Phillipe M. Cunningham]:[Phillipe M. Cunningham]
+=[Barbara A. "Barb" Johnson]:[Barbara A. "Barb" Johnson]
+=UWI:[UWI]
+=null:[null]
+#------- votelines ------
+952:[Barbara A. "Barb" Johnson]
+419:[Phillipe M. Cunningham]
+383:[Barbara A. "Barb" Johnson]>[Phillipe M. Cunningham]>[Stephanie Gasca]
+383:[Phillipe M. Cunningham]>[Stephanie Gasca]>[Barbara A. "Barb" Johnson]
+365:[Phillipe M. Cunningham]>[Stephanie Gasca]
+312:[Phillipe M. Cunningham]>[Barbara A. "Barb" Johnson]>[Stephanie Gasca]
+293:[Phillipe M. Cunningham]>[Stephanie Gasca]>[Dana Hansen]
+267:[Barbara A. "Barb" Johnson]>[Stephanie Gasca]>[Phillipe M. Cunningham]
+207:[Barbara A. "Barb" Johnson]>[Phillipe M. Cunningham]
+172:[Phillipe M. Cunningham]>[Barbara A. "Barb" Johnson]
+124:[Stephanie Gasca]>[Phillipe M. Cunningham]
+113:[Stephanie Gasca]>[Phillipe M. Cunningham]>[Barbara A. "Barb" Johnson]
+104:[Barbara A. "Barb" Johnson]>[Stephanie Gasca]
+103:[Stephanie Gasca]
+101:[Barbara A. "Barb" Johnson]>[Stephanie Gasca]>[Dana Hansen]
+98:[Stephanie Gasca]>[Phillipe M. Cunningham]>[Dana Hansen]
+91:[Dana Hansen]
+68:[Barbara A. "Barb" Johnson]>[Phillipe M. Cunningham]>[Dana Hansen]
+64:[Stephanie Gasca]>[Barbara A. "Barb" Johnson]>[Phillipe M. Cunningham]
+64:[Phillipe M. Cunningham]>[Dana Hansen]>[Stephanie Gasca]
+63:[Barbara A. "Barb" Johnson]>[Dana Hansen]>[Stephanie Gasca]
+37:[Barbara A. "Barb" Johnson]>[Dana Hansen]
+37:[Phillipe M. Cunningham]>[Barbara A. "Barb" Johnson]>[Dana Hansen]
+34:[Barbara A. "Barb" Johnson]>[Dana Hansen]>[Phillipe M. Cunningham]
+32:[Dana Hansen]>[Stephanie Gasca]>[Phillipe M. Cunningham]
+30:[Stephanie Gasca]>[Dana Hansen]>[Phillipe M. Cunningham]
+28:[Phillipe M. Cunningham]>[Stephanie Gasca]>UWI
+25:[Stephanie Gasca]>[Barbara A. "Barb" Johnson]>[Dana Hansen]
+25:[Phillipe M. Cunningham]>[Dana Hansen]>[Barbara A. "Barb" Johnson]
+24:[Stephanie Gasca]>[Barbara A. "Barb" Johnson]
+22:[Dana Hansen]>[Phillipe M. Cunningham]>[Stephanie Gasca]
+19:[Stephanie Gasca]>[Phillipe M. Cunningham]>UWI
+14:[Dana Hansen]>[Barbara A. "Barb" Johnson]>[Stephanie Gasca]
+14:[Stephanie Gasca]>[Dana Hansen]>[Barbara A. "Barb" Johnson]
+13:[Dana Hansen]>[Phillipe M. Cunningham]>[Barbara A. "Barb" Johnson]
+12:[Barbara A. "Barb" Johnson]>UWI
+12:[Phillipe M. Cunningham]>[Dana Hansen]
+12:[Dana Hansen]>[Barbara A. "Barb" Johnson]
+8:[Dana Hansen]>[Stephanie Gasca]>[Barbara A. "Barb" Johnson]
+8:[Dana Hansen]>[Barbara A. "Barb" Johnson]>[Phillipe M. Cunningham]
+7:[Stephanie Gasca]>[Dana Hansen]
+6:[Barbara A. "Barb" Johnson]>[Phillipe M. Cunningham]>UWI
+6:[Barbara A. "Barb" Johnson]>[Phillipe M. Cunningham]
+6:UWI
+5:[Dana Hansen]>UWI
+5:[Phillipe M. Cunningham]>UWI
+5:[Dana Hansen]>[Stephanie Gasca]
+5:[Phillipe M. Cunningham]>[Barbara A. "Barb" Johnson]
+5:[Stephanie Gasca]>[Phillipe M. Cunningham]
+4:[Phillipe M. Cunningham]>UWI>[Stephanie Gasca]
+4:[Barbara A. "Barb" Johnson]>[Stephanie Gasca]
+4:[Phillipe M. Cunningham]>[Stephanie Gasca]
+4:[Dana Hansen]>[Phillipe M. Cunningham]
+3:[Dana Hansen]
+3:[Stephanie Gasca]>[Dana Hansen]
+3:[Phillipe M. Cunningham]>[Dana Hansen]>UWI
+3:[Barbara A. "Barb" Johnson]
+3:[Barbara A. "Barb" Johnson]>[Stephanie Gasca]>UWI
+3:[Barbara A. "Barb" Johnson]>[Dana Hansen]
+2:[Phillipe M. Cunningham]
+2:UWI>[Phillipe M. Cunningham]
+2:[Barbara A. "Barb" Johnson]>UWI>[Phillipe M. Cunningham]
+1:[Barbara A. "Barb" Johnson]>[Dana Hansen]>UWI
+1:[Phillipe M. Cunningham]>[Stephanie Gasca]
+1:[Dana Hansen]>UWI
+1:[Stephanie Gasca]>UWI
+1:UWI>[Barbara A. "Barb" Johnson]>[Phillipe M. Cunningham]
+1:[Barbara A. "Barb" Johnson]>UWI
+1:[Phillipe M. Cunningham]>[Barbara A. "Barb" Johnson]
+1:[Stephanie Gasca]>UWI>[Dana Hansen]
+1:[Phillipe M. Cunningham]>UWI
+1:[Dana Hansen]>[Barbara A. "Barb" Johnson]>UWI
+1:UWI>[Phillipe M. Cunningham]>[Stephanie Gasca]
+1:[Phillipe M. Cunningham]>[Dana Hansen]
+1:[Stephanie Gasca]
+1:[Phillipe M. Cunningham]
+1:[Stephanie Gasca]>[Phillipe M. Cunningham]
+1:[Phillipe M. Cunningham]>UWI>[Barbara A. "Barb" Johnson]
+1:[Stephanie Gasca]>[Barbara A. "Barb" Johnson]>UWI
+1:[Dana Hansen]>[Phillipe M. Cunningham]>UWI
+1:[Phillipe M. Cunningham]>[Barbara A. "Barb" Johnson]>UWI
+1:UWI>[Dana Hansen]
+1:[Barbara A. "Barb" Johnson]
+1:null

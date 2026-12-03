@@ -1,0 +1,16 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 266797}
+#------ candlines ------
+=[Murkowski, Lisa]:[Murkowski, Lisa]
+=[Kelley, Buzz A.]:[Kelley, Buzz A.]
+=[Chesbro, Patricia R.]:[Chesbro, Patricia R.]
+=[Tshibaka, Kelly C.]:[Tshibaka, Kelly C.]
+=Write-in:[Write-in]
+#------- votelines ------
+113320:[Murkowski, Lisa]
+111428:[Tshibaka, Kelly C.]
+27132:[Chesbro, Patricia R.]
+7549:[Kelley, Buzz A.]
+5343:
+2025:Write-in

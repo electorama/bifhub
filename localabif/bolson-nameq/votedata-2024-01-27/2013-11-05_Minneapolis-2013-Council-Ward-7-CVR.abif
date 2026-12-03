@@ -1,0 +1,15 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 5615}
+#------ candlines ------
+=[LISA GOODMAN]:[LISA GOODMAN]
+=UWI:[UWI]
+#------- votelines ------
+5216:[LISA GOODMAN]
+249:UWI
+93:[LISA GOODMAN]>UWI
+23:UWI>[LISA GOODMAN]
+14:UWI>[LISA GOODMAN]
+14:[LISA GOODMAN]
+5:[LISA GOODMAN]
+1:UWI

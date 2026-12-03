@@ -1,0 +1,19 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 1521}
+#------ candlines ------
+=[James F. Reilly]:[James F. Reilly]
+=[Alex Amoroso]:[Alex Amoroso]
+#------- votelines ------
+531:[James F. Reilly]>[Alex Amoroso]
+464:[James F. Reilly]
+241:[Alex Amoroso]
+199:[Alex Amoroso]>[James F. Reilly]
+23:[James F. Reilly]
+13:[Alex Amoroso]>[James F. Reilly]
+12:[James F. Reilly]>[Alex Amoroso]
+11:[Alex Amoroso]
+9:[James F. Reilly]
+9:[James F. Reilly]>[Alex Amoroso]
+7:[Alex Amoroso]>[James F. Reilly]
+2:[Alex Amoroso]

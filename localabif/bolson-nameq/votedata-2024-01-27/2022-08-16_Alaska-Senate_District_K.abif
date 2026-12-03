@@ -1,0 +1,11 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7907}
+#------ candlines ------
+=[Wielechowski, Bill]:[Wielechowski, Bill]
+=[Cunningham, John W.]:[Cunningham, John W.]
+#------- votelines ------
+4131:[Wielechowski, Bill]
+3170:[Cunningham, John W.]
+602:
+4:[Wielechowski, Bill]=[Cunningham, John W.]

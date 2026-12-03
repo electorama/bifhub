@@ -1,0 +1,142 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 312771}
+#------ candlines ------
+=[Shawn Bunney]:[Shawn Bunney]
+=[Calvin Goings]:[Calvin Goings]
+=[Pat McCarthy]:[Pat McCarthy]
+=[Mike Lonergan]:[Mike Lonergan]
+=Write-In:[Write-In]
+#------- votelines ------
+39577:[Shawn Bunney]
+22575:[Pat McCarthy]>[Calvin Goings]>[Mike Lonergan]
+16823:[Calvin Goings]>[Pat McCarthy]>[Mike Lonergan]
+14851:[Calvin Goings]
+14181:[Pat McCarthy]
+13336:
+11894:[Pat McCarthy]>[Calvin Goings]
+10209:[Shawn Bunney]>[Mike Lonergan]>[Pat McCarthy]
+10154:[Calvin Goings]>[Pat McCarthy]
+9924:[Shawn Bunney]>[Mike Lonergan]>[Calvin Goings]
+9318:[Mike Lonergan]
+9223:[Shawn Bunney]>[Mike Lonergan]
+8461:[Pat McCarthy]>[Calvin Goings]>[Shawn Bunney]
+8234:[Mike Lonergan]>[Pat McCarthy]>[Calvin Goings]
+7050:[Calvin Goings]>[Pat McCarthy]>[Shawn Bunney]
+6591:[Shawn Bunney]
+6433:[Pat McCarthy]>[Mike Lonergan]>[Calvin Goings]
+6293:[Shawn Bunney]>[Calvin Goings]>[Pat McCarthy]
+5541:[Shawn Bunney]>[Pat McCarthy]>[Calvin Goings]
+4890:[Shawn Bunney]>[Pat McCarthy]>[Mike Lonergan]
+4818:[Shawn Bunney]>[Calvin Goings]>[Mike Lonergan]
+4678:[Calvin Goings]>[Mike Lonergan]>[Pat McCarthy]
+4636:[Mike Lonergan]>[Shawn Bunney]
+4351:[Mike Lonergan]>[Shawn Bunney]>[Pat McCarthy]
+4264:[Mike Lonergan]>[Calvin Goings]>[Pat McCarthy]
+4079:[Mike Lonergan]>[Shawn Bunney]>[Calvin Goings]
+3833:[Calvin Goings]>[Shawn Bunney]>[Pat McCarthy]
+3092:[Mike Lonergan]>[Pat McCarthy]>[Shawn Bunney]
+2893:[Calvin Goings]>[Shawn Bunney]>[Mike Lonergan]
+2769:[Mike Lonergan]>[Calvin Goings]>[Shawn Bunney]
+2717:[Pat McCarthy]>[Shawn Bunney]>[Calvin Goings]
+2675:[Pat McCarthy]
+2594:[Pat McCarthy]>[Mike Lonergan]>[Shawn Bunney]
+2469:[Pat McCarthy]>[Shawn Bunney]>[Mike Lonergan]
+2336:[Calvin Goings]>[Mike Lonergan]>[Shawn Bunney]
+2234:[Shawn Bunney]>[Calvin Goings]
+2104:[Shawn Bunney]>[Pat McCarthy]
+1695:[Calvin Goings]
+1565:[Calvin Goings]>[Shawn Bunney]
+1377:[Mike Lonergan]>[Pat McCarthy]
+1244:[Calvin Goings]>[Mike Lonergan]
+1220:[Pat McCarthy]>[Shawn Bunney]
+1158:[Pat McCarthy]>[Mike Lonergan]
+1083:[Mike Lonergan]>[Calvin Goings]
+969:[Mike Lonergan]
+937:[Pat McCarthy]>[Calvin Goings]
+885:[Calvin Goings]>[Pat McCarthy]
+782:[Shawn Bunney]
+620:[Shawn Bunney]>[Mike Lonergan]>Write-In
+575:[Shawn Bunney]>Write-In
+433:[Shawn Bunney]>[Mike Lonergan]
+423:[Pat McCarthy]>[Calvin Goings]
+400:[Mike Lonergan]>[Shawn Bunney]
+325:[Pat McCarthy]>[Calvin Goings]>Write-In
+306:[Pat McCarthy]
+297:[Calvin Goings]>[Pat McCarthy]
+262:[Calvin Goings]>[Pat McCarthy]>Write-In
+229:[Mike Lonergan]>[Shawn Bunney]>Write-In
+202:[Shawn Bunney]>[Pat McCarthy]
+195:[Calvin Goings]
+195:[Pat McCarthy]>[Mike Lonergan]
+186:[Shawn Bunney]>[Mike Lonergan]
+176:[Shawn Bunney]>[Calvin Goings]
+173:[Calvin Goings]>[Mike Lonergan]
+163:Write-In
+163:[Pat McCarthy]>[Shawn Bunney]
+161:[Mike Lonergan]>[Shawn Bunney]
+155:[Calvin Goings]>[Shawn Bunney]
+151:Write-In
+150:[Mike Lonergan]>[Calvin Goings]
+141:[Mike Lonergan]>[Pat McCarthy]
+118:[Shawn Bunney]>[Pat McCarthy]
+108:[Pat McCarthy]>[Mike Lonergan]
+106:[Mike Lonergan]>[Pat McCarthy]
+105:[Mike Lonergan]>[Calvin Goings]
+99:[Mike Lonergan]
+96:[Shawn Bunney]>[Calvin Goings]
+84:[Calvin Goings]>[Mike Lonergan]
+78:[Pat McCarthy]>[Shawn Bunney]
+72:[Shawn Bunney]>Write-In
+66:[Calvin Goings]>Write-In
+60:[Calvin Goings]>[Shawn Bunney]
+58:[Pat McCarthy]>Write-In
+54:[Mike Lonergan]>Write-In
+51:[Shawn Bunney]>Write-In>[Mike Lonergan]
+42:[Shawn Bunney]>[Calvin Goings]>Write-In
+35:[Calvin Goings]>[Shawn Bunney]>Write-In
+31:[Shawn Bunney]>[Pat McCarthy]>Write-In
+30:[Pat McCarthy]>[Mike Lonergan]>Write-In
+24:[Shawn Bunney]>Write-In
+24:[Mike Lonergan]>[Calvin Goings]>Write-In
+23:[Mike Lonergan]>[Pat McCarthy]>Write-In
+22:[Calvin Goings]>[Mike Lonergan]>Write-In
+20:[Mike Lonergan]>Write-In
+18:Write-In>[Mike Lonergan]
+18:Write-In>[Mike Lonergan]>[Pat McCarthy]
+16:[Calvin Goings]>Write-In
+14:Write-In
+14:[Shawn Bunney]>Write-In>[Calvin Goings]
+13:[Pat McCarthy]>[Shawn Bunney]>Write-In
+12:Write-In>[Shawn Bunney]
+12:[Pat McCarthy]>Write-In
+12:Write-In>[Shawn Bunney]>[Mike Lonergan]
+11:Write-In>[Shawn Bunney]
+10:Write-In>[Mike Lonergan]>[Calvin Goings]
+9:Write-In>[Pat McCarthy]>[Mike Lonergan]
+9:[Mike Lonergan]>Write-In>[Shawn Bunney]
+8:[Shawn Bunney]>Write-In>[Pat McCarthy]
+7:Write-In>[Shawn Bunney]
+7:[Pat McCarthy]>Write-In>[Calvin Goings]
+7:[Mike Lonergan]>Write-In>[Pat McCarthy]
+7:[Calvin Goings]>Write-In>[Pat McCarthy]
+7:Write-In>[Pat McCarthy]>[Calvin Goings]
+7:Write-In>[Calvin Goings]>[Mike Lonergan]
+7:Write-In>[Calvin Goings]>[Pat McCarthy]
+6:[Calvin Goings]>Write-In>[Shawn Bunney]
+5:[Calvin Goings]>Write-In
+4:[Calvin Goings]>Write-In>[Mike Lonergan]
+4:[Mike Lonergan]>Write-In>[Calvin Goings]
+4:[Pat McCarthy]>Write-In
+4:[Pat McCarthy]>Write-In>[Mike Lonergan]
+3:Write-In>[Shawn Bunney]>[Calvin Goings]
+2:[Pat McCarthy]>Write-In>[Shawn Bunney]
+2:Write-In>[Mike Lonergan]>[Shawn Bunney]
+2:Write-In>[Pat McCarthy]
+2:Write-In>[Calvin Goings]>[Shawn Bunney]
+1:Write-In>[Calvin Goings]
+1:Write-In>[Pat McCarthy]
+1:Write-In>[Calvin Goings]
+1:[Mike Lonergan]>Write-In
+1:Write-In>[Shawn Bunney]>[Pat McCarthy]
+1:Write-In>[Calvin Goings]

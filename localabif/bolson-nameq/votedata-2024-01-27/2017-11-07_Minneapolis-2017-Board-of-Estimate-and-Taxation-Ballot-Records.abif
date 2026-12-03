@@ -1,0 +1,62 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 69694}
+#------ candlines ------
+=[Carol Becker]:[Carol Becker]
+=[David B. Wheeler]:[David B. Wheeler]
+=[John Edwards]:[John Edwards]
+=UWI:[UWI]
+#------- votelines ------
+28744:[Carol Becker]>[David B. Wheeler]
+17178:[Carol Becker]
+10683:[David B. Wheeler]>[Carol Becker]
+6981:[David B. Wheeler]
+1643:[Carol Becker]>[David B. Wheeler]>UWI
+704:[David B. Wheeler]>[Carol Becker]>UWI
+618:[John Edwards]>[David B. Wheeler]
+573:[John Edwards]
+537:UWI
+492:[David B. Wheeler]>[John Edwards]
+197:[Carol Becker]>[David B. Wheeler]
+176:[Carol Becker]>UWI
+147:[John Edwards]>[David B. Wheeler]>[Carol Becker]
+130:[David B. Wheeler]>UWI
+97:[David B. Wheeler]>[Carol Becker]
+92:[John Edwards]>[Carol Becker]>[David B. Wheeler]
+71:[David B. Wheeler]>[John Edwards]>[Carol Becker]
+65:UWI>[Carol Becker]>[David B. Wheeler]
+60:[John Edwards]>[Carol Becker]
+46:[Carol Becker]>[John Edwards]
+44:[Carol Becker]>[David B. Wheeler]>[John Edwards]
+41:[David B. Wheeler]
+40:[Carol Becker]>UWI>[David B. Wheeler]
+37:[David B. Wheeler]>[Carol Becker]>[John Edwards]
+32:[Carol Becker]
+27:UWI>[David B. Wheeler]>[Carol Becker]
+27:[David B. Wheeler]>UWI>[Carol Becker]
+25:[John Edwards]>[David B. Wheeler]>UWI
+25:[David B. Wheeler]>[John Edwards]>UWI
+21:[Carol Becker]
+18:[Carol Becker]>[John Edwards]>[David B. Wheeler]
+18:UWI>[David B. Wheeler]
+15:[John Edwards]>UWI
+13:UWI>[Carol Becker]
+11:[Carol Becker]>UWI
+10:[Carol Becker]>[David B. Wheeler]
+9:[David B. Wheeler]
+8:UWI>[John Edwards]
+6:[David B. Wheeler]>[Carol Becker]
+5:[John Edwards]>UWI>[David B. Wheeler]
+4:[David B. Wheeler]>UWI
+4:UWI>[Carol Becker]
+4:UWI>[David B. Wheeler]
+4:[David B. Wheeler]>UWI
+2:[Carol Becker]>[John Edwards]>UWI
+2:[John Edwards]>[Carol Becker]>UWI
+2:UWI
+1:[David B. Wheeler]>UWI>[John Edwards]
+1:UWI
+1:[John Edwards]>UWI
+1:UWI>[David B. Wheeler]>[John Edwards]
+1:[Carol Becker]>UWI
+1:[John Edwards]

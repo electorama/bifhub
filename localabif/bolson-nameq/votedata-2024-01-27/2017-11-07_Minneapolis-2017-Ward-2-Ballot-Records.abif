@@ -1,0 +1,17 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 6090}
+#------ candlines ------
+=[Cam Gordon]:[Cam Gordon]
+=UWI:[UWI]
+#------- votelines ------
+5785:[Cam Gordon]
+138:UWI
+119:[Cam Gordon]>UWI
+26:UWI>[Cam Gordon]
+8:[Cam Gordon]>UWI
+5:[Cam Gordon]
+5:[Cam Gordon]
+2:UWI>[Cam Gordon]
+1:UWI
+1:[Cam Gordon]>UWI

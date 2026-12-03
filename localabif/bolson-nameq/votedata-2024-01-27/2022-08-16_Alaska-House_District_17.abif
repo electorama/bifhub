@@ -1,0 +1,11 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 4831}
+#------ candlines ------
+=[Fields, William Z. "Zack"]:[Fields, William Z. "Zack"]
+=[Drummond, Harriet A.]:[Drummond, Harriet A.]
+#------- votelines ------
+1988:[Fields, William Z. "Zack"]
+1897:[Drummond, Harriet A.]
+943:
+3:[Drummond, Harriet A.]=[Fields, William Z. "Zack"]

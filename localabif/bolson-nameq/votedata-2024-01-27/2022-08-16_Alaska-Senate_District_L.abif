@@ -1,0 +1,15 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 12009}
+#------ candlines ------
+=[McCarty, Ken]:[McCarty, Ken]
+=[Merrick, Kelly R.]:[Merrick, Kelly R.]
+=[Wright, Joe]:[Wright, Joe]
+=[Trotter, Clayton]:[Trotter, Clayton]
+#------- votelines ------
+5324:[Merrick, Kelly R.]
+2872:[McCarty, Ken]
+1989:
+1132:[Wright, Joe]
+691:[Trotter, Clayton]
+1:[Merrick, Kelly R.]=[McCarty, Ken]

@@ -1,0 +1,13 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 1327}
+#------ candlines ------
+=[Groh, Cliff]:[Groh, Cliff]
+=[Nelson, David]:[Nelson, David]
+=[Franks, Lyn D.]:[Franks, Lyn D.]
+#------- votelines ------
+480:[Nelson, David]
+446:[Groh, Cliff]
+250:[Franks, Lyn D.]
+150:
+1:[Groh, Cliff]=[Nelson, David]

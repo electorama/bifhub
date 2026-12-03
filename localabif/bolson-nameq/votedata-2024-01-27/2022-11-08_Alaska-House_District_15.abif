@@ -1,0 +1,14 @@
+#------- metadata -------
+{version: "0.1"}
+{ballotcount: 7709}
+#------ candlines ------
+=[Wells, Denny]:[Wells, Denny]
+=[McKay, Thomas W. "Tom"]:[McKay, Thomas W. "Tom"]
+=[Eibeck, David]:[Eibeck, David]
+=Write-in:[Write-in]
+#------- votelines ------
+3379:[Wells, Denny]
+2811:[McKay, Thomas W. "Tom"]
+1026:[Eibeck, David]
+457:
+36:Write-in
