@@ -7,8 +7,8 @@
 {election_name: "2025 St. Louis Primary Election"}
 {election_date: "2025-03-04"}
 {jurisdiction: "St. Louis, Missouri"}
-{source_url: "https://github.com/fsargent/approval-vote/raw/refs/heads/main/st-louis-cvr/data/CVRExport-8-27-2025.zip"}
-{ext_url_01: "https://github.com/fsargent/approval-vote/tree/main/st-louis-cvr"}
+{source_url: "https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip"}
+{ext_url_01: "https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis"}
 {title: "2025 St. Louis Primary Election (2025-03-04; ALDERMAN - WARD 3)"}
 {contestid: 3}
 #------ candlines ------
