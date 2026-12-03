@@ -1,0 +1,103 @@
+#------- metadata -------
+{ballotcount: 351662}
+{emptyballotcount: 105495}
+{contestid: 34}
+{ballot_type: "ranked"}
+{title: "ASSESSOR-RECORDER (SF 2026 Consolidated General Election)"}
+{redactedballotcount: 39}
+#------ candlines ------
+=JOAQUIN_TORRES:[JOAQUIN TORRES]
+=Write_in:[Write-in]
+#------- votelines ------
+227703:JOAQUIN_TORRES
+105495:
+4069:JOAQUIN_TORRES
+3817:JOAQUIN_TORRES>Write_in>Write_in
+3707:JOAQUIN_TORRES>JOAQUIN_TORRES>JOAQUIN_TORRES
+2726:JOAQUIN_TORRES
+638:Write_in
+628:Write_in>Write_in>JOAQUIN_TORRES
+584:JOAQUIN_TORRES>Write_in
+354:JOAQUIN_TORRES>JOAQUIN_TORRES
+213:Write_in>JOAQUIN_TORRES>Write_in
+207:Write_in
+181:Write_in>Write_in
+169:Write_in>JOAQUIN_TORRES
+158:Write_in
+122:JOAQUIN_TORRES=Write_in
+118:Write_in>Write_in>Write_in
+92:JOAQUIN_TORRES=Write_in=Write_in
+56:JOAQUIN_TORRES>JOAQUIN_TORRES
+52:JOAQUIN_TORRES>Write_in
+48:JOAQUIN_TORRES>Write_in>JOAQUIN_TORRES
+36:Write_in>JOAQUIN_TORRES
+32:JOAQUIN_TORRES>Write_in=Write_in
+30:JOAQUIN_TORRES=Write_in
+29:JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES
+29:JOAQUIN_TORRES>JOAQUIN_TORRES>Write_in
+29:JOAQUIN_TORRES>Write_in
+22:JOAQUIN_TORRES=Write_in>Write_in
+18:Write_in>JOAQUIN_TORRES
+18:JOAQUIN_TORRES=Write_in=Write_in
+17:JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES=Write_in
+17:Write_in>Write_in
+13:JOAQUIN_TORRES=Write_in>Write_in
+13:JOAQUIN_TORRES=Write_in
+13:JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES=Write_in=Write_in
+12:JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in>Write_in
+12:JOAQUIN_TORRES>Write_in=Write_in>Write_in
+12:JOAQUIN_TORRES=Write_in=Write_in
+10:JOAQUIN_TORRES>JOAQUIN_TORRES
+10:JOAQUIN_TORRES=Write_in>Write_in>Write_in
+9:JOAQUIN_TORRES>Write_in>Write_in=Write_in
+9:JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in
+7:Write_in>JOAQUIN_TORRES=Write_in
+7:Write_in>JOAQUIN_TORRES=Write_in
+7:JOAQUIN_TORRES=Write_in>Write_in
+6:Write_in>Write_in
+6:Write_in>Write_in>JOAQUIN_TORRES=Write_in
+6:Write_in=Write_in>JOAQUIN_TORRES
+6:JOAQUIN_TORRES>Write_in>JOAQUIN_TORRES=Write_in
+5:JOAQUIN_TORRES>Write_in=Write_in
+5:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES
+5:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES>JOAQUIN_TORRES
+4:JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES>JOAQUIN_TORRES
+4:Write_in>JOAQUIN_TORRES>JOAQUIN_TORRES
+4:JOAQUIN_TORRES>Write_in=Write_in
+4:Write_in>JOAQUIN_TORRES=Write_in
+4:Write_in=Write_in
+4:Write_in=Write_in>JOAQUIN_TORRES
+3:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES=Write_in=Write_in
+3:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES=Write_in
+3:Write_in=Write_in>Write_in=Write_in>Write_in=Write_in
+3:Write_in>JOAQUIN_TORRES=Write_in>Write_in
+3:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES>Write_in
+2:Write_in=Write_in
+2:Write_in=Write_in>JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES=Write_in=Write_in
+2:JOAQUIN_TORRES>JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in
+2:JOAQUIN_TORRES=Write_in>Write_in>JOAQUIN_TORRES
+2:Write_in>Write_in=Write_in>JOAQUIN_TORRES
+2:JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in
+2:Write_in=Write_in>JOAQUIN_TORRES
+1:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES
+1:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES
+1:Write_in>Write_in=Write_in
+1:Write_in>JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in
+1:Write_in>Write_in=Write_in
+1:JOAQUIN_TORRES>Write_in=Write_in>JOAQUIN_TORRES
+1:JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES=Write_in>Write_in
+1:JOAQUIN_TORRES=Write_in=Write_in>Write_in=Write_in
+1:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES=Write_in=Write_in
+1:JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in=Write_in
+1:JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES=Write_in=Write_in>Write_in=Write_in
+1:JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES=Write_in
+1:JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES
+1:JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES>Write_in
+1:JOAQUIN_TORRES=Write_in=Write_in>Write_in=Write_in>Write_in=Write_in
+1:JOAQUIN_TORRES=Write_in>Write_in=Write_in>JOAQUIN_TORRES=Write_in
+1:JOAQUIN_TORRES>JOAQUIN_TORRES=Write_in>JOAQUIN_TORRES=Write_in=Write_in
+1:JOAQUIN_TORRES=Write_in=Write_in>Write_in>Write_in
+1:Write_in>JOAQUIN_TORRES=Write_in=Write_in
+1:JOAQUIN_TORRES=Write_in=Write_in>Write_in=Write_in>JOAQUIN_TORRES
+1:JOAQUIN_TORRES=Write_in=Write_in>Write_in
+1:JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES=Write_in=Write_in>JOAQUIN_TORRES=Write_in
