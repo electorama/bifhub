@@ -1,0 +1,46 @@
+#------- metadata -------
+{ballotcount: 7133}
+{emptyballotcount: 205}
+{contestid: 28}
+{ballot_type: "ranked"}
+{title: "House District 1 (2026 General Election)"}
+#------ candlines ------
+=Bynum_Jeremy_T_:[Bynum, Jeremy T.]
+=EchoHawk_Grant:[EchoHawk, Grant]
+=Write_in:[Write-in]
+#------- votelines ------
+3378:Bynum_Jeremy_T_
+2125:EchoHawk_Grant
+624:EchoHawk_Grant>Bynum_Jeremy_T_
+558:Bynum_Jeremy_T_>EchoHawk_Grant
+205:
+54:Bynum_Jeremy_T_>Bynum_Jeremy_T_>Bynum_Jeremy_T_
+37:EchoHawk_Grant>EchoHawk_Grant>EchoHawk_Grant
+25:EchoHawk_Grant>Bynum_Jeremy_T_
+18:Bynum_Jeremy_T_>Write_in
+15:EchoHawk_Grant>Write_in>Bynum_Jeremy_T_
+14:Bynum_Jeremy_T_>EchoHawk_Grant
+9:EchoHawk_Grant>Write_in
+8:Write_in
+8:Bynum_Jeremy_T_>Write_in>EchoHawk_Grant
+6:Bynum_Jeremy_T_>Bynum_Jeremy_T_
+6:EchoHawk_Grant
+5:Bynum_Jeremy_T_
+5:EchoHawk_Grant>EchoHawk_Grant
+4:Write_in>EchoHawk_Grant>Bynum_Jeremy_T_
+4:EchoHawk_Grant>Bynum_Jeremy_T_>Write_in
+4:Bynum_Jeremy_T_
+3:Bynum_Jeremy_T_>EchoHawk_Grant>Write_in
+3:Write_in>Bynum_Jeremy_T_>EchoHawk_Grant
+2:Write_in>EchoHawk_Grant
+2:Write_in>Bynum_Jeremy_T_
+2:EchoHawk_Grant
+1:Bynum_Jeremy_T_=EchoHawk_Grant
+1:Bynum_Jeremy_T_>EchoHawk_Grant
+1:Bynum_Jeremy_T_>Bynum_Jeremy_T_>Write_in
+1:Bynum_Jeremy_T_>Bynum_Jeremy_T_=Write_in
+1:Bynum_Jeremy_T_>Bynum_Jeremy_T_=EchoHawk_Grant
+1:EchoHawk_Grant>Bynum_Jeremy_T_
+1:Bynum_Jeremy_T_>Bynum_Jeremy_T_=EchoHawk_Grant
+1:Bynum_Jeremy_T_>EchoHawk_Grant>EchoHawk_Grant
+1:EchoHawk_Grant>EchoHawk_Grant>Bynum_Jeremy_T_

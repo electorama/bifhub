@@ -1,0 +1,20 @@
+#------- metadata -------
+{ballotcount: 9617}
+{emptyballotcount: 2072}
+{contestid: 16}
+{ballot_type: "ranked"}
+{title: "Senate District I (2026 General Election)"}
+#------ candlines ------
+=Tobin_L_ki_Gale:[Tobin, Löki Gale]
+=Write_in:[Write-in]
+#------- votelines ------
+6906:Tobin_L_ki_Gale
+2072:
+310:Write_in
+120:Tobin_L_ki_Gale
+82:Tobin_L_ki_Gale>Tobin_L_ki_Gale
+54:Tobin_L_ki_Gale>Write_in
+51:Write_in>Tobin_L_ki_Gale
+17:Write_in>Write_in
+3:Write_in
+2:Tobin_L_ki_Gale=Write_in>Write_in

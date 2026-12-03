@@ -1,0 +1,50 @@
+#------- metadata -------
+{ballotcount: 8863}
+{emptyballotcount: 195}
+{contestid: 38}
+{ballot_type: "ranked"}
+{title: "House District 11 (2026 General Election)"}
+#------ candlines ------
+=Hall_Danni_M_:[Hall, Danni M.]
+=Coulombe_Julie:[Coulombe, Julie]
+=Write_in:[Write-in]
+#------- votelines ------
+3810:Coulombe_Julie
+3447:Hall_Danni_M_
+665:Hall_Danni_M_>Coulombe_Julie
+405:Coulombe_Julie>Hall_Danni_M_
+195:
+66:Coulombe_Julie>Coulombe_Julie>Coulombe_Julie
+46:Hall_Danni_M_>Hall_Danni_M_>Hall_Danni_M_
+38:Coulombe_Julie>Write_in
+27:Hall_Danni_M_>Write_in>Coulombe_Julie
+24:Hall_Danni_M_>Coulombe_Julie
+24:Coulombe_Julie>Hall_Danni_M_
+19:Hall_Danni_M_>Write_in
+19:Coulombe_Julie>Write_in>Hall_Danni_M_
+11:Coulombe_Julie>Coulombe_Julie
+9:Hall_Danni_M_>Hall_Danni_M_
+9:Write_in
+7:Coulombe_Julie
+7:Hall_Danni_M_>Coulombe_Julie>Write_in
+4:Coulombe_Julie>Hall_Danni_M_>Write_in
+4:Write_in>Coulombe_Julie>Hall_Danni_M_
+3:Write_in>Coulombe_Julie
+3:Hall_Danni_M_
+3:Hall_Danni_M_>Hall_Danni_M_>Coulombe_Julie
+2:Hall_Danni_M_>Write_in>Write_in
+2:Hall_Danni_M_>Hall_Danni_M_
+1:Hall_Danni_M_=Coulombe_Julie>Hall_Danni_M_
+1:Hall_Danni_M_=Coulombe_Julie=Write_in>Coulombe_Julie=Write_in>Write_in
+1:Hall_Danni_M_=Coulombe_Julie
+1:Write_in>Hall_Danni_M_
+1:Coulombe_Julie>Coulombe_Julie
+1:Hall_Danni_M_
+1:Coulombe_Julie>Hall_Danni_M_>Coulombe_Julie
+1:Coulombe_Julie>Hall_Danni_M_
+1:Coulombe_Julie
+1:Write_in>Write_in>Write_in
+1:Hall_Danni_M_>Coulombe_Julie>Coulombe_Julie
+1:Coulombe_Julie>Write_in>Write_in
+1:Write_in>Hall_Danni_M_>Coulombe_Julie
+1:Hall_Danni_M_>Coulombe_Julie>Hall_Danni_M_

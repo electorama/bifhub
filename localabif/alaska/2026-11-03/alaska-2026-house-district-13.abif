@@ -1,0 +1,20 @@
+#------- metadata -------
+{ballotcount: 6631}
+{emptyballotcount: 1477}
+{contestid: 40}
+{ballot_type: "ranked"}
+{title: "House District 13 (2026 General Election)"}
+#------ candlines ------
+=Keller_Lisa_M_:[Keller, Lisa M.]
+=Write_in:[Write-in]
+#------- votelines ------
+4509:Keller_Lisa_M_
+1477:
+383:Write_in
+120:Keller_Lisa_M_
+53:Keller_Lisa_M_>Keller_Lisa_M_
+49:Write_in>Keller_Lisa_M_
+29:Keller_Lisa_M_>Write_in
+8:Write_in>Write_in
+2:Write_in
+1:Keller_Lisa_M_=Write_in

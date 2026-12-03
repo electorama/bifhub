@@ -1,0 +1,52 @@
+#------- metadata -------
+{ballotcount: 4648}
+{emptyballotcount: 160}
+{contestid: 49}
+{ballot_type: "ranked"}
+{title: "House District 22 (2026 General Election)"}
+#------ candlines ------
+=Tagle_Jose_Roel_A_:[Tagle, Jose Roel A.]
+=Eischeid_Ted_J_:[Eischeid, Ted J.]
+=Write_in:[Write-in]
+#------- votelines ------
+2095:Eischeid_Ted_J_
+1261:Tagle_Jose_Roel_A_
+584:Eischeid_Ted_J_>Tagle_Jose_Roel_A_
+246:Tagle_Jose_Roel_A_>Eischeid_Ted_J_
+160:
+51:Eischeid_Ted_J_>Tagle_Jose_Roel_A_
+41:Tagle_Jose_Roel_A_>Tagle_Jose_Roel_A_>Tagle_Jose_Roel_A_
+37:Eischeid_Ted_J_>Eischeid_Ted_J_>Eischeid_Ted_J_
+26:Tagle_Jose_Roel_A_>Eischeid_Ted_J_
+19:Tagle_Jose_Roel_A_>Write_in
+19:Eischeid_Ted_J_>Write_in>Tagle_Jose_Roel_A_
+16:Tagle_Jose_Roel_A_>Write_in>Eischeid_Ted_J_
+13:Eischeid_Ted_J_>Write_in
+11:Eischeid_Ted_J_
+8:Eischeid_Ted_J_>Eischeid_Ted_J_
+7:Tagle_Jose_Roel_A_>Eischeid_Ted_J_
+7:Write_in
+7:Tagle_Jose_Roel_A_>Tagle_Jose_Roel_A_
+5:Tagle_Jose_Roel_A_
+4:Eischeid_Ted_J_>Tagle_Jose_Roel_A_>Write_in
+4:Tagle_Jose_Roel_A_>Eischeid_Ted_J_>Write_in
+2:Eischeid_Ted_J_>Tagle_Jose_Roel_A_
+2:Tagle_Jose_Roel_A_
+2:Tagle_Jose_Roel_A_>Write_in>Tagle_Jose_Roel_A_
+2:Tagle_Jose_Roel_A_=Eischeid_Ted_J_
+2:Write_in>Eischeid_Ted_J_>Tagle_Jose_Roel_A_
+2:Eischeid_Ted_J_
+2:Write_in>Tagle_Jose_Roel_A_>Eischeid_Ted_J_
+1:Eischeid_Ted_J_>Eischeid_Ted_J_
+1:Tagle_Jose_Roel_A_>Tagle_Jose_Roel_A_
+1:Eischeid_Ted_J_>Tagle_Jose_Roel_A_>Eischeid_Ted_J_
+1:Tagle_Jose_Roel_A_>Tagle_Jose_Roel_A_>Eischeid_Ted_J_
+1:Tagle_Jose_Roel_A_>Tagle_Jose_Roel_A_>Write_in
+1:Eischeid_Ted_J_>Eischeid_Ted_J_
+1:Tagle_Jose_Roel_A_>Eischeid_Ted_J_>Tagle_Jose_Roel_A_
+1:Eischeid_Ted_J_>Eischeid_Ted_J_>Write_in
+1:Eischeid_Ted_J_=Write_in>Tagle_Jose_Roel_A_
+1:Tagle_Jose_Roel_A_>Write_in>Write_in
+1:Write_in>Tagle_Jose_Roel_A_
+1:Write_in>Write_in>Write_in
+1:Eischeid_Ted_J_>Tagle_Jose_Roel_A_=Write_in>Tagle_Jose_Roel_A_

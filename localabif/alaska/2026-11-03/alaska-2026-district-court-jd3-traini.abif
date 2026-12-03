@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 204207}
+{emptyballotcount: 44799}
+{contestid: 118}
+{ballot_type: "choose_one"}
+{title: "District Court JD3 - Traini (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+97467:YES
+61833:NO
+44799:
+108:YES=NO

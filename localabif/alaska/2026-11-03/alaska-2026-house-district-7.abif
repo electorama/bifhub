@@ -1,0 +1,52 @@
+#------- metadata -------
+{ballotcount: 7867}
+{emptyballotcount: 287}
+{contestid: 34}
+{ballot_type: "ranked"}
+{title: "House District 7 (2026 General Election)"}
+#------ candlines ------
+=Veh_Kate:[Veh, Kate]
+=Ruffridge_Justin_M_:[Ruffridge, Justin M.]
+=Write_in:[Write-in]
+#------- votelines ------
+4804:Ruffridge_Justin_M_
+1362:Veh_Kate
+589:Ruffridge_Justin_M_>Veh_Kate
+438:Veh_Kate>Ruffridge_Justin_M_
+287:
+85:Ruffridge_Justin_M_>Ruffridge_Justin_M_>Ruffridge_Justin_M_
+59:Ruffridge_Justin_M_>Write_in
+42:Ruffridge_Justin_M_>Veh_Kate
+35:Ruffridge_Justin_M_>Write_in>Veh_Kate
+30:Veh_Kate>Veh_Kate>Veh_Kate
+24:Write_in
+19:Veh_Kate>Ruffridge_Justin_M_
+15:Veh_Kate>Write_in
+13:Veh_Kate>Write_in>Ruffridge_Justin_M_
+10:Ruffridge_Justin_M_>Ruffridge_Justin_M_
+6:Write_in>Ruffridge_Justin_M_>Veh_Kate
+6:Ruffridge_Justin_M_
+5:Write_in>Ruffridge_Justin_M_
+4:Ruffridge_Justin_M_>Veh_Kate>Write_in
+4:Ruffridge_Justin_M_>Veh_Kate
+3:Veh_Kate>Ruffridge_Justin_M_>Write_in
+2:Ruffridge_Justin_M_>Veh_Kate>Veh_Kate
+2:Veh_Kate
+2:Veh_Kate>Write_in>Write_in
+2:Ruffridge_Justin_M_>Ruffridge_Justin_M_>Veh_Kate
+2:Ruffridge_Justin_M_>Write_in>Write_in
+2:Veh_Kate>Veh_Kate
+2:Write_in>Veh_Kate>Ruffridge_Justin_M_
+1:Veh_Kate>Write_in>Ruffridge_Justin_M_=Write_in
+1:Veh_Kate>Write_in>Veh_Kate
+1:Veh_Kate=Ruffridge_Justin_M_
+1:Veh_Kate=Ruffridge_Justin_M_>Veh_Kate
+1:Ruffridge_Justin_M_>Write_in>Ruffridge_Justin_M_
+1:Write_in>Write_in>Write_in
+1:Ruffridge_Justin_M_
+1:Veh_Kate>Veh_Kate=Ruffridge_Justin_M_
+1:Ruffridge_Justin_M_>Veh_Kate>Ruffridge_Justin_M_
+1:Veh_Kate
+1:Ruffridge_Justin_M_=Write_in>Write_in>Write_in
+1:Veh_Kate=Write_in>Ruffridge_Justin_M_=Write_in>Write_in
+1:Veh_Kate>Ruffridge_Justin_M_

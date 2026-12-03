@@ -1,0 +1,19 @@
+#------- metadata -------
+{ballotcount: 8196}
+{emptyballotcount: 1370}
+{contestid: 31}
+{ballot_type: "ranked"}
+{title: "House District 4 (2026 General Election)"}
+#------ candlines ------
+=Hannan_Sara:[Hannan, Sara]
+=Write_in:[Write-in]
+#------- votelines ------
+6390:Hannan_Sara
+1370:
+211:Write_in
+79:Hannan_Sara
+59:Hannan_Sara>Hannan_Sara
+40:Hannan_Sara>Write_in
+31:Write_in>Hannan_Sara
+14:Write_in>Write_in
+2:Write_in

@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 204207}
+{emptyballotcount: 41377}
+{contestid: 99}
+{ballot_type: "choose_one"}
+{title: "Superior Court JD3 - Woodman (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+99673:YES
+63076:NO
+41377:
+81:YES=NO

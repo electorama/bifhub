@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 6083}
+{emptyballotcount: 473}
+{contestid: 88}
+{ballot_type: "choose_one"}
+{title: "Superior Court JD2 - Roghair (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+3464:YES
+2139:NO
+473:
+7:YES=NO

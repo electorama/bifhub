@@ -1,0 +1,52 @@
+#------- metadata -------
+{ballotcount: 6986}
+{emptyballotcount: 327}
+{contestid: 44}
+{ballot_type: "ranked"}
+{title: "House District 17 (2026 General Election)"}
+#------ candlines ------
+=Bradley_Daniel_L_:[Bradley, Daniel L.]
+=Fields_William_Z_Zac:[Fields, William Z. "Zack"]
+=Write_in:[Write-in]
+#------- votelines ------
+4074:Fields_William_Z_Zac
+1405:Bradley_Daniel_L_
+628:Fields_William_Z_Zac>Bradley_Daniel_L_
+327:
+236:Bradley_Daniel_L_>Fields_William_Z_Zac
+48:Fields_William_Z_Zac>Fields_William_Z_Zac>Fields_William_Z_Zac
+31:Bradley_Daniel_L_>Write_in
+29:Fields_William_Z_Zac>Bradley_Daniel_L_
+28:Bradley_Daniel_L_>Bradley_Daniel_L_>Bradley_Daniel_L_
+28:Fields_William_Z_Zac>Write_in
+25:Write_in
+20:Fields_William_Z_Zac>Write_in>Bradley_Daniel_L_
+14:Bradley_Daniel_L_>Fields_William_Z_Zac
+13:Fields_William_Z_Zac
+9:Bradley_Daniel_L_>Write_in>Fields_William_Z_Zac
+9:Fields_William_Z_Zac>Fields_William_Z_Zac
+8:Fields_William_Z_Zac>Bradley_Daniel_L_>Write_in
+6:Write_in>Fields_William_Z_Zac>Bradley_Daniel_L_
+5:Bradley_Daniel_L_>Fields_William_Z_Zac>Write_in
+5:Bradley_Daniel_L_
+4:Write_in>Fields_William_Z_Zac
+4:Fields_William_Z_Zac
+4:Write_in>Write_in>Write_in
+3:Bradley_Daniel_L_=Fields_William_Z_Zac
+3:Bradley_Daniel_L_>Bradley_Daniel_L_
+3:Write_in>Bradley_Daniel_L_
+2:Write_in>Bradley_Daniel_L_>Fields_William_Z_Zac
+2:Bradley_Daniel_L_=Fields_William_Z_Zac
+1:Bradley_Daniel_L_
+1:Bradley_Daniel_L_>Fields_William_Z_Zac
+1:Bradley_Daniel_L_>Write_in>Write_in
+1:Bradley_Daniel_L_>Bradley_Daniel_L_
+1:Write_in>Bradley_Daniel_L_=Fields_William_Z_Zac
+1:Bradley_Daniel_L_=Fields_William_Z_Zac
+1:Bradley_Daniel_L_>Fields_William_Z_Zac>Bradley_Daniel_L_
+1:Bradley_Daniel_L_>Write_in
+1:Fields_William_Z_Zac>Fields_William_Z_Zac>Write_in
+1:Fields_William_Z_Zac=Write_in>Write_in>Write_in
+1:Fields_William_Z_Zac>Bradley_Daniel_L_>Fields_William_Z_Zac
+1:Fields_William_Z_Zac>Fields_William_Z_Zac
+1:Fields_William_Z_Zac>Bradley_Daniel_L_

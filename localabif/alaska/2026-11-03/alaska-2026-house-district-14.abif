@@ -1,0 +1,54 @@
+#------- metadata -------
+{ballotcount: 6784}
+{emptyballotcount: 634}
+{contestid: 41}
+{ballot_type: "ranked"}
+{title: "House District 14 (2026 General Election)"}
+#------ candlines ------
+=Galvin_Alyse_S_:[Galvin, Alyse S.]
+=Wyatt_Russell_O_:[Wyatt, Russell O.]
+=Write_in:[Write-in]
+#------- votelines ------
+3989:Galvin_Alyse_S_
+920:Galvin_Alyse_S_>Wyatt_Russell_O_
+711:Wyatt_Russell_O_
+634:
+239:Wyatt_Russell_O_>Galvin_Alyse_S_
+55:Write_in
+46:Galvin_Alyse_S_>Galvin_Alyse_S_>Galvin_Alyse_S_
+23:Galvin_Alyse_S_>Wyatt_Russell_O_
+18:Galvin_Alyse_S_>Write_in
+17:Galvin_Alyse_S_>Write_in>Wyatt_Russell_O_
+16:Wyatt_Russell_O_>Wyatt_Russell_O_>Wyatt_Russell_O_
+12:Galvin_Alyse_S_>Wyatt_Russell_O_
+11:Wyatt_Russell_O_
+11:Galvin_Alyse_S_>Wyatt_Russell_O_>Write_in
+10:Galvin_Alyse_S_>Galvin_Alyse_S_
+9:Galvin_Alyse_S_
+7:Write_in>Write_in>Write_in
+6:Galvin_Alyse_S_
+5:Wyatt_Russell_O_>Galvin_Alyse_S_
+5:Wyatt_Russell_O_>Galvin_Alyse_S_
+5:Write_in>Wyatt_Russell_O_>Galvin_Alyse_S_
+3:Wyatt_Russell_O_
+3:Galvin_Alyse_S_=Wyatt_Russell_O_
+3:Wyatt_Russell_O_>Write_in>Galvin_Alyse_S_
+3:Galvin_Alyse_S_>Wyatt_Russell_O_>Galvin_Alyse_S_
+2:Galvin_Alyse_S_=Wyatt_Russell_O_
+2:Galvin_Alyse_S_=Write_in>Wyatt_Russell_O_
+2:Wyatt_Russell_O_>Wyatt_Russell_O_
+2:Galvin_Alyse_S_>Galvin_Alyse_S_>Wyatt_Russell_O_
+2:Wyatt_Russell_O_>Write_in
+1:Galvin_Alyse_S_>Galvin_Alyse_S_=Write_in>Galvin_Alyse_S_=Wyatt_Russell_O_
+1:Galvin_Alyse_S_=Wyatt_Russell_O_=Write_in>Wyatt_Russell_O_=Write_in>Wyatt_Russell_O_=Write_in
+1:Galvin_Alyse_S_=Wyatt_Russell_O_
+1:Galvin_Alyse_S_>Wyatt_Russell_O_>Wyatt_Russell_O_
+1:Write_in>Galvin_Alyse_S_=Wyatt_Russell_O_
+1:Wyatt_Russell_O_>Galvin_Alyse_S_>Write_in
+1:Write_in>Galvin_Alyse_S_>Write_in
+1:Galvin_Alyse_S_=Write_in>Write_in>Write_in
+1:Galvin_Alyse_S_=Wyatt_Russell_O_=Write_in>Galvin_Alyse_S_=Wyatt_Russell_O_=Write_in>Galvin_Alyse_S_=Wyatt_Russell_O_=Write_in
+1:Galvin_Alyse_S_=Write_in>Galvin_Alyse_S_>Galvin_Alyse_S_
+1:Galvin_Alyse_S_>Galvin_Alyse_S_=Wyatt_Russell_O_
+1:Wyatt_Russell_O_>Galvin_Alyse_S_=Wyatt_Russell_O_
+1:Write_in>Galvin_Alyse_S_>Wyatt_Russell_O_

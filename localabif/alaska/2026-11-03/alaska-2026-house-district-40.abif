@@ -1,0 +1,49 @@
+#------- metadata -------
+{ballotcount: 3086}
+{emptyballotcount: 153}
+{contestid: 67}
+{ballot_type: "ranked"}
+{title: "House District 40 (2026 General Election)"}
+#------ candlines ------
+=Frier_Robyn_Niayuq_B:[Frier, Robyn Niayuq Burke]
+=Chase_Saima:[Chase, Saima]
+=Write_in:[Write-in]
+#------- votelines ------
+1000:Frier_Robyn_Niayuq_B
+704:Chase_Saima
+603:Frier_Robyn_Niayuq_B>Chase_Saima
+358:Chase_Saima>Frier_Robyn_Niayuq_B
+153:
+54:Frier_Robyn_Niayuq_B>Frier_Robyn_Niayuq_B>Frier_Robyn_Niayuq_B
+33:Write_in
+30:Frier_Robyn_Niayuq_B>Chase_Saima
+28:Chase_Saima>Chase_Saima>Chase_Saima
+22:Chase_Saima>Frier_Robyn_Niayuq_B
+8:Frier_Robyn_Niayuq_B
+8:Chase_Saima
+8:Frier_Robyn_Niayuq_B>Write_in>Chase_Saima
+8:Chase_Saima>Frier_Robyn_Niayuq_B>Write_in
+7:Frier_Robyn_Niayuq_B>Chase_Saima>Frier_Robyn_Niayuq_B
+7:Chase_Saima>Write_in>Frier_Robyn_Niayuq_B
+6:Chase_Saima
+5:Chase_Saima>Frier_Robyn_Niayuq_B>Chase_Saima
+5:Frier_Robyn_Niayuq_B>Chase_Saima>Write_in
+5:Frier_Robyn_Niayuq_B>Frier_Robyn_Niayuq_B
+4:Frier_Robyn_Niayuq_B>Chase_Saima
+4:Frier_Robyn_Niayuq_B
+4:Write_in>Frier_Robyn_Niayuq_B>Chase_Saima
+3:Chase_Saima>Frier_Robyn_Niayuq_B
+3:Frier_Robyn_Niayuq_B=Write_in>Write_in>Write_in
+2:Write_in>Chase_Saima>Frier_Robyn_Niayuq_B
+2:Chase_Saima>Write_in
+2:Frier_Robyn_Niayuq_B>Frier_Robyn_Niayuq_B>Chase_Saima
+1:Frier_Robyn_Niayuq_B=Chase_Saima
+1:Frier_Robyn_Niayuq_B>Frier_Robyn_Niayuq_B=Chase_Saima
+1:Frier_Robyn_Niayuq_B=Chase_Saima>Frier_Robyn_Niayuq_B
+1:Write_in>Write_in>Write_in
+1:Chase_Saima=Write_in>Write_in>Write_in
+1:Frier_Robyn_Niayuq_B>Chase_Saima=Write_in
+1:Chase_Saima>Chase_Saima>Frier_Robyn_Niayuq_B
+1:Chase_Saima>Chase_Saima
+1:Frier_Robyn_Niayuq_B>Chase_Saima>Chase_Saima
+1:Chase_Saima>Frier_Robyn_Niayuq_B>Frier_Robyn_Niayuq_B

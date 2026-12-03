@@ -1,0 +1,64 @@
+#------- metadata -------
+{ballotcount: 13415}
+{emptyballotcount: 1139}
+{contestid: 14}
+{ballot_type: "ranked"}
+{title: "Senate District G (2026 General Election)"}
+#------ candlines ------
+=Gray_Jackson_Elvi:[Gray-Jackson, Elvi]
+=Danger_Nicholas:[Danger, Nicholas]
+=Write_in:[Write-in]
+#------- votelines ------
+6244:Gray_Jackson_Elvi
+3060:Danger_Nicholas
+1580:Gray_Jackson_Elvi>Danger_Nicholas
+1139:
+758:Danger_Nicholas>Gray_Jackson_Elvi
+99:Write_in
+79:Gray_Jackson_Elvi>Gray_Jackson_Elvi>Gray_Jackson_Elvi
+65:Danger_Nicholas>Danger_Nicholas>Danger_Nicholas
+50:Gray_Jackson_Elvi>Danger_Nicholas
+47:Danger_Nicholas>Write_in
+45:Danger_Nicholas>Gray_Jackson_Elvi
+29:Gray_Jackson_Elvi>Write_in>Danger_Nicholas
+22:Gray_Jackson_Elvi>Write_in
+21:Danger_Nicholas>Write_in>Gray_Jackson_Elvi
+18:Gray_Jackson_Elvi>Danger_Nicholas>Write_in
+17:Write_in>Danger_Nicholas
+16:Danger_Nicholas
+14:Gray_Jackson_Elvi
+14:Gray_Jackson_Elvi>Gray_Jackson_Elvi
+12:Danger_Nicholas>Gray_Jackson_Elvi
+9:Write_in>Danger_Nicholas>Gray_Jackson_Elvi
+8:Danger_Nicholas>Danger_Nicholas
+8:Danger_Nicholas
+7:Write_in>Gray_Jackson_Elvi>Danger_Nicholas
+7:Gray_Jackson_Elvi
+5:Gray_Jackson_Elvi>Danger_Nicholas>Gray_Jackson_Elvi
+5:Gray_Jackson_Elvi>Danger_Nicholas
+4:Danger_Nicholas>Gray_Jackson_Elvi>Write_in
+3:Write_in>Write_in>Write_in
+2:Danger_Nicholas>Write_in>Write_in
+2:Write_in>Gray_Jackson_Elvi
+2:Danger_Nicholas=Write_in>Gray_Jackson_Elvi
+2:Danger_Nicholas>Gray_Jackson_Elvi>Gray_Jackson_Elvi
+2:Gray_Jackson_Elvi>Danger_Nicholas>Danger_Nicholas
+2:Danger_Nicholas=Gray_Jackson_Elvi
+1:Danger_Nicholas=Gray_Jackson_Elvi=Write_in>Danger_Nicholas=Write_in>Danger_Nicholas=Write_in
+1:Danger_Nicholas=Write_in>Gray_Jackson_Elvi=Write_in>Write_in
+1:Danger_Nicholas>Danger_Nicholas>Gray_Jackson_Elvi
+1:Write_in>Danger_Nicholas=Gray_Jackson_Elvi
+1:Gray_Jackson_Elvi=Write_in>Danger_Nicholas=Write_in>Write_in
+1:Gray_Jackson_Elvi>Write_in>Write_in
+1:Write_in>Gray_Jackson_Elvi
+1:Gray_Jackson_Elvi>Danger_Nicholas=Gray_Jackson_Elvi
+1:Danger_Nicholas=Write_in>Write_in>Write_in
+1:Danger_Nicholas=Gray_Jackson_Elvi>Danger_Nicholas=Gray_Jackson_Elvi>Danger_Nicholas=Gray_Jackson_Elvi
+1:Danger_Nicholas=Gray_Jackson_Elvi=Write_in>Danger_Nicholas=Gray_Jackson_Elvi=Write_in>Danger_Nicholas=Gray_Jackson_Elvi=Write_in
+1:Danger_Nicholas=Write_in>Danger_Nicholas>Danger_Nicholas
+1:Gray_Jackson_Elvi>Gray_Jackson_Elvi>Danger_Nicholas
+1:Danger_Nicholas>Danger_Nicholas
+1:Danger_Nicholas=Write_in
+1:Gray_Jackson_Elvi>Gray_Jackson_Elvi=Danger_Nicholas
+1:Danger_Nicholas>Write_in>Danger_Nicholas=Gray_Jackson_Elvi
+1:Danger_Nicholas=Gray_Jackson_Elvi

@@ -1,0 +1,51 @@
+#------- metadata -------
+{ballotcount: 8501}
+{emptyballotcount: 176}
+{contestid: 62}
+{ballot_type: "ranked"}
+{title: "House District 35 (2026 General Election)"}
+#------ candlines ------
+=Rentzel_Jeffrey_L_Je:[Rentzel, Jeffrey L. "Jeff"]
+=Carrick_Ashley_E_:[Carrick, Ashley E.]
+=Write_in:[Write-in]
+#------- votelines ------
+4218:Carrick_Ashley_E_
+2790:Rentzel_Jeffrey_L_Je
+617:Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je
+322:Rentzel_Jeffrey_L_Je>Carrick_Ashley_E_
+176:
+68:Carrick_Ashley_E_>Carrick_Ashley_E_>Carrick_Ashley_E_
+51:Rentzel_Jeffrey_L_Je>Rentzel_Jeffrey_L_Je>Rentzel_Jeffrey_L_Je
+51:Rentzel_Jeffrey_L_Je>Write_in
+41:Carrick_Ashley_E_>Write_in
+32:Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je
+31:Carrick_Ashley_E_>Write_in>Rentzel_Jeffrey_L_Je
+23:Rentzel_Jeffrey_L_Je>Write_in>Carrick_Ashley_E_
+17:Rentzel_Jeffrey_L_Je>Carrick_Ashley_E_
+9:Write_in
+6:Write_in>Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je
+6:Carrick_Ashley_E_>Carrick_Ashley_E_
+5:Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je>Write_in
+4:Rentzel_Jeffrey_L_Je>Carrick_Ashley_E_>Write_in
+3:Write_in>Rentzel_Jeffrey_L_Je
+3:Rentzel_Jeffrey_L_Je
+3:Carrick_Ashley_E_>Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je
+2:Carrick_Ashley_E_
+2:Rentzel_Jeffrey_L_Je>Rentzel_Jeffrey_L_Je
+2:Rentzel_Jeffrey_L_Je>Write_in>Write_in
+2:Rentzel_Jeffrey_L_Je>Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je
+2:Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je>Carrick_Ashley_E_
+2:Rentzel_Jeffrey_L_Je=Carrick_Ashley_E_
+1:Rentzel_Jeffrey_L_Je
+1:Rentzel_Jeffrey_L_Je=Write_in>Carrick_Ashley_E_=Write_in>Write_in
+1:Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je=Write_in
+1:Rentzel_Jeffrey_L_Je>Carrick_Ashley_E_=Write_in
+1:Rentzel_Jeffrey_L_Je>Carrick_Ashley_E_
+1:Write_in>Carrick_Ashley_E_
+1:Rentzel_Jeffrey_L_Je>Write_in
+1:Carrick_Ashley_E_>Rentzel_Jeffrey_L_Je
+1:Carrick_Ashley_E_=Write_in>Write_in>Write_in
+1:Rentzel_Jeffrey_L_Je>Rentzel_Jeffrey_L_Je>Carrick_Ashley_E_
+1:Carrick_Ashley_E_=Write_in
+1:Rentzel_Jeffrey_L_Je=Write_in>Write_in>Write_in
+1:Carrick_Ashley_E_>Carrick_Ashley_E_

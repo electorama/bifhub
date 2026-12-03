@@ -1,0 +1,107 @@
+#------- metadata -------
+{ballotcount: 7009}
+{emptyballotcount: 168}
+{contestid: 60}
+{ballot_type: "ranked"}
+{title: "House District 33 (2026 General Election)"}
+#------ candlines ------
+=Prax_Glenn_M_Mike_:[Prax, Glenn M. "Mike"]
+=Haney_Barbara:[Haney, Barbara]
+=McFarland_Pepper:[McFarland, Pepper]
+=Write_in:[Write-in]
+#------- votelines ------
+1304:McFarland_Pepper
+1129:Prax_Glenn_M_Mike_>Haney_Barbara
+1077:Prax_Glenn_M_Mike_
+990:Haney_Barbara>Prax_Glenn_M_Mike_
+601:Haney_Barbara
+301:Prax_Glenn_M_Mike_>Haney_Barbara>McFarland_Pepper
+263:McFarland_Pepper>Haney_Barbara>Prax_Glenn_M_Mike_
+213:McFarland_Pepper>Prax_Glenn_M_Mike_
+168:
+159:McFarland_Pepper>Prax_Glenn_M_Mike_>Haney_Barbara
+149:Haney_Barbara>Prax_Glenn_M_Mike_>McFarland_Pepper
+105:Prax_Glenn_M_Mike_>McFarland_Pepper>Haney_Barbara
+79:Prax_Glenn_M_Mike_>McFarland_Pepper
+73:McFarland_Pepper>Haney_Barbara
+55:Haney_Barbara>McFarland_Pepper>Prax_Glenn_M_Mike_
+37:McFarland_Pepper>McFarland_Pepper>McFarland_Pepper>McFarland_Pepper
+34:Haney_Barbara>McFarland_Pepper
+31:Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_
+22:Haney_Barbara>Haney_Barbara>Haney_Barbara>Haney_Barbara
+17:McFarland_Pepper>Write_in
+13:Prax_Glenn_M_Mike_>Haney_Barbara>Write_in
+13:McFarland_Pepper>Haney_Barbara>Prax_Glenn_M_Mike_
+12:Write_in
+11:Haney_Barbara>Prax_Glenn_M_Mike_>Write_in
+9:Prax_Glenn_M_Mike_>Haney_Barbara>Write_in>McFarland_Pepper
+9:Prax_Glenn_M_Mike_>Haney_Barbara>McFarland_Pepper
+8:Haney_Barbara>Prax_Glenn_M_Mike_>McFarland_Pepper
+7:McFarland_Pepper>Write_in>Haney_Barbara>Prax_Glenn_M_Mike_
+5:Prax_Glenn_M_Mike_>Haney_Barbara>McFarland_Pepper>Write_in
+5:Haney_Barbara>Prax_Glenn_M_Mike_>Write_in>McFarland_Pepper
+5:Prax_Glenn_M_Mike_>Haney_Barbara>Prax_Glenn_M_Mike_>Haney_Barbara
+4:McFarland_Pepper>Write_in>Prax_Glenn_M_Mike_>Haney_Barbara
+4:Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_
+4:Prax_Glenn_M_Mike_>Haney_Barbara>Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_
+4:Haney_Barbara>McFarland_Pepper>Write_in>Prax_Glenn_M_Mike_
+4:Haney_Barbara>Write_in>Prax_Glenn_M_Mike_
+3:Prax_Glenn_M_Mike_>Haney_Barbara>McFarland_Pepper
+3:Haney_Barbara>Prax_Glenn_M_Mike_>Haney_Barbara
+3:Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_
+3:McFarland_Pepper>Prax_Glenn_M_Mike_>Haney_Barbara
+3:Prax_Glenn_M_Mike_
+3:Prax_Glenn_M_Mike_>Write_in
+3:Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_>Haney_Barbara>Haney_Barbara
+2:McFarland_Pepper>Prax_Glenn_M_Mike_>McFarland_Pepper
+2:McFarland_Pepper>Haney_Barbara>Prax_Glenn_M_Mike_>McFarland_Pepper
+2:Prax_Glenn_M_Mike_=Haney_Barbara
+2:Haney_Barbara>Haney_Barbara
+2:Haney_Barbara>Haney_Barbara>Prax_Glenn_M_Mike_
+2:Haney_Barbara>Prax_Glenn_M_Mike_>McFarland_Pepper>Write_in
+2:Prax_Glenn_M_Mike_>Haney_Barbara>McFarland_Pepper>Prax_Glenn_M_Mike_
+2:Prax_Glenn_M_Mike_>Haney_Barbara>Prax_Glenn_M_Mike_
+2:McFarland_Pepper>Prax_Glenn_M_Mike_>Write_in
+2:Prax_Glenn_M_Mike_=Haney_Barbara>Haney_Barbara
+2:Prax_Glenn_M_Mike_>McFarland_Pepper>Haney_Barbara>Write_in
+2:McFarland_Pepper>Prax_Glenn_M_Mike_>Haney_Barbara=McFarland_Pepper
+1:Haney_Barbara
+1:McFarland_Pepper
+1:Prax_Glenn_M_Mike_>Write_in>Haney_Barbara
+1:Prax_Glenn_M_Mike_>McFarland_Pepper>Haney_Barbara
+1:McFarland_Pepper>Write_in>Write_in>Write_in
+1:Prax_Glenn_M_Mike_>Haney_Barbara>Haney_Barbara>Haney_Barbara
+1:Haney_Barbara>Prax_Glenn_M_Mike_=McFarland_Pepper
+1:McFarland_Pepper>McFarland_Pepper>Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_
+1:Haney_Barbara>Write_in>McFarland_Pepper>Haney_Barbara
+1:Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_=Haney_Barbara=McFarland_Pepper
+1:Haney_Barbara>Write_in>Prax_Glenn_M_Mike_>McFarland_Pepper
+1:Prax_Glenn_M_Mike_>Write_in>McFarland_Pepper>Haney_Barbara
+1:Prax_Glenn_M_Mike_>Haney_Barbara>McFarland_Pepper
+1:Haney_Barbara>Write_in>Write_in
+1:Prax_Glenn_M_Mike_>Haney_Barbara
+1:McFarland_Pepper>Haney_Barbara>Prax_Glenn_M_Mike_
+1:McFarland_Pepper>McFarland_Pepper>Haney_Barbara>Haney_Barbara
+1:Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_>McFarland_Pepper
+1:Write_in>McFarland_Pepper>Haney_Barbara>Prax_Glenn_M_Mike_
+1:McFarland_Pepper>Prax_Glenn_M_Mike_>McFarland_Pepper>Write_in
+1:Haney_Barbara>Haney_Barbara>Haney_Barbara
+1:Haney_Barbara>Prax_Glenn_M_Mike_>Prax_Glenn_M_Mike_>McFarland_Pepper
+1:McFarland_Pepper>McFarland_Pepper>Haney_Barbara
+1:Prax_Glenn_M_Mike_=McFarland_Pepper>Haney_Barbara
+1:McFarland_Pepper>McFarland_Pepper>McFarland_Pepper
+1:McFarland_Pepper
+1:Write_in>McFarland_Pepper
+1:McFarland_Pepper>Prax_Glenn_M_Mike_=Haney_Barbara
+1:Write_in>Prax_Glenn_M_Mike_>Haney_Barbara>McFarland_Pepper
+1:Prax_Glenn_M_Mike_>McFarland_Pepper>Prax_Glenn_M_Mike_
+1:McFarland_Pepper>Haney_Barbara>Prax_Glenn_M_Mike_
+1:Haney_Barbara>McFarland_Pepper
+1:Write_in>Haney_Barbara
+1:Prax_Glenn_M_Mike_=Haney_Barbara>Haney_Barbara>McFarland_Pepper>McFarland_Pepper
+1:Haney_Barbara>Prax_Glenn_M_Mike_
+1:McFarland_Pepper>Prax_Glenn_M_Mike_>McFarland_Pepper
+1:Prax_Glenn_M_Mike_=Haney_Barbara>McFarland_Pepper
+1:Haney_Barbara
+1:Prax_Glenn_M_Mike_>Write_in>Haney_Barbara>McFarland_Pepper
+1:McFarland_Pepper>Prax_Glenn_M_Mike_

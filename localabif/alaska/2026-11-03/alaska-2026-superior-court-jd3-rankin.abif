@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 204207}
+{emptyballotcount: 40501}
+{contestid: 96}
+{ballot_type: "choose_one"}
+{title: "Superior Court JD3 - Rankin (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+100173:YES
+63463:NO
+40501:
+70:YES=NO

@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 290217}
+{emptyballotcount: 51527}
+{contestid: 71}
+{ballot_type: "choose_one"}
+{title: "Supreme Court - Pate (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+143637:YES
+94913:NO
+51527:
+140:YES=NO

@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 46841}
+{emptyballotcount: 6393}
+{contestid: 131}
+{ballot_type: "choose_one"}
+{title: "Superior Court JD4 - Welch (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+25344:YES
+15097:NO
+6393:
+7:YES=NO

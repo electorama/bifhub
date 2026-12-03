@@ -1,0 +1,40 @@
+#------- metadata -------
+{ballotcount: 2631}
+{emptyballotcount: 78}
+{contestid: 45}
+{ballot_type: "ranked"}
+{title: "House District 18 (2026 General Election)"}
+#------ candlines ------
+=Groh_Cliff:[Groh, Cliff]
+=Sager_Dan:[Sager, Dan]
+=Write_in:[Write-in]
+#------- votelines ------
+1271:Groh_Cliff
+763:Sager_Dan
+281:Groh_Cliff>Sager_Dan
+123:Sager_Dan>Groh_Cliff
+78:
+22:Groh_Cliff>Groh_Cliff>Groh_Cliff
+18:Groh_Cliff>Sager_Dan
+15:Sager_Dan>Sager_Dan>Sager_Dan
+9:Sager_Dan>Write_in
+7:Sager_Dan>Groh_Cliff
+7:Groh_Cliff>Write_in
+5:Sager_Dan>Write_in>Groh_Cliff
+4:Groh_Cliff>Write_in>Sager_Dan
+4:Sager_Dan
+4:Groh_Cliff>Sager_Dan>Write_in
+3:Groh_Cliff
+3:Groh_Cliff>Groh_Cliff
+2:Groh_Cliff=Sager_Dan
+2:Sager_Dan>Groh_Cliff
+1:Groh_Cliff=Sager_Dan
+1:Sager_Dan
+1:Sager_Dan>Write_in>Write_in
+1:Write_in
+1:Write_in>Groh_Cliff>Sager_Dan
+1:Sager_Dan>Sager_Dan
+1:Sager_Dan>Groh_Cliff>Sager_Dan
+1:Sager_Dan>Groh_Cliff=Sager_Dan
+1:Groh_Cliff=Sager_Dan>Groh_Cliff
+1:Groh_Cliff>Groh_Cliff=Sager_Dan

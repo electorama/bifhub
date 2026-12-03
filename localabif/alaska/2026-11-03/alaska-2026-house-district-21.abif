@@ -1,0 +1,47 @@
+#------- metadata -------
+{ballotcount: 8053}
+{emptyballotcount: 225}
+{contestid: 48}
+{ballot_type: "ranked"}
+{title: "House District 21 (2026 General Election)"}
+#------ candlines ------
+=Sims_Aime_:[Sims, Aimeé]
+=Mears_Donna:[Mears, Donna]
+=Write_in:[Write-in]
+#------- votelines ------
+3766:Mears_Donna
+2620:Sims_Aime_
+713:Mears_Donna>Sims_Aime_
+374:Sims_Aime_>Mears_Donna
+225:
+62:Sims_Aime_>Sims_Aime_>Sims_Aime_
+49:Mears_Donna>Mears_Donna>Mears_Donna
+45:Sims_Aime_>Write_in
+37:Mears_Donna>Sims_Aime_
+31:Sims_Aime_>Mears_Donna
+22:Mears_Donna>Write_in
+22:Sims_Aime_>Write_in>Mears_Donna
+15:Mears_Donna>Write_in>Sims_Aime_
+11:Mears_Donna
+10:Write_in
+7:Mears_Donna>Mears_Donna
+6:Sims_Aime_>Sims_Aime_
+6:Sims_Aime_
+5:Mears_Donna>Sims_Aime_>Mears_Donna
+5:Mears_Donna>Sims_Aime_>Write_in
+2:Mears_Donna
+2:Sims_Aime_>Mears_Donna
+2:Sims_Aime_>Mears_Donna>Mears_Donna
+2:Sims_Aime_>Sims_Aime_>Mears_Donna
+2:Write_in>Sims_Aime_
+2:Mears_Donna>Sims_Aime_
+1:Sims_Aime_=Mears_Donna>Mears_Donna>Mears_Donna
+1:Mears_Donna>Sims_Aime_>Sims_Aime_
+1:Sims_Aime_>Mears_Donna>Write_in
+1:Sims_Aime_>Sims_Aime_=Mears_Donna=Write_in>Mears_Donna=Write_in
+1:Sims_Aime_>Mears_Donna>Sims_Aime_
+1:Write_in>Sims_Aime_>Mears_Donna
+1:Sims_Aime_=Mears_Donna>Sims_Aime_
+1:Write_in>Mears_Donna
+1:Sims_Aime_>Write_in>Write_in
+1:Sims_Aime_

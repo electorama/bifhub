@@ -1,0 +1,57 @@
+#------- metadata -------
+{ballotcount: 14961}
+{emptyballotcount: 399}
+{contestid: 24}
+{ballot_type: "ranked"}
+{title: "Senate District Q (2026 General Election)"}
+#------ candlines ------
+=Tomaszewski_Frank:[Tomaszewski, Frank]
+=Hunt_William:[Hunt, William]
+=Write_in:[Write-in]
+#------- votelines ------
+7865:Tomaszewski_Frank
+4342:Hunt_William
+844:Tomaszewski_Frank>Hunt_William
+816:Hunt_William>Tomaszewski_Frank
+399:
+159:Tomaszewski_Frank>Tomaszewski_Frank>Tomaszewski_Frank
+90:Tomaszewski_Frank>Write_in
+60:Tomaszewski_Frank>Hunt_William
+59:Tomaszewski_Frank>Write_in>Hunt_William
+55:Hunt_William>Hunt_William>Hunt_William
+47:Hunt_William>Write_in
+46:Hunt_William>Tomaszewski_Frank
+37:Write_in
+35:Hunt_William>Write_in>Tomaszewski_Frank
+14:Write_in>Hunt_William>Tomaszewski_Frank
+12:Tomaszewski_Frank>Tomaszewski_Frank
+11:Write_in>Hunt_William
+7:Tomaszewski_Frank>Write_in>Write_in
+7:Tomaszewski_Frank>Hunt_William>Write_in
+6:Hunt_William>Tomaszewski_Frank>Write_in
+5:Write_in>Write_in>Write_in
+5:Write_in>Tomaszewski_Frank
+4:Tomaszewski_Frank>Hunt_William>Hunt_William
+3:Hunt_William
+3:Tomaszewski_Frank>Hunt_William>Tomaszewski_Frank
+3:Hunt_William>Tomaszewski_Frank
+3:Hunt_William>Hunt_William
+3:Tomaszewski_Frank
+2:Hunt_William>Tomaszewski_Frank>Hunt_William
+2:Tomaszewski_Frank>Tomaszewski_Frank>Hunt_William
+2:Tomaszewski_Frank>Hunt_William
+1:Hunt_William=Write_in>Write_in>Write_in
+1:Hunt_William
+1:Tomaszewski_Frank>Tomaszewski_Frank=Hunt_William
+1:Hunt_William=Write_in>Write_in>Tomaszewski_Frank=Write_in
+1:Hunt_William=Tomaszewski_Frank>Hunt_William
+1:Hunt_William>Write_in>Write_in
+1:Hunt_William>Hunt_William>Tomaszewski_Frank=Hunt_William
+1:Write_in>Tomaszewski_Frank>Hunt_William
+1:Tomaszewski_Frank=Write_in>Write_in>Write_in
+1:Tomaszewski_Frank=Write_in>Write_in>Hunt_William=Write_in
+1:Tomaszewski_Frank>Hunt_William=Write_in
+1:Hunt_William>Tomaszewski_Frank>Tomaszewski_Frank
+1:Write_in>Tomaszewski_Frank=Hunt_William
+1:Write_in>Write_in
+1:Hunt_William>Hunt_William

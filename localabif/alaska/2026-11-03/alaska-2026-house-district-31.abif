@@ -1,0 +1,126 @@
+#------- metadata -------
+{ballotcount: 5842}
+{emptyballotcount: 104}
+{contestid: 58}
+{ballot_type: "ranked"}
+{title: "House District 31 (2026 General Election)"}
+#------ candlines ------
+=Powell_Mark_Jonathan:[Powell-Mark, Jonathan]
+=Dibert_Maxine_L_:[Dibert, Maxine L.]
+=Moore_Aim_e:[Moore, Aimée]
+=Write_in:[Write-in]
+#------- votelines ------
+2240:Dibert_Maxine_L_
+1391:Moore_Aim_e
+406:Dibert_Maxine_L_>Powell_Mark_Jonathan>Moore_Aim_e
+326:Dibert_Maxine_L_>Powell_Mark_Jonathan
+292:Moore_Aim_e>Powell_Mark_Jonathan
+163:Dibert_Maxine_L_>Moore_Aim_e>Powell_Mark_Jonathan
+129:Moore_Aim_e>Powell_Mark_Jonathan>Dibert_Maxine_L_
+110:Powell_Mark_Jonathan
+104:
+70:Moore_Aim_e>Dibert_Maxine_L_>Powell_Mark_Jonathan
+63:Dibert_Maxine_L_>Moore_Aim_e
+63:Dibert_Maxine_L_>Dibert_Maxine_L_>Dibert_Maxine_L_>Dibert_Maxine_L_
+55:Powell_Mark_Jonathan>Moore_Aim_e
+42:Powell_Mark_Jonathan>Dibert_Maxine_L_>Moore_Aim_e
+37:Powell_Mark_Jonathan>Moore_Aim_e>Dibert_Maxine_L_
+31:Moore_Aim_e>Dibert_Maxine_L_
+30:Powell_Mark_Jonathan>Dibert_Maxine_L_
+24:Moore_Aim_e>Moore_Aim_e>Moore_Aim_e>Moore_Aim_e
+14:Dibert_Maxine_L_>Powell_Mark_Jonathan>Moore_Aim_e
+13:Moore_Aim_e>Write_in
+12:Dibert_Maxine_L_>Powell_Mark_Jonathan>Write_in>Moore_Aim_e
+12:Dibert_Maxine_L_>Powell_Mark_Jonathan>Write_in
+11:Dibert_Maxine_L_>Write_in
+11:Moore_Aim_e>Powell_Mark_Jonathan>Write_in>Dibert_Maxine_L_
+11:Dibert_Maxine_L_>Powell_Mark_Jonathan>Moore_Aim_e
+9:Moore_Aim_e>Powell_Mark_Jonathan>Write_in
+8:Dibert_Maxine_L_>Dibert_Maxine_L_>Dibert_Maxine_L_
+7:Dibert_Maxine_L_>Moore_Aim_e>Powell_Mark_Jonathan
+7:Dibert_Maxine_L_>Write_in>Moore_Aim_e>Powell_Mark_Jonathan
+6:Moore_Aim_e>Powell_Mark_Jonathan>Dibert_Maxine_L_
+6:Write_in
+6:Powell_Mark_Jonathan>Powell_Mark_Jonathan>Powell_Mark_Jonathan>Powell_Mark_Jonathan
+6:Dibert_Maxine_L_>Dibert_Maxine_L_
+6:Dibert_Maxine_L_>Powell_Mark_Jonathan>Dibert_Maxine_L_
+5:Dibert_Maxine_L_>Powell_Mark_Jonathan>Moore_Aim_e>Write_in
+5:Moore_Aim_e>Write_in>Powell_Mark_Jonathan>Dibert_Maxine_L_
+4:Moore_Aim_e>Powell_Mark_Jonathan>Moore_Aim_e
+4:Moore_Aim_e>Moore_Aim_e>Moore_Aim_e
+4:Moore_Aim_e>Powell_Mark_Jonathan>Dibert_Maxine_L_
+4:Moore_Aim_e
+3:Dibert_Maxine_L_>Write_in>Powell_Mark_Jonathan>Moore_Aim_e
+3:Powell_Mark_Jonathan>Dibert_Maxine_L_>Write_in>Moore_Aim_e
+3:Moore_Aim_e
+3:Moore_Aim_e>Write_in>Dibert_Maxine_L_>Powell_Mark_Jonathan
+3:Dibert_Maxine_L_
+3:Powell_Mark_Jonathan
+2:Dibert_Maxine_L_>Powell_Mark_Jonathan=Moore_Aim_e
+2:Moore_Aim_e>Moore_Aim_e
+2:Powell_Mark_Jonathan>Dibert_Maxine_L_
+2:Powell_Mark_Jonathan>Dibert_Maxine_L_>Moore_Aim_e
+2:Moore_Aim_e>Write_in>Powell_Mark_Jonathan
+2:Dibert_Maxine_L_
+2:Powell_Mark_Jonathan>Dibert_Maxine_L_>Moore_Aim_e>Write_in
+2:Powell_Mark_Jonathan=Moore_Aim_e
+2:Dibert_Maxine_L_>Write_in>Powell_Mark_Jonathan
+1:Moore_Aim_e>Dibert_Maxine_L_>Powell_Mark_Jonathan
+1:Moore_Aim_e>Dibert_Maxine_L_>Moore_Aim_e
+1:Moore_Aim_e>Write_in>Moore_Aim_e>Powell_Mark_Jonathan
+1:Powell_Mark_Jonathan>Dibert_Maxine_L_>Moore_Aim_e
+1:Write_in>Moore_Aim_e
+1:Write_in>Dibert_Maxine_L_
+1:Powell_Mark_Jonathan>Moore_Aim_e>Write_in>Dibert_Maxine_L_
+1:Moore_Aim_e>Powell_Mark_Jonathan=Dibert_Maxine_L_
+1:Powell_Mark_Jonathan>Powell_Mark_Jonathan
+1:Powell_Mark_Jonathan>Moore_Aim_e>Dibert_Maxine_L_>Write_in
+1:Moore_Aim_e>Dibert_Maxine_L_>Powell_Mark_Jonathan>Moore_Aim_e=Write_in
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan>Dibert_Maxine_L_>Powell_Mark_Jonathan
+1:Powell_Mark_Jonathan=Moore_Aim_e>Dibert_Maxine_L_
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan>Moore_Aim_e>Dibert_Maxine_L_
+1:Moore_Aim_e>Dibert_Maxine_L_>Powell_Mark_Jonathan=Write_in
+1:Dibert_Maxine_L_>Moore_Aim_e>Write_in>Powell_Mark_Jonathan
+1:Moore_Aim_e>Write_in>Powell_Mark_Jonathan=Write_in
+1:Moore_Aim_e>Dibert_Maxine_L_>Write_in
+1:Moore_Aim_e>Write_in
+1:Powell_Mark_Jonathan>Dibert_Maxine_L_>Dibert_Maxine_L_
+1:Powell_Mark_Jonathan>Moore_Aim_e>Dibert_Maxine_L_
+1:Powell_Mark_Jonathan>Write_in
+1:Moore_Aim_e>Powell_Mark_Jonathan>Moore_Aim_e>Moore_Aim_e
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan>Dibert_Maxine_L_>Dibert_Maxine_L_
+1:Moore_Aim_e>Dibert_Maxine_L_>Powell_Mark_Jonathan>Moore_Aim_e
+1:Moore_Aim_e>Powell_Mark_Jonathan=Dibert_Maxine_L_
+1:Powell_Mark_Jonathan>Powell_Mark_Jonathan
+1:Moore_Aim_e>Dibert_Maxine_L_>Powell_Mark_Jonathan
+1:Powell_Mark_Jonathan>Write_in>Dibert_Maxine_L_
+1:Dibert_Maxine_L_>Moore_Aim_e>Moore_Aim_e=Write_in>Dibert_Maxine_L_
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan=Dibert_Maxine_L_>Moore_Aim_e
+1:Moore_Aim_e=Write_in
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan=Moore_Aim_e>Powell_Mark_Jonathan
+1:Powell_Mark_Jonathan=Moore_Aim_e=Write_in>Dibert_Maxine_L_
+1:Powell_Mark_Jonathan=Dibert_Maxine_L_=Moore_Aim_e
+1:Moore_Aim_e>Powell_Mark_Jonathan>Dibert_Maxine_L_=Moore_Aim_e=Write_in>Dibert_Maxine_L_
+1:Powell_Mark_Jonathan=Dibert_Maxine_L_>Moore_Aim_e>Powell_Mark_Jonathan
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan>Dibert_Maxine_L_=Moore_Aim_e
+1:Moore_Aim_e>Powell_Mark_Jonathan>Powell_Mark_Jonathan=Dibert_Maxine_L_
+1:Write_in>Powell_Mark_Jonathan=Dibert_Maxine_L_=Moore_Aim_e
+1:Dibert_Maxine_L_>Moore_Aim_e
+1:Write_in>Powell_Mark_Jonathan=Write_in>Write_in>Write_in
+1:Moore_Aim_e
+1:Moore_Aim_e>Powell_Mark_Jonathan>Dibert_Maxine_L_>Write_in
+1:Dibert_Maxine_L_>Moore_Aim_e>Powell_Mark_Jonathan>Dibert_Maxine_L_
+1:Dibert_Maxine_L_>Write_in>Write_in>Write_in
+1:Moore_Aim_e>Moore_Aim_e>Powell_Mark_Jonathan
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan>Powell_Mark_Jonathan
+1:Dibert_Maxine_L_>Moore_Aim_e
+1:Write_in>Moore_Aim_e>Powell_Mark_Jonathan
+1:Dibert_Maxine_L_>Moore_Aim_e>Moore_Aim_e>Moore_Aim_e
+1:Moore_Aim_e>Powell_Mark_Jonathan>Dibert_Maxine_L_
+1:Powell_Mark_Jonathan
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan>Moore_Aim_e>Moore_Aim_e
+1:Powell_Mark_Jonathan>Dibert_Maxine_L_>Moore_Aim_e>Powell_Mark_Jonathan
+1:Dibert_Maxine_L_>Powell_Mark_Jonathan
+1:Moore_Aim_e>Dibert_Maxine_L_>Write_in>Powell_Mark_Jonathan
+1:Moore_Aim_e>Dibert_Maxine_L_>Powell_Mark_Jonathan>Write_in
+1:Write_in>Moore_Aim_e>Dibert_Maxine_L_>Powell_Mark_Jonathan

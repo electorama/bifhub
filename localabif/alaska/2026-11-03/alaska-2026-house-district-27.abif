@@ -1,0 +1,53 @@
+#------- metadata -------
+{ballotcount: 7194}
+{emptyballotcount: 556}
+{contestid: 54}
+{ballot_type: "ranked"}
+{title: "House District 27 (2026 General Election)"}
+#------ candlines ------
+=Underwood_Jubilee_L_:[Underwood, Jubilee L.]
+=Eastman_David:[Eastman, David]
+=Write_in:[Write-in]
+#------- votelines ------
+2029:Underwood_Jubilee_L_
+1848:Eastman_David
+1253:Underwood_Jubilee_L_>Eastman_David
+1136:Eastman_David>Underwood_Jubilee_L_
+556:
+74:Write_in
+53:Eastman_David>Eastman_David>Eastman_David
+34:Underwood_Jubilee_L_>Underwood_Jubilee_L_>Underwood_Jubilee_L_
+24:Underwood_Jubilee_L_>Write_in
+20:Eastman_David>Underwood_Jubilee_L_>Write_in
+20:Underwood_Jubilee_L_>Eastman_David>Write_in
+17:Eastman_David>Write_in
+13:Underwood_Jubilee_L_>Eastman_David
+12:Eastman_David>Underwood_Jubilee_L_
+10:Eastman_David>Write_in>Underwood_Jubilee_L_
+10:Underwood_Jubilee_L_>Write_in>Eastman_David
+9:Write_in>Eastman_David>Underwood_Jubilee_L_
+9:Underwood_Jubilee_L_>Eastman_David
+7:Write_in>Underwood_Jubilee_L_>Eastman_David
+7:Underwood_Jubilee_L_>Eastman_David>Underwood_Jubilee_L_
+7:Eastman_David>Eastman_David
+5:Underwood_Jubilee_L_=Eastman_David
+4:Write_in>Write_in>Write_in
+4:Eastman_David>Underwood_Jubilee_L_>Eastman_David
+4:Underwood_Jubilee_L_>Underwood_Jubilee_L_
+3:Underwood_Jubilee_L_
+3:Underwood_Jubilee_L_>Underwood_Jubilee_L_>Eastman_David
+3:Eastman_David>Underwood_Jubilee_L_
+3:Write_in>Eastman_David
+2:Underwood_Jubilee_L_=Eastman_David>Underwood_Jubilee_L_
+2:Underwood_Jubilee_L_
+2:Eastman_David>Eastman_David>Underwood_Jubilee_L_
+2:Write_in>Underwood_Jubilee_L_
+1:Underwood_Jubilee_L_=Eastman_David>Eastman_David>Eastman_David
+1:Underwood_Jubilee_L_=Eastman_David
+1:Eastman_David
+1:Eastman_David>Eastman_David
+1:Eastman_David
+1:Underwood_Jubilee_L_>Write_in>Write_in
+1:Underwood_Jubilee_L_=Eastman_David=Write_in>Underwood_Jubilee_L_=Eastman_David=Write_in>Underwood_Jubilee_L_=Eastman_David=Write_in
+1:Eastman_David>Eastman_David>Write_in
+1:Eastman_David>Write_in>Write_in

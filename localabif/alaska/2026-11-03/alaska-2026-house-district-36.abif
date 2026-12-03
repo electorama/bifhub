@@ -1,0 +1,54 @@
+#------- metadata -------
+{ballotcount: 8266}
+{emptyballotcount: 335}
+{contestid: 63}
+{ballot_type: "ranked"}
+{title: "House District 36 (2026 General Election)"}
+#------ candlines ------
+=Schwanke_Rebecca_A_:[Schwanke, Rebecca A.]
+=Jones_Crystal:[Jones, Crystal]
+=Write_in:[Write-in]
+#------- votelines ------
+3801:Schwanke_Rebecca_A_
+2529:Jones_Crystal
+582:Jones_Crystal>Schwanke_Rebecca_A_
+579:Schwanke_Rebecca_A_>Jones_Crystal
+335:
+74:Schwanke_Rebecca_A_>Schwanke_Rebecca_A_>Schwanke_Rebecca_A_
+55:Jones_Crystal>Jones_Crystal>Jones_Crystal
+40:Write_in
+39:Schwanke_Rebecca_A_>Write_in
+31:Jones_Crystal>Write_in
+28:Schwanke_Rebecca_A_>Jones_Crystal
+27:Jones_Crystal>Schwanke_Rebecca_A_
+23:Jones_Crystal>Write_in>Schwanke_Rebecca_A_
+18:Schwanke_Rebecca_A_>Write_in>Jones_Crystal
+13:Schwanke_Rebecca_A_>Jones_Crystal>Write_in
+10:Jones_Crystal
+10:Schwanke_Rebecca_A_
+8:Jones_Crystal
+7:Schwanke_Rebecca_A_
+7:Jones_Crystal>Jones_Crystal
+5:Schwanke_Rebecca_A_>Schwanke_Rebecca_A_
+5:Jones_Crystal>Schwanke_Rebecca_A_>Write_in
+5:Schwanke_Rebecca_A_>Jones_Crystal>Schwanke_Rebecca_A_
+4:Jones_Crystal>Schwanke_Rebecca_A_
+4:Write_in>Schwanke_Rebecca_A_>Jones_Crystal
+3:Write_in>Write_in>Write_in
+3:Write_in>Jones_Crystal>Schwanke_Rebecca_A_
+3:Write_in>Jones_Crystal
+3:Schwanke_Rebecca_A_>Jones_Crystal
+2:Schwanke_Rebecca_A_=Jones_Crystal
+1:Jones_Crystal>Jones_Crystal
+1:Schwanke_Rebecca_A_=Write_in
+1:Schwanke_Rebecca_A_>Jones_Crystal=Write_in
+1:Schwanke_Rebecca_A_>Schwanke_Rebecca_A_>Jones_Crystal
+1:Write_in>Jones_Crystal>Write_in
+1:Schwanke_Rebecca_A_>Schwanke_Rebecca_A_>Write_in
+1:Schwanke_Rebecca_A_=Jones_Crystal
+1:Jones_Crystal>Schwanke_Rebecca_A_>Schwanke_Rebecca_A_
+1:Schwanke_Rebecca_A_>Write_in>Write_in
+1:Schwanke_Rebecca_A_=Write_in>Jones_Crystal
+1:Schwanke_Rebecca_A_>Jones_Crystal>Schwanke_Rebecca_A_=Jones_Crystal
+1:Schwanke_Rebecca_A_>Jones_Crystal>Jones_Crystal
+1:Jones_Crystal>Schwanke_Rebecca_A_>Jones_Crystal

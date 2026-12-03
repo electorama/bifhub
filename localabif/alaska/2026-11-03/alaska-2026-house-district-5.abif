@@ -1,0 +1,46 @@
+#------- metadata -------
+{ballotcount: 6575}
+{emptyballotcount: 265}
+{contestid: 32}
+{ballot_type: "ranked"}
+{title: "House District 5 (2026 General Election)"}
+#------ candlines ------
+=Prout_Sheldon_R_J_:[Prout, Sheldon R.J.]
+=Simpler_Kathy_C_:[Simpler, Kathy C.]
+=Write_in:[Write-in]
+#------- votelines ------
+2860:Simpler_Kathy_C_
+2127:Prout_Sheldon_R_J_
+690:Simpler_Kathy_C_>Prout_Sheldon_R_J_
+396:Prout_Sheldon_R_J_>Simpler_Kathy_C_
+265:
+49:Prout_Sheldon_R_J_>Prout_Sheldon_R_J_>Prout_Sheldon_R_J_
+24:Simpler_Kathy_C_>Simpler_Kathy_C_>Simpler_Kathy_C_
+17:Simpler_Kathy_C_>Write_in
+17:Simpler_Kathy_C_>Prout_Sheldon_R_J_
+16:Write_in
+16:Prout_Sheldon_R_J_>Simpler_Kathy_C_
+16:Simpler_Kathy_C_>Write_in>Prout_Sheldon_R_J_
+15:Prout_Sheldon_R_J_>Write_in
+11:Simpler_Kathy_C_
+9:Simpler_Kathy_C_>Simpler_Kathy_C_
+6:Prout_Sheldon_R_J_>Write_in>Simpler_Kathy_C_
+5:Prout_Sheldon_R_J_>Prout_Sheldon_R_J_
+5:Simpler_Kathy_C_>Prout_Sheldon_R_J_>Write_in
+5:Prout_Sheldon_R_J_>Simpler_Kathy_C_>Prout_Sheldon_R_J_
+4:Prout_Sheldon_R_J_
+3:Write_in>Write_in>Write_in
+3:Prout_Sheldon_R_J_=Simpler_Kathy_C_
+2:Prout_Sheldon_R_J_>Prout_Sheldon_R_J_>Simpler_Kathy_C_
+2:Prout_Sheldon_R_J_>Simpler_Kathy_C_
+2:Simpler_Kathy_C_>Simpler_Kathy_C_>Prout_Sheldon_R_J_
+1:Simpler_Kathy_C_=Write_in
+1:Simpler_Kathy_C_>Simpler_Kathy_C_
+1:Simpler_Kathy_C_>Write_in
+1:Simpler_Kathy_C_>Prout_Sheldon_R_J_>Simpler_Kathy_C_
+1:Prout_Sheldon_R_J_>Simpler_Kathy_C_>Simpler_Kathy_C_
+1:Write_in>Prout_Sheldon_R_J_>Simpler_Kathy_C_
+1:Prout_Sheldon_R_J_=Simpler_Kathy_C_
+1:Prout_Sheldon_R_J_
+1:Simpler_Kathy_C_>Prout_Sheldon_R_J_
+1:Simpler_Kathy_C_

@@ -1,0 +1,56 @@
+#------- metadata -------
+{ballotcount: 6231}
+{emptyballotcount: 359}
+{contestid: 47}
+{ballot_type: "ranked"}
+{title: "House District 20 (2026 General Election)"}
+#------ candlines ------
+=Bauer_Paul_A_Jr_:[Bauer, Paul A. Jr.]
+=Gray_Andrew_T_:[Gray, Andrew T.]
+=Write_in:[Write-in]
+#------- votelines ------
+2688:Gray_Andrew_T_
+1608:Bauer_Paul_A_Jr_
+834:Gray_Andrew_T_>Bauer_Paul_A_Jr_
+414:Bauer_Paul_A_Jr_>Gray_Andrew_T_
+359:
+51:Gray_Andrew_T_>Gray_Andrew_T_>Gray_Andrew_T_
+36:Write_in
+30:Bauer_Paul_A_Jr_>Bauer_Paul_A_Jr_>Bauer_Paul_A_Jr_
+28:Gray_Andrew_T_>Bauer_Paul_A_Jr_
+24:Bauer_Paul_A_Jr_>Gray_Andrew_T_
+23:Bauer_Paul_A_Jr_>Write_in
+13:Gray_Andrew_T_>Write_in>Bauer_Paul_A_Jr_
+12:Gray_Andrew_T_>Write_in
+11:Gray_Andrew_T_
+9:Bauer_Paul_A_Jr_>Gray_Andrew_T_>Write_in
+9:Bauer_Paul_A_Jr_>Write_in>Gray_Andrew_T_
+8:Gray_Andrew_T_>Gray_Andrew_T_
+8:Bauer_Paul_A_Jr_>Gray_Andrew_T_
+7:Gray_Andrew_T_>Bauer_Paul_A_Jr_>Write_in
+7:Gray_Andrew_T_
+5:Bauer_Paul_A_Jr_
+4:Write_in>Bauer_Paul_A_Jr_
+4:Write_in>Bauer_Paul_A_Jr_>Gray_Andrew_T_
+4:Bauer_Paul_A_Jr_
+4:Gray_Andrew_T_>Gray_Andrew_T_>Bauer_Paul_A_Jr_
+3:Gray_Andrew_T_>Bauer_Paul_A_Jr_>Bauer_Paul_A_Jr_
+3:Gray_Andrew_T_>Bauer_Paul_A_Jr_
+3:Bauer_Paul_A_Jr_>Bauer_Paul_A_Jr_
+3:Write_in>Write_in>Write_in
+2:Write_in>Gray_Andrew_T_>Bauer_Paul_A_Jr_
+2:Gray_Andrew_T_>Bauer_Paul_A_Jr_=Gray_Andrew_T_
+2:Bauer_Paul_A_Jr_=Gray_Andrew_T_
+1:Gray_Andrew_T_=Write_in>Write_in>Write_in
+1:Bauer_Paul_A_Jr_=Gray_Andrew_T_
+1:Gray_Andrew_T_>Gray_Andrew_T_
+1:Bauer_Paul_A_Jr_=Write_in>Gray_Andrew_T_=Write_in>Write_in
+1:Gray_Andrew_T_=Write_in>Bauer_Paul_A_Jr_
+1:Gray_Andrew_T_>Gray_Andrew_T_>Write_in
+1:Gray_Andrew_T_>Write_in>Gray_Andrew_T_
+1:Bauer_Paul_A_Jr_>Bauer_Paul_A_Jr_
+1:Gray_Andrew_T_>Bauer_Paul_A_Jr_>Gray_Andrew_T_
+1:Bauer_Paul_A_Jr_=Gray_Andrew_T_
+1:Write_in>Bauer_Paul_A_Jr_=Write_in>Gray_Andrew_T_=Write_in
+1:Write_in
+1:Bauer_Paul_A_Jr_>Write_in>Write_in

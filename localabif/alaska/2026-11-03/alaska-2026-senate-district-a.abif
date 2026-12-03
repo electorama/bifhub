@@ -1,0 +1,20 @@
+#------- metadata -------
+{ballotcount: 15379}
+{emptyballotcount: 3195}
+{contestid: 8}
+{ballot_type: "ranked"}
+{title: "Senate District A (2026 General Election)"}
+#------ candlines ------
+=Stedman_Bert_K_:[Stedman, Bert K.]
+=Write_in:[Write-in]
+#------- votelines ------
+11344:Stedman_Bert_K_
+3195:
+341:Write_in
+235:Stedman_Bert_K_
+128:Stedman_Bert_K_>Stedman_Bert_K_
+64:Write_in>Stedman_Bert_K_
+54:Stedman_Bert_K_>Write_in
+12:Write_in>Write_in
+5:Write_in
+1:Stedman_Bert_K_>Stedman_Bert_K_=Write_in

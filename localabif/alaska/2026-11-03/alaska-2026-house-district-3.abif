@@ -1,0 +1,47 @@
+#------- metadata -------
+{ballotcount: 9511}
+{emptyballotcount: 207}
+{contestid: 30}
+{ballot_type: "ranked"}
+{title: "House District 3 (2026 General Election)"}
+#------ candlines ------
+=Story_Andrea_Andi_:[Story, Andrea "Andi"]
+=Kreitzer_Annette:[Kreitzer, Annette]
+=Write_in:[Write-in]
+#------- votelines ------
+5181:Story_Andrea_Andi_
+2580:Kreitzer_Annette
+807:Story_Andrea_Andi_>Kreitzer_Annette
+372:Kreitzer_Annette>Story_Andrea_Andi_
+207:
+73:Story_Andrea_Andi_>Story_Andrea_Andi_>Story_Andrea_Andi_
+40:Kreitzer_Annette>Kreitzer_Annette>Kreitzer_Annette
+40:Kreitzer_Annette>Write_in
+34:Story_Andrea_Andi_>Write_in
+33:Story_Andrea_Andi_>Kreitzer_Annette
+28:Story_Andrea_Andi_>Write_in>Kreitzer_Annette
+21:Kreitzer_Annette>Write_in>Story_Andrea_Andi_
+16:Write_in
+12:Story_Andrea_Andi_>Story_Andrea_Andi_
+11:Kreitzer_Annette>Story_Andrea_Andi_
+9:Kreitzer_Annette
+7:Story_Andrea_Andi_>Kreitzer_Annette>Story_Andrea_Andi_
+7:Story_Andrea_Andi_>Kreitzer_Annette>Write_in
+6:Kreitzer_Annette>Kreitzer_Annette
+4:Story_Andrea_Andi_=Kreitzer_Annette
+3:Kreitzer_Annette
+2:Story_Andrea_Andi_>Kreitzer_Annette>Kreitzer_Annette
+2:Kreitzer_Annette>Story_Andrea_Andi_
+2:Story_Andrea_Andi_>Write_in>Write_in
+2:Kreitzer_Annette>Story_Andrea_Andi_>Write_in
+2:Story_Andrea_Andi_>Story_Andrea_Andi_>Kreitzer_Annette
+1:Story_Andrea_Andi_>Write_in>Story_Andrea_Andi_
+1:Write_in>Write_in>Write_in
+1:Write_in>Story_Andrea_Andi_>Kreitzer_Annette
+1:Story_Andrea_Andi_=Kreitzer_Annette
+1:Kreitzer_Annette>Write_in>Write_in
+1:Story_Andrea_Andi_>Story_Andrea_Andi_>Write_in
+1:Story_Andrea_Andi_
+1:Write_in>Story_Andrea_Andi_
+1:Story_Andrea_Andi_>Story_Andrea_Andi_
+1:Write_in>Kreitzer_Annette>Story_Andrea_Andi_

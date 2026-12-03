@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 33086}
+{emptyballotcount: 6292}
+{contestid: 82}
+{ballot_type: "choose_one"}
+{title: "Superior Court JD1 - Lybrand (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+19747:YES
+7044:NO
+6292:
+3:YES=NO

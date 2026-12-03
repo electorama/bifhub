@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 290217}
+{emptyballotcount: 14097}
+{contestid: 69}
+{ballot_type: "choose_one"}
+{title: "BM#3 25USCV (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+188124:YES
+87602:NO
+14097:
+394:YES=NO

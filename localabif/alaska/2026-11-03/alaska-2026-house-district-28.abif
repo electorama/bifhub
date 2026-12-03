@@ -1,0 +1,117 @@
+#------- metadata -------
+{ballotcount: 7551}
+{emptyballotcount: 260}
+{contestid: 55}
+{ballot_type: "ranked"}
+{title: "House District 28 (2026 General Election)"}
+#------ candlines ------
+=Kennedy_Kathleen_M_K:[Kennedy, Kathleen M. "Kit"]
+=Wright_Stephen:[Wright, Stephen]
+=Moore_Elexie_B_:[Moore, Elexie B.]
+=Write_in:[Write-in]
+#------- votelines ------
+1355:Kennedy_Kathleen_M_K
+1287:Wright_Stephen>Moore_Elexie_B_
+1093:Moore_Elexie_B_>Wright_Stephen
+1069:Wright_Stephen
+1014:Moore_Elexie_B_
+260:
+198:Kennedy_Kathleen_M_K>Moore_Elexie_B_>Wright_Stephen
+193:Moore_Elexie_B_>Wright_Stephen>Kennedy_Kathleen_M_K
+189:Kennedy_Kathleen_M_K>Wright_Stephen>Moore_Elexie_B_
+179:Wright_Stephen>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+151:Kennedy_Kathleen_M_K>Moore_Elexie_B_
+61:Moore_Elexie_B_>Kennedy_Kathleen_M_K>Wright_Stephen
+47:Moore_Elexie_B_>Kennedy_Kathleen_M_K
+45:Wright_Stephen>Kennedy_Kathleen_M_K>Moore_Elexie_B_
+37:Wright_Stephen>Moore_Elexie_B_>Write_in
+25:Wright_Stephen>Wright_Stephen>Wright_Stephen>Wright_Stephen
+24:Wright_Stephen>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+24:Kennedy_Kathleen_M_K>Kennedy_Kathleen_M_K>Kennedy_Kathleen_M_K>Kennedy_Kathleen_M_K
+22:Kennedy_Kathleen_M_K>Wright_Stephen
+20:Moore_Elexie_B_>Moore_Elexie_B_>Moore_Elexie_B_>Moore_Elexie_B_
+16:Kennedy_Kathleen_M_K>Write_in
+16:Moore_Elexie_B_>Wright_Stephen>Write_in
+15:Write_in
+13:Moore_Elexie_B_>Wright_Stephen>Kennedy_Kathleen_M_K
+12:Wright_Stephen>Kennedy_Kathleen_M_K
+10:Wright_Stephen>Moore_Elexie_B_>Write_in>Kennedy_Kathleen_M_K
+10:Kennedy_Kathleen_M_K>Write_in>Moore_Elexie_B_>Wright_Stephen
+8:Moore_Elexie_B_
+8:Moore_Elexie_B_>Wright_Stephen>Write_in>Kennedy_Kathleen_M_K
+7:Wright_Stephen>Write_in
+6:Wright_Stephen=Moore_Elexie_B_
+6:Kennedy_Kathleen_M_K>Wright_Stephen>Moore_Elexie_B_
+6:Wright_Stephen>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+5:Kennedy_Kathleen_M_K>Moore_Elexie_B_>Write_in
+5:Kennedy_Kathleen_M_K
+5:Wright_Stephen>Moore_Elexie_B_>Wright_Stephen
+5:Wright_Stephen>Moore_Elexie_B_>Wright_Stephen>Moore_Elexie_B_
+5:Kennedy_Kathleen_M_K>Moore_Elexie_B_>Wright_Stephen
+5:Kennedy_Kathleen_M_K>Kennedy_Kathleen_M_K>Kennedy_Kathleen_M_K
+4:Wright_Stephen>Write_in>Moore_Elexie_B_
+4:Write_in>Wright_Stephen>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+3:Moore_Elexie_B_>Wright_Stephen
+3:Wright_Stephen>Kennedy_Kathleen_M_K=Moore_Elexie_B_
+3:Kennedy_Kathleen_M_K>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+3:Wright_Stephen>Wright_Stephen>Wright_Stephen
+3:Kennedy_Kathleen_M_K>Write_in>Moore_Elexie_B_
+3:Write_in>Kennedy_Kathleen_M_K
+2:Moore_Elexie_B_>Write_in
+2:Kennedy_Kathleen_M_K>Moore_Elexie_B_>Wright_Stephen>Write_in
+2:Moore_Elexie_B_>Wright_Stephen>Moore_Elexie_B_>Wright_Stephen
+2:Moore_Elexie_B_>Wright_Stephen>Moore_Elexie_B_
+2:Moore_Elexie_B_>Wright_Stephen>Kennedy_Kathleen_M_K
+2:Moore_Elexie_B_>Moore_Elexie_B_>Wright_Stephen
+2:Moore_Elexie_B_>Wright_Stephen>Wright_Stephen
+2:Moore_Elexie_B_>Write_in>Wright_Stephen
+2:Wright_Stephen>Moore_Elexie_B_>Kennedy_Kathleen_M_K>Write_in
+2:Wright_Stephen>Write_in>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+2:Write_in>Moore_Elexie_B_>Wright_Stephen>Kennedy_Kathleen_M_K
+1:Kennedy_Kathleen_M_K>Wright_Stephen>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+1:Kennedy_Kathleen_M_K>Write_in>Wright_Stephen>Kennedy_Kathleen_M_K
+1:Wright_Stephen>Wright_Stephen>Moore_Elexie_B_
+1:Wright_Stephen>Kennedy_Kathleen_M_K=Moore_Elexie_B_
+1:Wright_Stephen>Moore_Elexie_B_
+1:Wright_Stephen>Kennedy_Kathleen_M_K
+1:Write_in>Kennedy_Kathleen_M_K>Wright_Stephen>Moore_Elexie_B_
+1:Moore_Elexie_B_
+1:Moore_Elexie_B_>Moore_Elexie_B_>Moore_Elexie_B_>Wright_Stephen
+1:Moore_Elexie_B_>Write_in>Kennedy_Kathleen_M_K>Wright_Stephen
+1:Write_in>Write_in>Write_in>Write_in
+1:Kennedy_Kathleen_M_K>Write_in>Wright_Stephen
+1:Moore_Elexie_B_>Kennedy_Kathleen_M_K>Moore_Elexie_B_
+1:Write_in
+1:Moore_Elexie_B_>Moore_Elexie_B_>Moore_Elexie_B_
+1:Wright_Stephen>Wright_Stephen
+1:Kennedy_Kathleen_M_K>Wright_Stephen>Wright_Stephen
+1:Kennedy_Kathleen_M_K>Wright_Stephen=Moore_Elexie_B_
+1:Moore_Elexie_B_>Moore_Elexie_B_
+1:Kennedy_Kathleen_M_K>Write_in>Wright_Stephen>Moore_Elexie_B_
+1:Wright_Stephen>Kennedy_Kathleen_M_K>Moore_Elexie_B_
+1:Moore_Elexie_B_>Wright_Stephen>Moore_Elexie_B_>Moore_Elexie_B_
+1:Kennedy_Kathleen_M_K=Wright_Stephen
+1:Wright_Stephen>Moore_Elexie_B_>Moore_Elexie_B_
+1:Moore_Elexie_B_=Write_in>Write_in>Wright_Stephen=Write_in>Kennedy_Kathleen_M_K=Write_in
+1:Kennedy_Kathleen_M_K>Moore_Elexie_B_>Write_in>Wright_Stephen
+1:Kennedy_Kathleen_M_K>Moore_Elexie_B_>Moore_Elexie_B_
+1:Write_in>Wright_Stephen>Moore_Elexie_B_
+1:Write_in>Moore_Elexie_B_
+1:Kennedy_Kathleen_M_K>Moore_Elexie_B_
+1:Moore_Elexie_B_>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+1:Wright_Stephen>Write_in>Write_in>Write_in
+1:Kennedy_Kathleen_M_K>Kennedy_Kathleen_M_K>Kennedy_Kathleen_M_K>Moore_Elexie_B_
+1:Moore_Elexie_B_>Wright_Stephen>Kennedy_Kathleen_M_K>Write_in
+1:Moore_Elexie_B_>Write_in>Wright_Stephen>Kennedy_Kathleen_M_K
+1:Wright_Stephen>Wright_Stephen>Wright_Stephen>Moore_Elexie_B_
+1:Wright_Stephen>Kennedy_Kathleen_M_K>Wright_Stephen>Moore_Elexie_B_
+1:Wright_Stephen>Wright_Stephen>Wright_Stephen>Kennedy_Kathleen_M_K
+1:Kennedy_Kathleen_M_K
+1:Kennedy_Kathleen_M_K>Wright_Stephen>Kennedy_Kathleen_M_K
+1:Kennedy_Kathleen_M_K>Write_in>Kennedy_Kathleen_M_K>Kennedy_Kathleen_M_K
+1:Write_in>Kennedy_Kathleen_M_K>Wright_Stephen>Moore_Elexie_B_=Write_in
+1:Wright_Stephen=Moore_Elexie_B_>Wright_Stephen
+1:Wright_Stephen
+1:Kennedy_Kathleen_M_K>Wright_Stephen>Moore_Elexie_B_>Write_in
+1:Moore_Elexie_B_>Kennedy_Kathleen_M_K>Moore_Elexie_B_>Kennedy_Kathleen_M_K
+1:Kennedy_Kathleen_M_K=Wright_Stephen=Moore_Elexie_B_

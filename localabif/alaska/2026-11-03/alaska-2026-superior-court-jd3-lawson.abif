@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 204207}
+{emptyballotcount: 39656}
+{contestid: 93}
+{ballot_type: "choose_one"}
+{title: "Superior Court JD3 - Lawson (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+96389:NO
+67437:YES
+39656:
+725:YES=NO

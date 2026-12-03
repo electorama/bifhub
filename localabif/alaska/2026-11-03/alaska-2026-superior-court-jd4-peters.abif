@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 46841}
+{emptyballotcount: 6262}
+{contestid: 129}
+{ballot_type: "choose_one"}
+{title: "Superior Court JD4 - Peters (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+25636:YES
+14915:NO
+6262:
+28:YES=NO

@@ -1,0 +1,21 @@
+#------- metadata -------
+{ballotcount: 4404}
+{emptyballotcount: 766}
+{contestid: 46}
+{ballot_type: "ranked"}
+{title: "House District 19 (2026 General Election)"}
+#------ candlines ------
+=Mina_Genevieve_G_:[Mina, Genevieve G.]
+=Write_in:[Write-in]
+#------- votelines ------
+3224:Mina_Genevieve_G_
+766:
+137:Mina_Genevieve_G_
+133:Write_in
+69:Mina_Genevieve_G_>Mina_Genevieve_G_
+31:Write_in>Mina_Genevieve_G_
+24:Mina_Genevieve_G_>Write_in
+14:Write_in>Write_in
+4:Mina_Genevieve_G_=Write_in
+1:Mina_Genevieve_G_=Write_in>Mina_Genevieve_G_=Write_in
+1:Mina_Genevieve_G_=Write_in>Mina_Genevieve_G_

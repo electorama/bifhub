@@ -1,0 +1,111 @@
+#------- metadata -------
+{ballotcount: 9232}
+{emptyballotcount: 510}
+{contestid: 35}
+{ballot_type: "ranked"}
+{title: "House District 8 (2026 General Election)"}
+#------ candlines ------
+=Elam_William_H_Bill_:[Elam, William H. "Bill"]
+=Savage_Nissa:[Savage, Nissa]
+=Quinn_Frank:[Quinn, Frank]
+=Write_in:[Write-in]
+#------- votelines ------
+5451:Elam_William_H_Bill_
+753:Savage_Nissa
+510:
+475:Savage_Nissa>Quinn_Frank
+428:Elam_William_H_Bill_>Savage_Nissa>Quinn_Frank
+239:Quinn_Frank
+204:Savage_Nissa>Quinn_Frank>Elam_William_H_Bill_
+198:Elam_William_H_Bill_>Quinn_Frank>Savage_Nissa
+185:Quinn_Frank>Savage_Nissa
+109:Quinn_Frank>Savage_Nissa>Elam_William_H_Bill_
+101:Elam_William_H_Bill_>Savage_Nissa
+84:Savage_Nissa>Elam_William_H_Bill_
+74:Savage_Nissa>Elam_William_H_Bill_>Quinn_Frank
+72:Elam_William_H_Bill_>Elam_William_H_Bill_>Elam_William_H_Bill_>Elam_William_H_Bill_
+58:Elam_William_H_Bill_>Quinn_Frank
+45:Elam_William_H_Bill_>Write_in
+20:Elam_William_H_Bill_>Elam_William_H_Bill_>Elam_William_H_Bill_
+17:Write_in
+13:Savage_Nissa>Savage_Nissa>Savage_Nissa>Savage_Nissa
+13:Quinn_Frank>Elam_William_H_Bill_>Savage_Nissa
+11:Elam_William_H_Bill_>Savage_Nissa>Quinn_Frank>Write_in
+9:Elam_William_H_Bill_>Savage_Nissa>Quinn_Frank
+7:Savage_Nissa>Quinn_Frank>Write_in
+7:Elam_William_H_Bill_>Quinn_Frank>Savage_Nissa
+7:Savage_Nissa>Quinn_Frank>Write_in>Elam_William_H_Bill_
+6:Quinn_Frank>Elam_William_H_Bill_
+5:Quinn_Frank>Savage_Nissa>Write_in>Elam_William_H_Bill_
+5:Elam_William_H_Bill_
+5:Quinn_Frank>Quinn_Frank>Quinn_Frank>Quinn_Frank
+5:Write_in>Elam_William_H_Bill_
+5:Savage_Nissa>Write_in
+4:Elam_William_H_Bill_>Quinn_Frank>Savage_Nissa>Write_in
+4:Elam_William_H_Bill_>Savage_Nissa>Write_in
+4:Write_in>Quinn_Frank>Savage_Nissa>Elam_William_H_Bill_
+4:Elam_William_H_Bill_>Write_in>Quinn_Frank>Savage_Nissa
+4:Elam_William_H_Bill_>Quinn_Frank>Elam_William_H_Bill_
+4:Savage_Nissa>Quinn_Frank>Elam_William_H_Bill_
+3:Elam_William_H_Bill_>Quinn_Frank>Write_in
+3:Savage_Nissa>Savage_Nissa>Savage_Nissa
+3:Elam_William_H_Bill_>Write_in>Write_in>Write_in
+3:Savage_Nissa>Quinn_Frank>Savage_Nissa
+3:Quinn_Frank>Quinn_Frank>Quinn_Frank
+2:Elam_William_H_Bill_>Write_in>Savage_Nissa>Quinn_Frank
+2:Elam_William_H_Bill_>Savage_Nissa>Quinn_Frank>Quinn_Frank
+2:Elam_William_H_Bill_>Savage_Nissa>Quinn_Frank>Elam_William_H_Bill_
+2:Savage_Nissa>Quinn_Frank>Savage_Nissa>Savage_Nissa
+2:Quinn_Frank>Quinn_Frank
+2:Elam_William_H_Bill_>Quinn_Frank>Savage_Nissa
+2:Savage_Nissa>Quinn_Frank>Elam_William_H_Bill_
+2:Savage_Nissa>Quinn_Frank>Elam_William_H_Bill_
+2:Write_in>Write_in>Write_in>Write_in
+2:Elam_William_H_Bill_
+2:Savage_Nissa>Elam_William_H_Bill_>Write_in
+2:Quinn_Frank>Savage_Nissa>Elam_William_H_Bill_
+2:Elam_William_H_Bill_>Savage_Nissa=Quinn_Frank>Savage_Nissa
+2:Savage_Nissa>Savage_Nissa>Quinn_Frank>Quinn_Frank
+2:Quinn_Frank>Savage_Nissa>Write_in
+1:Quinn_Frank>Write_in>Elam_William_H_Bill_>Savage_Nissa
+1:Savage_Nissa>Savage_Nissa>Quinn_Frank>Savage_Nissa
+1:Write_in>Savage_Nissa>Quinn_Frank>Elam_William_H_Bill_
+1:Elam_William_H_Bill_>Quinn_Frank>Write_in>Savage_Nissa
+1:Elam_William_H_Bill_>Savage_Nissa
+1:Elam_William_H_Bill_>Savage_Nissa>Quinn_Frank
+1:Savage_Nissa>Quinn_Frank>Elam_William_H_Bill_=Savage_Nissa
+1:Savage_Nissa>Quinn_Frank
+1:Savage_Nissa=Quinn_Frank>Quinn_Frank
+1:Elam_William_H_Bill_=Savage_Nissa=Quinn_Frank
+1:Elam_William_H_Bill_>Quinn_Frank
+1:Elam_William_H_Bill_>Savage_Nissa>Elam_William_H_Bill_>Savage_Nissa
+1:Savage_Nissa>Quinn_Frank>Savage_Nissa>Elam_William_H_Bill_
+1:Elam_William_H_Bill_>Savage_Nissa>Quinn_Frank
+1:Savage_Nissa>Quinn_Frank>Savage_Nissa>Quinn_Frank
+1:Savage_Nissa>Savage_Nissa
+1:Savage_Nissa>Quinn_Frank>Elam_William_H_Bill_>Write_in
+1:Quinn_Frank>Savage_Nissa>Quinn_Frank>Savage_Nissa
+1:Elam_William_H_Bill_>Elam_William_H_Bill_>Quinn_Frank
+1:Elam_William_H_Bill_>Savage_Nissa>Savage_Nissa
+1:Elam_William_H_Bill_>Savage_Nissa=Quinn_Frank
+1:Quinn_Frank>Savage_Nissa>Elam_William_H_Bill_>Write_in
+1:Savage_Nissa>Elam_William_H_Bill_>Quinn_Frank
+1:Savage_Nissa>Quinn_Frank
+1:Elam_William_H_Bill_>Write_in>Write_in
+1:Quinn_Frank>Savage_Nissa
+1:Elam_William_H_Bill_>Write_in
+1:Quinn_Frank>Savage_Nissa>Quinn_Frank
+1:Quinn_Frank>Savage_Nissa
+1:Elam_William_H_Bill_>Elam_William_H_Bill_
+1:Write_in>Savage_Nissa>Elam_William_H_Bill_
+1:Elam_William_H_Bill_>Quinn_Frank>Savage_Nissa>Quinn_Frank
+1:Elam_William_H_Bill_>Write_in>Quinn_Frank
+1:Elam_William_H_Bill_
+1:Savage_Nissa>Elam_William_H_Bill_>Quinn_Frank
+1:Elam_William_H_Bill_=Savage_Nissa=Quinn_Frank
+1:Savage_Nissa>Elam_William_H_Bill_>Savage_Nissa>Elam_William_H_Bill_
+1:Savage_Nissa>Elam_William_H_Bill_>Quinn_Frank>Write_in
+1:Quinn_Frank>Savage_Nissa>Elam_William_H_Bill_
+1:Quinn_Frank>Write_in>Quinn_Frank>Quinn_Frank
+1:Elam_William_H_Bill_>Savage_Nissa=Quinn_Frank>Quinn_Frank
+1:Quinn_Frank>Elam_William_H_Bill_>Savage_Nissa>Write_in

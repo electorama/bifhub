@@ -1,0 +1,53 @@
+#------- metadata -------
+{ballotcount: 8606}
+{emptyballotcount: 855}
+{contestid: 51}
+{ballot_type: "ranked"}
+{title: "House District 24 (2026 General Election)"}
+#------ candlines ------
+=Wall_Gina_T_:[Wall, Gina T.]
+=McCarty_Ken:[McCarty, Ken]
+=Write_in:[Write-in]
+#------- votelines ------
+2366:McCarty_Ken
+2332:Wall_Gina_T_
+1368:Wall_Gina_T_>McCarty_Ken
+1348:McCarty_Ken>Wall_Gina_T_
+855:
+82:Write_in
+35:McCarty_Ken>McCarty_Ken>McCarty_Ken
+30:Wall_Gina_T_>Wall_Gina_T_>Wall_Gina_T_
+27:McCarty_Ken>Wall_Gina_T_>Write_in
+19:Wall_Gina_T_>Write_in
+15:Wall_Gina_T_>McCarty_Ken>Write_in
+12:McCarty_Ken>Write_in
+12:Write_in>McCarty_Ken>Wall_Gina_T_
+8:Wall_Gina_T_>McCarty_Ken
+8:Wall_Gina_T_>McCarty_Ken>Wall_Gina_T_
+7:Wall_Gina_T_>Write_in>McCarty_Ken
+7:Wall_Gina_T_>McCarty_Ken
+7:McCarty_Ken>Wall_Gina_T_>McCarty_Ken
+6:McCarty_Ken
+6:McCarty_Ken>Write_in>Wall_Gina_T_
+5:McCarty_Ken>McCarty_Ken
+5:McCarty_Ken>Wall_Gina_T_
+5:Wall_Gina_T_=McCarty_Ken
+5:Wall_Gina_T_=McCarty_Ken
+5:Write_in>Write_in>Write_in
+5:McCarty_Ken
+4:Write_in>Wall_Gina_T_>McCarty_Ken
+4:McCarty_Ken>Wall_Gina_T_
+3:McCarty_Ken>McCarty_Ken>Wall_Gina_T_
+2:Write_in>Wall_Gina_T_
+2:Wall_Gina_T_
+1:Wall_Gina_T_
+1:Wall_Gina_T_=McCarty_Ken=Write_in>Wall_Gina_T_=Write_in
+1:Wall_Gina_T_=McCarty_Ken
+1:McCarty_Ken>McCarty_Ken
+1:Wall_Gina_T_>Wall_Gina_T_>McCarty_Ken
+1:Wall_Gina_T_>McCarty_Ken>McCarty_Ken
+1:McCarty_Ken>Write_in>Write_in
+1:Wall_Gina_T_=McCarty_Ken>Wall_Gina_T_=Write_in>Wall_Gina_T_=Write_in
+1:Write_in>McCarty_Ken
+1:McCarty_Ken>Wall_Gina_T_>Wall_Gina_T_
+1:Wall_Gina_T_=McCarty_Ken>Wall_Gina_T_

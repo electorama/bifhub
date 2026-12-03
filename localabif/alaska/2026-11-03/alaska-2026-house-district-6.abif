@@ -1,0 +1,51 @@
+#------- metadata -------
+{ballotcount: 10423}
+{emptyballotcount: 201}
+{contestid: 33}
+{ballot_type: "ranked"}
+{title: "House District 6 (2026 General Election)"}
+#------ candlines ------
+=Vance_Sarah_L_:[Vance, Sarah L.]
+=Johnson_Brent:[Johnson, Brent]
+=Write_in:[Write-in]
+#------- votelines ------
+4535:Vance_Sarah_L_
+4424:Johnson_Brent
+479:Johnson_Brent>Vance_Sarah_L_
+374:Vance_Sarah_L_>Johnson_Brent
+201:
+77:Johnson_Brent>Write_in
+59:Vance_Sarah_L_>Vance_Sarah_L_>Vance_Sarah_L_
+43:Johnson_Brent>Write_in>Vance_Sarah_L_
+40:Johnson_Brent>Johnson_Brent>Johnson_Brent
+39:Johnson_Brent>Vance_Sarah_L_
+34:Vance_Sarah_L_>Write_in
+25:Vance_Sarah_L_>Johnson_Brent
+22:Vance_Sarah_L_>Write_in>Johnson_Brent
+10:Johnson_Brent>Johnson_Brent
+8:Johnson_Brent>Vance_Sarah_L_>Write_in
+7:Write_in
+7:Vance_Sarah_L_>Vance_Sarah_L_
+5:Vance_Sarah_L_>Johnson_Brent>Vance_Sarah_L_
+5:Vance_Sarah_L_>Johnson_Brent>Write_in
+3:Vance_Sarah_L_>Vance_Sarah_L_>Johnson_Brent
+3:Write_in>Johnson_Brent>Vance_Sarah_L_
+3:Johnson_Brent>Vance_Sarah_L_
+2:Johnson_Brent
+2:Vance_Sarah_L_>Vance_Sarah_L_
+1:Vance_Sarah_L_>Johnson_Brent>Johnson_Brent
+1:Vance_Sarah_L_=Johnson_Brent>Johnson_Brent
+1:Johnson_Brent>Vance_Sarah_L_>Johnson_Brent
+1:Vance_Sarah_L_>Write_in
+1:Vance_Sarah_L_>Write_in>Vance_Sarah_L_
+1:Vance_Sarah_L_=Johnson_Brent
+1:Vance_Sarah_L_>Johnson_Brent
+1:Vance_Sarah_L_
+1:Vance_Sarah_L_=Johnson_Brent>Johnson_Brent
+1:Johnson_Brent>Vance_Sarah_L_>Vance_Sarah_L_
+1:Johnson_Brent>Johnson_Brent>Vance_Sarah_L_
+1:Write_in>Johnson_Brent
+1:Johnson_Brent>Write_in>Johnson_Brent
+1:Write_in>Write_in>Write_in
+1:Vance_Sarah_L_
+1:Vance_Sarah_L_>Vance_Sarah_L_>Vance_Sarah_L_=Write_in

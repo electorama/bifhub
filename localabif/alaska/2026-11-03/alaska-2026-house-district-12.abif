@@ -1,0 +1,52 @@
+#------- metadata -------
+{ballotcount: 7624}
+{emptyballotcount: 248}
+{contestid: 39}
+{ballot_type: "ranked"}
+{title: "House District 12 (2026 General Election)"}
+#------ candlines ------
+=Schrage_Calvin_R_:[Schrage, Calvin R.]
+=McDonald_Jieun_C_Jin:[McDonald, Jieun C. "Jini"]
+=Write_in:[Write-in]
+#------- votelines ------
+4077:Schrage_Calvin_R_
+1862:McDonald_Jieun_C_Jin
+779:Schrage_Calvin_R_>McDonald_Jieun_C_Jin
+313:McDonald_Jieun_C_Jin>Schrage_Calvin_R_
+248:
+64:Schrage_Calvin_R_>Schrage_Calvin_R_>Schrage_Calvin_R_
+46:McDonald_Jieun_C_Jin>McDonald_Jieun_C_Jin>McDonald_Jieun_C_Jin
+42:Schrage_Calvin_R_>McDonald_Jieun_C_Jin
+27:Schrage_Calvin_R_>Write_in
+21:Schrage_Calvin_R_>Write_in>McDonald_Jieun_C_Jin
+19:McDonald_Jieun_C_Jin>Schrage_Calvin_R_
+17:Write_in
+17:McDonald_Jieun_C_Jin>Write_in
+16:McDonald_Jieun_C_Jin>Write_in>Schrage_Calvin_R_
+15:Schrage_Calvin_R_>Schrage_Calvin_R_
+9:Schrage_Calvin_R_>McDonald_Jieun_C_Jin>Write_in
+6:Write_in>Schrage_Calvin_R_>McDonald_Jieun_C_Jin
+6:McDonald_Jieun_C_Jin
+4:McDonald_Jieun_C_Jin
+4:McDonald_Jieun_C_Jin>McDonald_Jieun_C_Jin
+3:McDonald_Jieun_C_Jin>Schrage_Calvin_R_
+3:McDonald_Jieun_C_Jin>Schrage_Calvin_R_>Write_in
+3:Schrage_Calvin_R_
+2:McDonald_Jieun_C_Jin>Write_in>Write_in
+2:Schrage_Calvin_R_>McDonald_Jieun_C_Jin>Schrage_Calvin_R_
+2:Schrage_Calvin_R_=McDonald_Jieun_C_Jin
+2:McDonald_Jieun_C_Jin>Schrage_Calvin_R_>Schrage_Calvin_R_
+2:Schrage_Calvin_R_>Schrage_Calvin_R_>McDonald_Jieun_C_Jin
+1:Schrage_Calvin_R_>Write_in>Schrage_Calvin_R_
+1:Schrage_Calvin_R_>Schrage_Calvin_R_
+1:Write_in>Write_in>Write_in
+1:Schrage_Calvin_R_>McDonald_Jieun_C_Jin>Schrage_Calvin_R_=McDonald_Jieun_C_Jin
+1:Schrage_Calvin_R_>Schrage_Calvin_R_=McDonald_Jieun_C_Jin
+1:Write_in>McDonald_Jieun_C_Jin>Schrage_Calvin_R_
+1:McDonald_Jieun_C_Jin>Schrage_Calvin_R_=McDonald_Jieun_C_Jin
+1:Schrage_Calvin_R_>Write_in>Write_in
+1:Schrage_Calvin_R_=McDonald_Jieun_C_Jin>Schrage_Calvin_R_=Write_in>Schrage_Calvin_R_=Write_in
+1:McDonald_Jieun_C_Jin>McDonald_Jieun_C_Jin>Schrage_Calvin_R_
+1:Schrage_Calvin_R_=Write_in>Write_in>Write_in
+1:Schrage_Calvin_R_
+1:McDonald_Jieun_C_Jin>Write_in

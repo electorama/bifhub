@@ -1,0 +1,51 @@
+#------- metadata -------
+{ballotcount: 8508}
+{emptyballotcount: 147}
+{contestid: 42}
+{ballot_type: "ranked"}
+{title: "House District 15 (2026 General Election)"}
+#------ candlines ------
+=Costello_Mia:[Costello, Mia]
+=Wells_Denny:[Wells, Denny]
+=Write_in:[Write-in]
+#------- votelines ------
+3630:Wells_Denny
+3224:Costello_Mia
+707:Wells_Denny>Costello_Mia
+436:Costello_Mia>Wells_Denny
+147:
+77:Costello_Mia>Costello_Mia>Costello_Mia
+43:Wells_Denny>Wells_Denny>Wells_Denny
+40:Wells_Denny>Costello_Mia
+37:Wells_Denny>Write_in
+30:Costello_Mia>Write_in
+27:Costello_Mia>Wells_Denny
+24:Wells_Denny>Write_in>Costello_Mia
+18:Costello_Mia>Write_in>Wells_Denny
+11:Costello_Mia>Costello_Mia
+10:Write_in
+5:Wells_Denny>Wells_Denny
+5:Wells_Denny
+4:Costello_Mia>Wells_Denny>Write_in
+3:Wells_Denny>Write_in>Write_in
+3:Wells_Denny>Costello_Mia
+3:Costello_Mia
+2:Costello_Mia>Write_in>Costello_Mia
+2:Wells_Denny>Costello_Mia>Write_in
+2:Write_in>Costello_Mia>Wells_Denny
+2:Wells_Denny>Costello_Mia>Costello_Mia
+2:Wells_Denny>Wells_Denny
+1:Costello_Mia>Costello_Mia>Wells_Denny
+1:Costello_Mia>Costello_Mia
+1:Costello_Mia>Wells_Denny>Costello_Mia
+1:Write_in>Wells_Denny
+1:Wells_Denny
+1:Write_in>Costello_Mia
+1:Costello_Mia=Wells_Denny
+1:Costello_Mia=Wells_Denny
+1:Costello_Mia>Wells_Denny
+1:Wells_Denny>Costello_Mia>Wells_Denny
+1:Costello_Mia>Costello_Mia=Wells_Denny
+1:Costello_Mia=Write_in>Write_in>Write_in
+1:Wells_Denny>Write_in
+1:Wells_Denny>Wells_Denny>Costello_Mia

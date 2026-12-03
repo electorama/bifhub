@@ -1,0 +1,55 @@
+#------- metadata -------
+{ballotcount: 10883}
+{emptyballotcount: 325}
+{contestid: 36}
+{ballot_type: "ranked"}
+{title: "House District 9 (2026 General Election)"}
+#------ candlines ------
+=Boyle_John_C_:[Boyle, John C.]
+=Holland_Ky:[Holland, Ky]
+=Write_in:[Write-in]
+#------- votelines ------
+4911:Holland_Ky
+3891:Boyle_John_C_
+853:Holland_Ky>Boyle_John_C_
+613:Boyle_John_C_>Holland_Ky
+325:
+50:Boyle_John_C_>Boyle_John_C_>Boyle_John_C_
+40:Holland_Ky>Holland_Ky>Holland_Ky
+39:Boyle_John_C_>Write_in
+33:Holland_Ky>Write_in
+19:Boyle_John_C_>Write_in>Holland_Ky
+17:Holland_Ky>Write_in>Boyle_John_C_
+15:Boyle_John_C_>Holland_Ky
+11:Holland_Ky>Boyle_John_C_
+9:Write_in
+8:Boyle_John_C_>Holland_Ky>Write_in
+7:Holland_Ky>Boyle_John_C_>Write_in
+4:Boyle_John_C_>Boyle_John_C_
+3:Write_in>Holland_Ky
+3:Holland_Ky
+3:Holland_Ky
+2:Boyle_John_C_>Boyle_John_C_>Holland_Ky
+2:Boyle_John_C_>Holland_Ky
+2:Boyle_John_C_>Write_in>Write_in
+2:Holland_Ky>Holland_Ky
+2:Holland_Ky>Boyle_John_C_>Holland_Ky
+1:Boyle_John_C_>Boyle_John_C_>Boyle_John_C_=Holland_Ky
+1:Holland_Ky>Boyle_John_C_=Write_in
+1:Holland_Ky>Holland_Ky>Write_in
+1:Holland_Ky>Holland_Ky
+1:Holland_Ky>Holland_Ky>Boyle_John_C_
+1:Boyle_John_C_=Holland_Ky=Write_in
+1:Holland_Ky>Boyle_John_C_=Holland_Ky
+1:Holland_Ky>Boyle_John_C_
+1:Boyle_John_C_>Holland_Ky>Boyle_John_C_
+1:Write_in>Write_in>Write_in
+1:Boyle_John_C_=Holland_Ky=Write_in>Boyle_John_C_=Write_in>Write_in
+1:Boyle_John_C_=Holland_Ky=Write_in>Boyle_John_C_=Write_in>Boyle_John_C_=Write_in
+1:Boyle_John_C_=Holland_Ky
+1:Boyle_John_C_>Holland_Ky>Holland_Ky
+1:Boyle_John_C_>Boyle_John_C_
+1:Boyle_John_C_
+1:Write_in>Boyle_John_C_
+1:Write_in>Holland_Ky>Boyle_John_C_
+1:Holland_Ky=Write_in>Write_in

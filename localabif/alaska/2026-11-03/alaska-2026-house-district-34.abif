@@ -1,0 +1,48 @@
+#------- metadata -------
+{ballotcount: 7952}
+{emptyballotcount: 165}
+{contestid: 61}
+{ballot_type: "ranked"}
+{title: "House District 34 (2026 General Election)"}
+#------ candlines ------
+=Tomaszewski_Harmony:[Tomaszewski, Harmony]
+=Cottle_Joy_E_Joy_Bet:[Cottle, Joy E. "Joy Beth"]
+=Write_in:[Write-in]
+#------- votelines ------
+3288:Cottle_Joy_E_Joy_Bet
+3143:Tomaszewski_Harmony
+584:Cottle_Joy_E_Joy_Bet>Tomaszewski_Harmony
+446:Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet
+165:
+60:Tomaszewski_Harmony>Tomaszewski_Harmony>Tomaszewski_Harmony
+40:Cottle_Joy_E_Joy_Bet>Write_in
+36:Tomaszewski_Harmony>Write_in
+32:Cottle_Joy_E_Joy_Bet>Cottle_Joy_E_Joy_Bet>Cottle_Joy_E_Joy_Bet
+30:Cottle_Joy_E_Joy_Bet>Tomaszewski_Harmony
+29:Cottle_Joy_E_Joy_Bet>Write_in>Tomaszewski_Harmony
+26:Tomaszewski_Harmony>Write_in>Cottle_Joy_E_Joy_Bet
+14:Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet
+9:Write_in
+8:Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet>Write_in
+4:Cottle_Joy_E_Joy_Bet
+4:Cottle_Joy_E_Joy_Bet>Tomaszewski_Harmony
+4:Tomaszewski_Harmony>Write_in>Write_in
+4:Tomaszewski_Harmony>Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet
+3:Cottle_Joy_E_Joy_Bet>Cottle_Joy_E_Joy_Bet
+3:Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet>Tomaszewski_Harmony
+3:Cottle_Joy_E_Joy_Bet>Tomaszewski_Harmony>Write_in
+2:Cottle_Joy_E_Joy_Bet>Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet
+2:Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet
+1:Tomaszewski_Harmony>Tomaszewski_Harmony
+1:Write_in>Write_in>Write_in
+1:Cottle_Joy_E_Joy_Bet>Write_in>Write_in
+1:Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet>Cottle_Joy_E_Joy_Bet
+1:Cottle_Joy_E_Joy_Bet
+1:Write_in>Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet
+1:Tomaszewski_Harmony>Write_in>Tomaszewski_Harmony
+1:Cottle_Joy_E_Joy_Bet>Write_in>Cottle_Joy_E_Joy_Bet
+1:Write_in>Tomaszewski_Harmony
+1:Write_in>Cottle_Joy_E_Joy_Bet>Tomaszewski_Harmony
+1:Write_in>Write_in
+1:Tomaszewski_Harmony=Write_in>Write_in>Write_in
+1:Tomaszewski_Harmony>Cottle_Joy_E_Joy_Bet=Write_in

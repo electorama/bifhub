@@ -1,0 +1,22 @@
+#------- metadata -------
+{ballotcount: 12701}
+{emptyballotcount: 2541}
+{contestid: 18}
+{ballot_type: "ranked"}
+{title: "Senate District K (2026 General Election)"}
+#------ candlines ------
+=Wielechowski_Bill:[Wielechowski, Bill]
+=Write_in:[Write-in]
+#------- votelines ------
+9221:Wielechowski_Bill
+2541:
+386:Write_in
+242:Wielechowski_Bill
+137:Wielechowski_Bill>Wielechowski_Bill
+85:Write_in>Wielechowski_Bill
+62:Wielechowski_Bill>Write_in
+21:Write_in>Write_in
+3:Wielechowski_Bill=Write_in
+1:Wielechowski_Bill=Write_in>Wielechowski_Bill
+1:Write_in
+1:Wielechowski_Bill=Write_in>Wielechowski_Bill=Write_in

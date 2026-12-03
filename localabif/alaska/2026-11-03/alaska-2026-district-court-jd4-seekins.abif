@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 46841}
+{emptyballotcount: 5671}
+{contestid: 140}
+{ballot_type: "choose_one"}
+{title: "District Court JD4 - Seekins (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+27447:YES
+13711:NO
+5671:
+12:YES=NO

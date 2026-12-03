@@ -1,0 +1,14 @@
+#------- metadata -------
+{ballotcount: 204207}
+{emptyballotcount: 39949}
+{contestid: 92}
+{ballot_type: "choose_one"}
+{title: "Superior Court JD3 - Lamoureux (2026 General Election)"}
+#------ candlines ------
+=YES:[YES]
+=NO:[NO]
+#------- votelines ------
+94903:YES
+69235:NO
+39949:
+120:YES=NO
