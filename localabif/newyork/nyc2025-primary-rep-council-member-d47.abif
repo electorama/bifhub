@@ -1,61 +1,35 @@
 #------- metadata -------
 {ballotcount: 396591}
-{title: "NYC 2025 Democratic Primary - REP Council Member District 47 (District 47)"}
-{description: "Ranked-choice voting data for NYC 2025 Democratic Primary REP Council Member District 47"}
-{emptyballotcount: 381073}
+{title: "NYC 2025 Republican Primary - REP Council Member District 47 (District 47)"}
+{description: "Ranked-choice voting data for NYC 2025 Republican Primary REP Council Member District 47"}
+{emptyballotcount: 394324}
 #------ candlines ------
-=KS254148:[Kayla Santosuosso]
 =RB255975:[Richie Barsamian]
-=FU257215:[Fedir Usmanov]
 =GS258787:[George Sarantopoulos]
 =CANDWrite-in:[Candidate Write-in]
 #------- votelines ------
-7229:KS254148
-2974:KS254148>FU257215
-1533:FU257215
-1036:FU257215>KS254148
 679:RB255975
 614:GS258787
 422:GS258787>RB255975
 348:RB255975>GS258787
-111:KS254148
-93:CANDWrite-in
-58:KS254148>FU257215>CANDWrite-in
-53:FU257215>KS254148>CANDWrite-in
 48:GS258787
 41:RB255975
-32:KS254148>CANDWrite-in>FU257215
-31:FU257215
-30:KS254148>CANDWrite-in
+26:CANDWrite-in
 20:GS258787>RB255975>CANDWrite-in
 18:RB255975>GS258787>CANDWrite-in
-15:KS254148
-15:KS254148>FU257215
-12:CANDWrite-in>KS254148>FU257215
 10:GS258787>CANDWrite-in>RB255975
-10:FU257215>CANDWrite-in>KS254148
-9:FU257215>CANDWrite-in
-8:FU257215>KS254148
 6:RB255975>CANDWrite-in>GS258787
 6:RB255975>CANDWrite-in
-6:FU257215>KS254148
 5:CANDWrite-in>GS258787>RB255975
 5:CANDWrite-in>RB255975>GS258787
-5:CANDWrite-in
 4:RB255975
 4:GS258787>CANDWrite-in
-4:KS254148>CANDWrite-in
-4:CANDWrite-in>FU257215>KS254148
-4:KS254148>FU257215
-3:CANDWrite-in>KS254148
 3:GS258787
 1:RB255975>GS258787
 1:CANDWrite-in
-1:FU257215
+1:CANDWrite-in
 1:CANDWrite-in>RB255975
 1:CANDWrite-in>GS258787
-1:KS254148>CANDWrite-in
-1:CANDWrite-in>FU257215
 1:GS258787>CANDWrite-in
 1:GS258787>RB255975
 1:RB255975>GS258787

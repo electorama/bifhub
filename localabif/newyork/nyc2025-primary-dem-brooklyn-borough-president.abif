@@ -1,7 +1,41 @@
 #------- metadata -------
-{ballotcount: 0}
+{ballotcount: 396591}
 {title: "NYC 2025 Democratic Primary - DEM Brooklyn Borough President"}
 {description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Brooklyn Borough President"}
-{emptyballotcount: 0}
+{emptyballotcount: 62173}
 #------ candlines ------
+=KOE254018:[Khari O. Edwards]
+=AR254034:[Antonio Reynoso]
+=CANDWrite-in:[Candidate Write-in]
 #------- votelines ------
+178058:AR254034
+73919:AR254034>KOE254018
+37786:KOE254018
+34637:KOE254018>AR254034
+2223:AR254034
+1755:AR254034>KOE254018>CANDWrite-in
+1144:CANDWrite-in
+1125:KOE254018
+690:KOE254018>AR254034>CANDWrite-in
+632:AR254034>CANDWrite-in
+344:AR254034
+309:KOE254018>AR254034
+298:AR254034>KOE254018
+277:AR254034>CANDWrite-in>KOE254018
+174:KOE254018>CANDWrite-in>AR254034
+159:KOE254018
+150:CANDWrite-in>KOE254018>AR254034
+148:KOE254018>CANDWrite-in
+131:AR254034>KOE254018
+105:CANDWrite-in>AR254034>KOE254018
+104:CANDWrite-in>AR254034
+83:KOE254018>AR254034
+57:CANDWrite-in
+45:CANDWrite-in>KOE254018
+30:AR254034>CANDWrite-in
+9:KOE254018>CANDWrite-in
+8:KOE254018>CANDWrite-in
+7:CANDWrite-in>AR254034
+7:AR254034>CANDWrite-in
+3:CANDWrite-in
+1:CANDWrite-in>KOE254018

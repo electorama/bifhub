@@ -1,7 +1,41 @@
 #------- metadata -------
-{ballotcount: 0}
+{ballotcount: 117938}
 {title: "NYC 2025 Democratic Primary - DEM Bronx Borough President"}
 {description: "Ranked-choice voting data for NYC 2025 Democratic Primary DEM Bronx Borough President"}
-{emptyballotcount: 0}
+{emptyballotcount: 12960}
 #------ candlines ------
+=RS254184:[Rafael Salamanca Jr.]
+=VLG254497:[Vanessa L. Gibson]
+=CANDWrite-in:[Candidate Write-in]
 #------- votelines ------
+46980:VLG254497
+22511:VLG254497>RS254184
+20053:RS254184
+11598:RS254184>VLG254497
+1100:VLG254497
+489:VLG254497>RS254184>CANDWrite-in
+430:RS254184
+366:CANDWrite-in
+340:RS254184>VLG254497>CANDWrite-in
+190:VLG254497
+145:VLG254497>CANDWrite-in>RS254184
+130:VLG254497>CANDWrite-in
+118:VLG254497>RS254184
+97:RS254184>VLG254497
+85:RS254184>CANDWrite-in
+74:RS254184>CANDWrite-in>VLG254497
+59:RS254184
+54:CANDWrite-in>VLG254497>RS254184
+34:CANDWrite-in>RS254184>VLG254497
+31:RS254184>VLG254497
+20:CANDWrite-in>VLG254497
+19:CANDWrite-in>RS254184
+19:VLG254497>RS254184
+10:CANDWrite-in
+9:VLG254497>CANDWrite-in
+4:RS254184>CANDWrite-in
+4:CANDWrite-in
+4:VLG254497>CANDWrite-in
+3:CANDWrite-in>RS254184
+1:CANDWrite-in>VLG254497
+1:RS254184>CANDWrite-in
