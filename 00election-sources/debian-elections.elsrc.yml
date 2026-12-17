@@ -192,3 +192,77 @@ elections:
 srcfmt: debtally
 download_subdir: downloads/debian-elections
 abifloc_subdir: primary/debian-elections
+generated_by: abiftool 0.35.0.dev0+gc4ded6d
+inputs:
+  2002/tally2002.txt:
+    downloaded: 2026-12-17T08:05:11Z
+    sha256: f01660393465121f0fc3c50441892297e4ab12324185730bb329803fabd528fa
+  2003/leader2003_tally.txt:
+    downloaded: 2026-12-17T08:05:11Z
+    sha256: d806381a043adf65fe083272cec34956f8897d5f7084e040db6dfe0f0e4c8f83
+  2004/leader2004_tally.txt:
+    downloaded: 2026-12-17T08:05:11Z
+    sha256: 30977814eff75024ee97e8ab3b3fc8ba13034d2c963387df74cafb91f06a5cf6
+  2005/leader2005_tally.txt:
+    downloaded: 2026-12-17T08:05:10Z
+    sha256: c128476b36ecb63927c384f2ea3041536c528b3e2513fb94b8b93d1ad2a944d1
+  2006/vote_002_tally.txt:
+    downloaded: 2026-12-17T08:05:10Z
+    sha256: 69d46f782c74c330cac37649b0caadfbf44dfe935956cae060268c687c554637
+  2007/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:10Z
+    sha256: 18d4300b1b9a3deabc7968eaf8f9bfc914edfb1fd0d9a5c5bfde8875df902531
+  2008/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:09Z
+    sha256: a36b828104363aa525301531a2de1704f8a187ab1475ff2b63f48e180b4239aa
+  2009/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:09Z
+    sha256: 4f2d6d759956974657242363e857d51c94f0667e152e684fc5eb3cf4b28c8ff7
+  2010/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:08Z
+    sha256: 1f3930bb43a680e5ff14d3e3600c7b075a13751f092509681a5f665bf1684f02
+  2011/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:07Z
+    sha256: ba3cddbeaffa383367b88f576212711384dcca7873ae2c4adda125054304729b
+  2012/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:07Z
+    sha256: 6171c51a9a9d45263923dd8fbfafa9b46839cc9ec074f7961144a7581311f19e
+  2013/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:06Z
+    sha256: c807747c397b64e986be3ca5d76657750bdaeb79261aef6e6e57b4c8c2f46ee0
+  2014/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:06Z
+    sha256: 082f74b4a816d11c3a7fd631c463601c81a560883326e2e7ac3b5d984564690b
+  2015/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:05Z
+    sha256: ef29b697bf8863d18fda095801ec026ac006a03984f24861e2c24d26a54fa697
+  2016/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:05Z
+    sha256: 8e5fb33514c2f0ef27c8cc9aa49cc2dbbefdcacf2b5aba3060654d6aa8989c64
+  2017/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:04Z
+    sha256: fcc4288826e5af6474b95bd3e8e305efed877c176a8b93f2dcef802b82dba916
+  2018/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:04Z
+    sha256: 3abf8dd1edca95ee778aa729d311c356b8e208cf08514854f33784745ee3ec4e
+  2019/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:03Z
+    sha256: 3da1d1d334fa2cd78385974d2d946969c454f7bb39f4265f7af6f9b62df9a73c
+  2020/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:03Z
+    sha256: 4a5b9e13bc552bd335e8923dc9d247dd6cda77de25b3fbf0d695cebfe62601c0
+  2021/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:02Z
+    sha256: 6f43c2a5f87fd2bc237f7e9ac5380dd4d442d5d3d378d092e0d03ac1831e9284
+  2021/vote_002_tally.txt:
+    downloaded: 2026-12-17T08:05:01Z
+    sha256: 26270f603bb5d6136d00213f4ee16d24466ac4a285c0856c5ab0abc9ec188e9f
+  2022/vote_002_tally.txt:
+    downloaded: 2026-12-17T08:05:01Z
+    sha256: 302a11fd9eb19fd0471825cc8d625d9e479b73b9183d70aa0630274f4be0ec44
+  2023/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:00Z
+    sha256: e54ee11d571515e765c1b6cd00425387a6592067e28d06e9b6f85385863fad64
+  2024/vote_001_tally.txt:
+    downloaded: 2026-12-17T08:05:00Z
+    sha256: 9ba748bb8476998d9a3bcb1b62d2ecdd51567d48d766183da6d211a072523270
