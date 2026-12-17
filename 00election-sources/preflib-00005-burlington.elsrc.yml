@@ -2,12 +2,14 @@ schema: elsrc-0.33
 provenance: preflib.org
 batch: 00005-burlington-2022-09-16
 elections:
-- source_url: https://raw.githubusercontent.com/PrefLib/PrefLib-Data/main/datasets/00005%20-%20burlington/00005-00000002.toc
+- source_url: https://raw.githubusercontent.com/PrefLib/PrefLib-Data/03f5a88df70668ea0ab30062562fd57bf721d360/datasets/00005%20-%20burlington/00005-00000002.toc
+  localcopy: burl2009-00005-00000002.toc
   abifloc: burl2009-toc.abif
   desc: 2009 Burlington Mayoral Election (PrefLib '.toc' file)
   metaurls:
   - https://www.preflib.org/dataset/00005
-- source_url: https://raw.githubusercontent.com/PrefLib/PrefLib-Data/main/datasets/00005%20-%20burlington/00005-00000002.toi
+- source_url: https://raw.githubusercontent.com/PrefLib/PrefLib-Data/03f5a88df70668ea0ab30062562fd57bf721d360/datasets/00005%20-%20burlington/00005-00000002.toi
+  localcopy: burl2009-00005-00000002.toi
   abifloc: burl2009-toi.abif
   desc: 2009 Burlington Mayoral Election (PrefLib '.toi' file)
   metaurls:

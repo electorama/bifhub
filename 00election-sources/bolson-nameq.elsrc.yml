@@ -3101,6 +3101,7 @@ elections:
   tags: 2018-06, from-bolson, actual, 2018, SF_Mayor, mayor, SF_Mayor-2018, CA
   id: 2018-06-05_SF_Mayor-Mayor
   alias: awt:2018-06-05_SF_Mayor-Mayor
+localcopy: votedata-2024-01-27.tar.gz
 download_subdir: downloads/bolson-nameq/votedata-2024-01-27
 abifloc_subdir: secondary/bolson.org/votedata-2024-01-27
-source_archive: https://bolson.org/voting/votedata/archives/votedata-2024-01-27.tar.gz
+source_url: https://bolson.org/voting/votedata/archives/votedata-2024-01-27.tar.gz

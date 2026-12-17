@@ -177,5 +177,6 @@ elections:
   desc: MEASURE O
   metaurls:
   - https://sfelections.org/results/20241105w/detail.html
+localcopy: CVR_Export_20241202143051.zip
 download_subdir: downloads/california
 abifloc_subdir: primary/sfelections.org/CVR_Export_20241202143051

@@ -1,7 +1,19 @@
 schema: elsrc-0.33
 provenance: tenn-example-github-gist
 batch: 2025-initial
-elections: []
+elections:
+- source_url: https://gist.githubusercontent.com/robla/b967903a166f4d11e8ee02c0f911f1ca/raw/fb9e445246f99a9f7909bbdb4ccad13cb249d04c/tennessee-example-scores.abif
+  localcopy: tennessee-example-scores.abif
+  abifloc: tennessee-example-scores.abif
+  desc: Tennessee capitol example
+  metaurls:
+  - https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
 source_repo: https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
 download_subdir: downloads/tenn-example-github-gist
-abifloc_subdir: localabif/tenn-example-github-gist
+srcfmt: abif
+abifloc_subdir: example/tenn-example-github-gist/revision-fb9e445
+generated_by: abiftool 0.35.0.dev0+g9f6fd32
+inputs:
+  tennessee-example-scores.abif:
+    downloaded: 2026-12-17T22:17:23Z
+    sha256: 86b67b8a5995b48df8075ed9ed735522bf0786d00fe161cfaf1f6317247c29a4

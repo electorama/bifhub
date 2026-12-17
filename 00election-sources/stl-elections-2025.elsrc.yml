@@ -22,5 +22,6 @@ elections:
   desc: 2025 St. Louis ALDERMAN - WARD 11 contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+localcopy: CVRExport-8-27-2025.zip
 download_subdir: downloads/stlouis
 abifloc_subdir: secondary/fsargent-approval-vote/CVRExport-8-27-2025

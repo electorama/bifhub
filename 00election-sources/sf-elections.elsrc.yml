@@ -2,7 +2,12 @@ schema: elsrc-0.33
 provenance: sf-elections
 batch: 2025-initial
 elections:
-- source_url: null
+- source_urls:
+  - https://www.sfelections.org/results/20180605/data/20180627/20180627_masterlookup.txt
+  - https://www.sfelections.org/results/20180605/data/20180627/20180627_ballotimage.txt
+  localcopies:
+  - 20180627_masterlookup.txt
+  - 20180627_ballotimage.txt
   abifloc: sf2018special-mayor.abif
   desc: ''
   metaurls:

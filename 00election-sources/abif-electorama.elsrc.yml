@@ -2,25 +2,29 @@ schema: elsrc-0.33
 provenance: abif-electorama
 batch: 2025-initial
 elections:
-- repo_path: testfiles/potus1980test01.abif
+- source_url: https://raw.githubusercontent.com/electorama/abif/a4041b9103f71138fcfd37298ffc646a779c550a/testfiles/potus1980test01.abif
+  localcopy: testfiles/potus1980test01.abif
   abifloc: potus1980test01.abif
   desc: electorama/abif test file; fictional results from 1980 POTUS
   metaurls:
   - https://github.com/electorama/abif/blob/main/testfiles/potus1980test01.abif
   srcfmt: abif
-- repo_path: testfiles/test001.abif
+- source_url: https://raw.githubusercontent.com/electorama/abif/a4041b9103f71138fcfd37298ffc646a779c550a/testfiles/test001.abif
+  localcopy: testfiles/test001.abif
   abifloc: test001.abif
   desc: 'electorama/abif test file; '
   metaurls:
   - https://github.com/electorama/abif/blob/main/testfiles/test001.abif
   srcfmt: abif
-- repo_path: testfiles/test015.abif
+- source_url: https://raw.githubusercontent.com/electorama/abif/a4041b9103f71138fcfd37298ffc646a779c550a/testfiles/test015.abif
+  localcopy: testfiles/test015.abif
   abifloc: test015.abif
   desc: electorama/abif test file; unicode test
   metaurls:
   - https://github.com/electorama/abif/blob/main/testfiles/test015.abif
   srcfmt: abif
-- repo_path: testfiles/test018.abif
+- source_url: https://raw.githubusercontent.com/electorama/abif/a4041b9103f71138fcfd37298ffc646a779c550a/testfiles/test018.abif
+  localcopy: testfiles/test018.abif
   abifloc: test018.abif
   desc: electorama/abif test file; RCV/IRV tiebreaker butterfly effect
   metaurls:
