@@ -113,4 +113,4 @@ elections:
   abif_filename: localabif/california/sf2024-treasurer.abif
   alias: awt:sf2024-treasurer
 download_subdir: downloads/california
-abifloc_subdir: localabif/california
+abifloc_subdir: primary/sfelections.org/CVR_Export_20241202143051

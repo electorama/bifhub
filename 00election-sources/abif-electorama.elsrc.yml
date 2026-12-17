@@ -28,4 +28,4 @@ elections:
   srcfmt: abif
 source_repo: https://github.com/electorama/abif.git
 download_subdir: downloads/electorama-abif
-abifloc_subdir: localabif/electorama-abif
+abifloc_subdir: example/abif-electorama/testfiles-a4041b9

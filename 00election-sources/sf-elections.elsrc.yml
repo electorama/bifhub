@@ -8,4 +8,4 @@ elections:
   metaurls:
   - https://sfelections.org/results/20180605w/detail.html
 download_subdir: downloads/california
-abifloc_subdir: localabif/california
+abifloc_subdir: primary/sfelections.org/election-2018-06-05-special-mayor
