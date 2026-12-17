@@ -1,0 +1,92 @@
+# Tally IDs that no longer have a ballot file, with the reason for each group.
+# "bifmgr.py compare" in abiftool reads this list.
+retired:
+- title: NYC 2025 primary contests that were not held
+  date: 2026-12-03
+  task: bifhub-planning t0005
+  approved_by: RobLa ("go ahead and delete them")
+  reason: |
+    The 2025-07-17 NYC primary CVR has no ranking columns for these party and
+    contest pairs. The files held either no ballots (44) or another contest's
+    ballots (29):
+    - The 27 REP council files with ballots copied the DEM contest in the same
+      district.
+    - dem-council-member-d48 and -d51 held the REP primaries for those
+      districts, which are now in the rep- files.
+  fix: >-
+    abiftool 0047d1e matches contests by party, office and jurisdiction, and
+    lists only the 38 contests in the CVR.
+  ids:
+  - nyc2025-primary-dem-queens-borough-president
+  - nyc2025-primary-dem-staten-island-borough-president
+  - nyc2025-primary-dem-council-member-d06
+  - nyc2025-primary-dem-council-member-d09
+  - nyc2025-primary-dem-council-member-d15
+  - nyc2025-primary-dem-council-member-d18
+  - nyc2025-primary-dem-council-member-d20
+  - nyc2025-primary-dem-council-member-d22
+  - nyc2025-primary-dem-council-member-d23
+  - nyc2025-primary-dem-council-member-d24
+  - nyc2025-primary-dem-council-member-d26
+  - nyc2025-primary-dem-council-member-d27
+  - nyc2025-primary-dem-council-member-d29
+  - nyc2025-primary-dem-council-member-d31
+  - nyc2025-primary-dem-council-member-d32
+  - nyc2025-primary-dem-council-member-d34
+  - nyc2025-primary-dem-council-member-d37
+  - nyc2025-primary-dem-council-member-d40
+  - nyc2025-primary-dem-council-member-d42
+  - nyc2025-primary-dem-council-member-d43
+  - nyc2025-primary-dem-council-member-d44
+  - nyc2025-primary-dem-council-member-d45
+  - nyc2025-primary-dem-council-member-d48
+  - nyc2025-primary-dem-council-member-d50
+  - nyc2025-primary-dem-council-member-d51
+  - nyc2025-primary-rep-council-member-d01
+  - nyc2025-primary-rep-council-member-d02
+  - nyc2025-primary-rep-council-member-d03
+  - nyc2025-primary-rep-council-member-d04
+  - nyc2025-primary-rep-council-member-d05
+  - nyc2025-primary-rep-council-member-d06
+  - nyc2025-primary-rep-council-member-d07
+  - nyc2025-primary-rep-council-member-d08
+  - nyc2025-primary-rep-council-member-d09
+  - nyc2025-primary-rep-council-member-d10
+  - nyc2025-primary-rep-council-member-d11
+  - nyc2025-primary-rep-council-member-d12
+  - nyc2025-primary-rep-council-member-d13
+  - nyc2025-primary-rep-council-member-d14
+  - nyc2025-primary-rep-council-member-d15
+  - nyc2025-primary-rep-council-member-d16
+  - nyc2025-primary-rep-council-member-d17
+  - nyc2025-primary-rep-council-member-d18
+  - nyc2025-primary-rep-council-member-d19
+  - nyc2025-primary-rep-council-member-d20
+  - nyc2025-primary-rep-council-member-d21
+  - nyc2025-primary-rep-council-member-d22
+  - nyc2025-primary-rep-council-member-d23
+  - nyc2025-primary-rep-council-member-d24
+  - nyc2025-primary-rep-council-member-d25
+  - nyc2025-primary-rep-council-member-d26
+  - nyc2025-primary-rep-council-member-d27
+  - nyc2025-primary-rep-council-member-d28
+  - nyc2025-primary-rep-council-member-d29
+  - nyc2025-primary-rep-council-member-d30
+  - nyc2025-primary-rep-council-member-d31
+  - nyc2025-primary-rep-council-member-d32
+  - nyc2025-primary-rep-council-member-d33
+  - nyc2025-primary-rep-council-member-d34
+  - nyc2025-primary-rep-council-member-d35
+  - nyc2025-primary-rep-council-member-d36
+  - nyc2025-primary-rep-council-member-d37
+  - nyc2025-primary-rep-council-member-d38
+  - nyc2025-primary-rep-council-member-d39
+  - nyc2025-primary-rep-council-member-d40
+  - nyc2025-primary-rep-council-member-d41
+  - nyc2025-primary-rep-council-member-d42
+  - nyc2025-primary-rep-council-member-d43
+  - nyc2025-primary-rep-council-member-d44
+  - nyc2025-primary-rep-council-member-d45
+  - nyc2025-primary-rep-council-member-d46
+  - nyc2025-primary-rep-council-member-d49
+  - nyc2025-primary-rep-council-member-d50
