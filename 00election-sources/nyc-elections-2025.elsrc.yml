@@ -1,11 +1,234 @@
 schema: elsrc-0.33
-provenance: nyc-elections-2025
-batch: 2025-initial
+provenance: vote.nyc
+batch: 2025_Primary_CVR_2025-07-17
 elections:
 - source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
-  abifloc: nyc2025-primary-rcv.abif
-  desc: 2025 NYC Primary Election - RCV Results
+  abifloc: nyc2025-primary-dem-mayor-citywide.abif
+  desc: 2025 NYC Primary Election - DEM Mayor
   metaurls:
   - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Mayor
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-public-advocate.abif
+  desc: 2025 NYC Primary Election - DEM Public Advocate
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Public Advocate
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-comptroller.abif
+  desc: 2025 NYC Primary Election - DEM Comptroller
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Comptroller
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-manhattan-borough-president.abif
+  desc: 2025 NYC Primary Election - DEM Manhattan Borough President
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Manhattan Borough President
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-bronx-borough-president.abif
+  desc: 2025 NYC Primary Election - DEM Bronx Borough President
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Bronx Borough President
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-brooklyn-borough-president.abif
+  desc: 2025 NYC Primary Election - DEM Brooklyn Borough President
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Brooklyn Borough President
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d01.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 01
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 01
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d02.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 02
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 02
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d03.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 03
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 03
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d04.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 04
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 04
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d05.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 05
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 05
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d07.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 07
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 07
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d08.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 08
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 08
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d10.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 10
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 10
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d11.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 11
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 11
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d12.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 12
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 12
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d13.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 13
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 13
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d14.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 14
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 14
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d16.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 16
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 16
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d17.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 17
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 17
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d19.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 19
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 19
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d21.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 21
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 21
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d25.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 25
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 25
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d28.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 28
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 28
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d30.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 30
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 30
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d33.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 33
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 33
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d35.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 35
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 35
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d36.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 36
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 36
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d38.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 38
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 38
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d39.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 39
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 39
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d41.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 41
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 41
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d46.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 46
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 46
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d47.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 47
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 47
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-dem-council-member-d49.abif
+  desc: 2025 NYC Primary Election - DEM Council Member District 49
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: DEM Council Member District 49
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-rep-comptroller.abif
+  desc: 2025 NYC Primary Election - REP Comptroller
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: REP Comptroller
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-rep-council-member-d47.abif
+  desc: 2025 NYC Primary Election - REP Council Member District 47
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: REP Council Member District 47
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-rep-council-member-d48.abif
+  desc: 2025 NYC Primary Election - REP Council Member District 48
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: REP Council Member District 48
+- source_url: https://www.vote.nyc/sites/default/files/pdf/election_results/2025/20250624Primary%20Election/rcv/2025_Primary_CVR_2025-07-17.zip
+  abifloc: nyc2025-primary-rep-council-member-d51.abif
+  desc: 2025 NYC Primary Election - REP Council Member District 51
+  metaurls:
+  - https://vote.nyc/page/election-results-summary
+  contest_string: REP Council Member District 51
 download_subdir: downloads/newyork
-abifloc_subdir: localabif/newyork
+abifloc_subdir: primary/vote.nyc/2025_Primary_CVR_2025-07-17

@@ -1,0 +1,26 @@
+schema: elsrc-0.33
+provenance: fsargent-approval-vote
+batch: CVRExport-8-27-2025
+elections:
+- source_url: https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip
+  abifloc: stl-2025-mayor.abif
+  desc: 2025 St. Louis MAYOR contest
+  metaurls:
+  - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+- source_url: https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip
+  abifloc: stl-2025-comptroller.abif
+  desc: 2025 St. Louis COMPTROLLER contest
+  metaurls:
+  - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+- source_url: https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip
+  abifloc: stl-2025-alderman-ward3.abif
+  desc: 2025 St. Louis ALDERMAN - WARD 3 contest
+  metaurls:
+  - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+- source_url: https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip
+  abifloc: stl-2025-alderman-ward11.abif
+  desc: 2025 St. Louis ALDERMAN - WARD 11 contest
+  metaurls:
+  - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+download_subdir: downloads/stlouis
+abifloc_subdir: secondary/fsargent-approval-vote/CVRExport-8-27-2025
