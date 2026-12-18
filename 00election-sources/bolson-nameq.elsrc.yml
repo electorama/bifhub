@@ -2,11 +2,6 @@ schema: elsrc-0.33
 provenance: bolson.org
 batch: votedata-2024-01-27
 elections:
-- source_url: https://bolson.org/voting/votedata/archives/votedata-2024-01-27.tar.gz
-  abifloc: null
-  desc: Brian Olson's nameq tarball from 2024-01-27
-  metaurls:
-  - https://bolson.org/voting/votedata/
 - archive_subfile: votedata-2024-01-27/2021/1102_Portland_ME/city_council_at_large.nameq
   abifloc: 2021-11-02_Portland_ME-city_council_at_large.abif
   title: city_council_at_large (Portland_ME; 2021-11-02)
@@ -3105,3 +3100,12 @@ localcopy: votedata-2024-01-27.tar.gz
 download_subdir: downloads/bolson-nameq/votedata-2024-01-27
 abifloc_subdir: secondary/bolson.org/votedata-2024-01-27
 source_url: https://bolson.org/voting/votedata/archives/votedata-2024-01-27.tar.gz
+desc: Brian Olson's nameq tarball from 2024-01-27
+metaurls:
+- https://bolson.org/voting/votedata/
+srcfmt: nameq_archive
+generated_by: abiftool 0.35.0.dev0+g54a6720
+inputs:
+  votedata-2024-01-27.tar.gz:
+    downloaded: 2026-12-17T22:17:14Z
+    sha256: f742ffc472e5275fa79c755fa55ab5f838645ba669a61a6fe0d9b6883bbdc0d1
