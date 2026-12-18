@@ -7,7 +7,7 @@
 {election_name: "2025 St. Louis Primary Election"}
 {election_date: "2025-03-04"}
 {jurisdiction: "St. Louis, Missouri"}
-{source_url: "https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip"}
+{source_url: "https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip"}
 {ext_url_01: "https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis"}
 {title: "2025 St. Louis Primary Election (2025-03-04; COMPTROLLER)"}
 {contestid: 2}

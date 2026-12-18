@@ -2,26 +2,56 @@ schema: elsrc-0.33
 provenance: fsargent-approval-vote
 batch: CVRExport-8-27-2025
 elections:
-- source_url: https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip
+- source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
   abifloc: stl-2025-mayor.abif
+  contestid: 1
+  election_name: 2025 St. Louis Primary Election
+  election_date: '2025-03-04'
+  jurisdiction: St. Louis, Missouri
+  wikipedia_url: https://en.wikipedia.org/wiki/2025_St._Louis_mayoral_election
+  wikidata_url: https://www.wikidata.org/wiki/Q130426048
+  ballotpedia_url: https://ballotpedia.org/Mayoral_election_in_St._Louis,_Missouri_(2025)
+  official_results_url: https://www.stlouis-mo.gov/government/departments/board-election-commissioners/documents/election-results/upload/Mar25-Final-Official-Results.pdf
+  electowiki_url: https://electowiki.org/wiki/2025_St._Louis_mayoral_election
+  ext_url_01: https://approval.vote/report/us/mo/st_louis/2025/03/mayor
   desc: 2025 St. Louis MAYOR contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
-- source_url: https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip
+- source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
   abifloc: stl-2025-comptroller.abif
+  contestid: 2
+  election_name: 2025 St. Louis Primary Election
+  election_date: '2025-03-04'
+  jurisdiction: St. Louis, Missouri
   desc: 2025 St. Louis COMPTROLLER contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
-- source_url: https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip
+- source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
   abifloc: stl-2025-alderman-ward3.abif
+  contestid: 3
+  election_name: 2025 St. Louis Primary Election
+  election_date: '2025-03-04'
+  jurisdiction: St. Louis, Missouri
   desc: 2025 St. Louis ALDERMAN - WARD 3 contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
-- source_url: https://raw.githubusercontent.com/fsargent/approval-vote/main/cvr/st-louis/data/CVRExport-8-27-2025.zip
+- source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
   abifloc: stl-2025-alderman-ward11.abif
+  contestid: 4
+  election_name: 2025 St. Louis Primary Election
+  election_date: '2025-03-04'
+  jurisdiction: St. Louis, Missouri
   desc: 2025 St. Louis ALDERMAN - WARD 11 contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+source_repo: https://github.com/ranked-vote/approval.vote.git
+source_commit: 6d822032dacc584fad8115a034a7236d63dc9a63
+srcfmt: stlcvr
 localcopy: CVRExport-8-27-2025.zip
 download_subdir: downloads/stlouis
 abifloc_subdir: secondary/fsargent-approval-vote/CVRExport-8-27-2025
+generated_by: abiftool 0.35.0.dev0+ga504e78
+inputs:
+  CVRExport-8-27-2025.zip:
+    downloaded: 2026-12-18T03:22:57Z
+    sha256: a4fdd323884fd340372a20e0a2cd32aa5e4f6f9cd3619789a0a0cc932336224f
