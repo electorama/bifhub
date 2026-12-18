@@ -230,6 +230,12 @@ elections:
   metaurls:
   - https://vote.nyc/page/election-results-summary
   contest_string: REP Council Member District 51
+srcfmt: nycdems
 localcopy: 2025_Primary_CVR_2025-07-17.zip
 download_subdir: downloads/newyork
 abifloc_subdir: primary/vote.nyc/2025_Primary_CVR_2025-07-17
+generated_by: abiftool 0.35.0.dev0+g814244d
+inputs:
+  2025_Primary_CVR_2025-07-17.zip:
+    downloaded: 2026-12-17T22:17:19Z
+    sha256: 704d7cf14b93953f09ac9e486812d3107bc2d9571af5cc73d3a6f78cf2d7a019
