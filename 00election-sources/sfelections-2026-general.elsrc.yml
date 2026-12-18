@@ -6,37 +6,44 @@ elections:
   abifloc: sf2026-assessor-recorder.abif
   desc: ASSESSOR-RECORDER
   metaurls:
-  - https://www.sfelections.org/results/20261103w/index.html
+  - url: https://www.sfelections.org/results/20261103w/index.html
+    roles: [download_page]
 - source_url: https://www.sfelections.org/results/20261103/data/20261123/CVR_Export_20261123134823.zip
   abifloc: sf2026-public-defender.abif
   desc: PUBLIC DEFENDER
   metaurls:
-  - https://www.sfelections.org/results/20261103w/index.html
+  - url: https://www.sfelections.org/results/20261103w/index.html
+    roles: [download_page]
 - source_url: https://www.sfelections.org/results/20261103/data/20261123/CVR_Export_20261123134823.zip
   abifloc: sf2026-member-board-of-supervisors-district-2.abif
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 2
   metaurls:
-  - https://www.sfelections.org/results/20261103w/index.html
+  - url: https://www.sfelections.org/results/20261103w/index.html
+    roles: [download_page]
 - source_url: https://www.sfelections.org/results/20261103/data/20261123/CVR_Export_20261123134823.zip
   abifloc: sf2026-member-board-of-supervisors-district-4.abif
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 4
   metaurls:
-  - https://www.sfelections.org/results/20261103w/index.html
+  - url: https://www.sfelections.org/results/20261103w/index.html
+    roles: [download_page]
 - source_url: https://www.sfelections.org/results/20261103/data/20261123/CVR_Export_20261123134823.zip
   abifloc: sf2026-member-board-of-supervisors-district-6.abif
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 6
   metaurls:
-  - https://www.sfelections.org/results/20261103w/index.html
+  - url: https://www.sfelections.org/results/20261103w/index.html
+    roles: [download_page]
 - source_url: https://www.sfelections.org/results/20261103/data/20261123/CVR_Export_20261123134823.zip
   abifloc: sf2026-member-board-of-supervisors-district-8.abif
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 8
   metaurls:
-  - https://www.sfelections.org/results/20261103w/index.html
+  - url: https://www.sfelections.org/results/20261103w/index.html
+    roles: [download_page]
 - source_url: https://www.sfelections.org/results/20261103/data/20261123/CVR_Export_20261123134823.zip
   abifloc: sf2026-member-board-of-supervisors-district-10.abif
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 10
   metaurls:
-  - https://www.sfelections.org/results/20261103w/index.html
+  - url: https://www.sfelections.org/results/20261103w/index.html
+    roles: [download_page]
 localcopy: CVR_Export_20261123134823.zip
 download_subdir: downloads/california
 abifloc_subdir: primary/sfelections.org/CVR_Export_20261123134823

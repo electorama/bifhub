@@ -7,7 +7,8 @@ elections:
   abifloc: tennessee-example-scores.abif
   desc: Tennessee capitol example
   metaurls:
-  - https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
+  - url: https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
+    roles: [download_page]
 source_repo: https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
 download_subdir: downloads/tenn-example-github-gist
 srcfmt: abif

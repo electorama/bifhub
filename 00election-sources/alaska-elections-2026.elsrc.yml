@@ -7,457 +7,533 @@ elections:
   contestid: 6
   desc: Alaska 2026 General Election (November 3, 2026) - U.S. Senator
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-us-house.abif
   contestid: 7
   desc: Alaska 2026 General Election (November 3, 2026) - U.S. Representative
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-governor-lieutenant-governor.abif
   contestid: 5
   desc: Alaska 2026 General Election (November 3, 2026) - Governor / Lieutenant Governor
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-a.abif
   contestid: 8
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District A
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-c.abif
   contestid: 10
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District C
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-e.abif
   contestid: 12
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District E
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-g.abif
   contestid: 14
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District G
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-i.abif
   contestid: 16
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District I
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-k.abif
   contestid: 18
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District K
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-m.abif
   contestid: 20
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District M
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-o.abif
   contestid: 22
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District O
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-q.abif
   contestid: 24
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District Q
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-s.abif
   contestid: 26
   desc: Alaska 2026 General Election (November 3, 2026) - Senate District S
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-1.abif
   contestid: 28
   desc: Alaska 2026 General Election (November 3, 2026) - House District 1
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-2.abif
   contestid: 29
   desc: Alaska 2026 General Election (November 3, 2026) - House District 2
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-3.abif
   contestid: 30
   desc: Alaska 2026 General Election (November 3, 2026) - House District 3
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-4.abif
   contestid: 31
   desc: Alaska 2026 General Election (November 3, 2026) - House District 4
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-5.abif
   contestid: 32
   desc: Alaska 2026 General Election (November 3, 2026) - House District 5
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-6.abif
   contestid: 33
   desc: Alaska 2026 General Election (November 3, 2026) - House District 6
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-7.abif
   contestid: 34
   desc: Alaska 2026 General Election (November 3, 2026) - House District 7
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-8.abif
   contestid: 35
   desc: Alaska 2026 General Election (November 3, 2026) - House District 8
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-9.abif
   contestid: 36
   desc: Alaska 2026 General Election (November 3, 2026) - House District 9
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-10.abif
   contestid: 37
   desc: Alaska 2026 General Election (November 3, 2026) - House District 10
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-11.abif
   contestid: 38
   desc: Alaska 2026 General Election (November 3, 2026) - House District 11
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-12.abif
   contestid: 39
   desc: Alaska 2026 General Election (November 3, 2026) - House District 12
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-13.abif
   contestid: 40
   desc: Alaska 2026 General Election (November 3, 2026) - House District 13
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-14.abif
   contestid: 41
   desc: Alaska 2026 General Election (November 3, 2026) - House District 14
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-15.abif
   contestid: 42
   desc: Alaska 2026 General Election (November 3, 2026) - House District 15
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-16.abif
   contestid: 43
   desc: Alaska 2026 General Election (November 3, 2026) - House District 16
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-17.abif
   contestid: 44
   desc: Alaska 2026 General Election (November 3, 2026) - House District 17
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-18.abif
   contestid: 45
   desc: Alaska 2026 General Election (November 3, 2026) - House District 18
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-19.abif
   contestid: 46
   desc: Alaska 2026 General Election (November 3, 2026) - House District 19
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-20.abif
   contestid: 47
   desc: Alaska 2026 General Election (November 3, 2026) - House District 20
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-21.abif
   contestid: 48
   desc: Alaska 2026 General Election (November 3, 2026) - House District 21
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-22.abif
   contestid: 49
   desc: Alaska 2026 General Election (November 3, 2026) - House District 22
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-23.abif
   contestid: 50
   desc: Alaska 2026 General Election (November 3, 2026) - House District 23
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-24.abif
   contestid: 51
   desc: Alaska 2026 General Election (November 3, 2026) - House District 24
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-25.abif
   contestid: 52
   desc: Alaska 2026 General Election (November 3, 2026) - House District 25
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-26.abif
   contestid: 53
   desc: Alaska 2026 General Election (November 3, 2026) - House District 26
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-27.abif
   contestid: 54
   desc: Alaska 2026 General Election (November 3, 2026) - House District 27
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-28.abif
   contestid: 55
   desc: Alaska 2026 General Election (November 3, 2026) - House District 28
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-29.abif
   contestid: 56
   desc: Alaska 2026 General Election (November 3, 2026) - House District 29
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-30.abif
   contestid: 57
   desc: Alaska 2026 General Election (November 3, 2026) - House District 30
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-31.abif
   contestid: 58
   desc: Alaska 2026 General Election (November 3, 2026) - House District 31
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-32.abif
   contestid: 59
   desc: Alaska 2026 General Election (November 3, 2026) - House District 32
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-33.abif
   contestid: 60
   desc: Alaska 2026 General Election (November 3, 2026) - House District 33
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-34.abif
   contestid: 61
   desc: Alaska 2026 General Election (November 3, 2026) - House District 34
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-35.abif
   contestid: 62
   desc: Alaska 2026 General Election (November 3, 2026) - House District 35
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-36.abif
   contestid: 63
   desc: Alaska 2026 General Election (November 3, 2026) - House District 36
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-37.abif
   contestid: 64
   desc: Alaska 2026 General Election (November 3, 2026) - House District 37
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-38.abif
   contestid: 65
   desc: Alaska 2026 General Election (November 3, 2026) - House District 38
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-39.abif
   contestid: 66
   desc: Alaska 2026 General Election (November 3, 2026) - House District 39
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-40.abif
   contestid: 67
   desc: Alaska 2026 General Election (November 3, 2026) - House District 40
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-bm-2-24eseg.abif
   contestid: 68
   desc: Alaska 2026 General Election (November 3, 2026) - BM#2 24ESEG
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-bm-3-25uscv.abif
   contestid: 69
   desc: Alaska 2026 General Election (November 3, 2026) - BM#3 25USCV
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-supreme-court-pate.abif
   contestid: 71
   desc: Alaska 2026 General Election (November 3, 2026) - Supreme Court - Pate
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-carpeneti.abif
   contestid: 80
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD1 - Carpeneti
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-doty.abif
   contestid: 81
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD1 - Doty
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-lybrand.abif
   contestid: 82
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD1 - Lybrand
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd2-roghair.abif
   contestid: 88
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD2 - Roghair
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-hartz.abif
   contestid: 91
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Hartz
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-lamoureux.abif
   contestid: 92
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Lamoureux
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-lawson.abif
   contestid: 93
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Lawson
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-mckenna.abif
   contestid: 94
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - McKenna
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-nesbett.abif
   contestid: 95
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Nesbett
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-rankin.abif
   contestid: 96
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Rankin
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-reigh.abif
   contestid: 97
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Reigh
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-wheeles.abif
   contestid: 98
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Wheeles
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-woodman.abif
   contestid: 99
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Woodman
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-darnall.abif
   contestid: 116
   desc: Alaska 2026 General Election (November 3, 2026) - District Court JD3 - Darnall
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-fallon.abif
   contestid: 117
   desc: Alaska 2026 General Election (November 3, 2026) - District Court JD3 - Fallon
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-traini.abif
   contestid: 118
   desc: Alaska 2026 General Election (November 3, 2026) - District Court JD3 - Traini
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-peters.abif
   contestid: 129
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD4 - Peters
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-schwalm.abif
   contestid: 130
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD4 - Schwalm
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-welch.abif
   contestid: 131
   desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD4 - Welch
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd4-seekins.abif
   contestid: 140
   desc: Alaska 2026 General Election (November 3, 2026) - District Court JD4 - Seekins
   metaurls:
-  - https://www.elections.alaska.gov/election-results/e/?id=26genr
+  - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
+    roles: [download_page]
 srcfmt: sfjson
 localcopy: CVR_Export.zip
 download_subdir: downloads/alaska/2026-11-03

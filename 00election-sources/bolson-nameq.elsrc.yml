@@ -3102,7 +3102,8 @@ abifloc_subdir: secondary/bolson.org/votedata-2024-01-27
 source_url: https://bolson.org/voting/votedata/archives/votedata-2024-01-27.tar.gz
 desc: Brian Olson's nameq tarball from 2024-01-27
 metaurls:
-- https://bolson.org/voting/votedata/
+- url: https://bolson.org/voting/votedata/
+  roles: [download_page]
 srcfmt: nameq_archive
 generated_by: abiftool 0.35.0.dev0+g54a6720
 inputs:

@@ -7,7 +7,8 @@ elections:
   abifloc: debianpl2003-toc.abif
   desc: Debian 2003 election ('.toc' file)
   metaurls:
-  - https://www.preflib.org/dataset/00002
+  - url: https://www.preflib.org/dataset/00002
+    roles: [download_page]
   - https://www.debian.org/vote/2003/vote_0001
   - https://electowiki.org/wiki/2003_Debian_Project_Leader_Election
   - https://www.debian.org/vote/
@@ -16,7 +17,8 @@ elections:
   abifloc: debianpl2003-soi.abif
   desc: Debian 2003 election ('.soi' file)
   metaurls:
-  - https://www.preflib.org/dataset/00002
+  - url: https://www.preflib.org/dataset/00002
+    roles: [download_page]
 source_repo: https://github.com/PrefLib/PrefLib-Data.git
 source_commit: 03f5a88df70668ea0ab30062562fd57bf721d360
 srcfmt: preflib
