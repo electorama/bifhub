@@ -33,3 +33,17 @@ elections:
 source_repo: https://github.com/electorama/abif.git
 download_subdir: downloads/electorama-abif
 abifloc_subdir: example/abif-electorama/testfiles-a4041b9
+generated_by: abiftool 0.35.0.dev0+ga504e78
+inputs:
+  testfiles/potus1980test01.abif:
+    downloaded: 2026-12-17T22:17:05Z
+    sha256: 2c60061d0042f76f5f2b87042609d6f059322e1b4c314cdfe7403bd3fc350cbe
+  testfiles/test001.abif:
+    downloaded: 2026-12-17T22:17:05Z
+    sha256: 4b453a00cef32441a7ff28785c1582c6547f29a37531d257df2d295a23400cf4
+  testfiles/test015.abif:
+    downloaded: 2026-12-17T22:17:06Z
+    sha256: f0710b06180473a17af7d365a27b66ca783fb945be2dc9ae712f9dce58d39e70
+  testfiles/test018.abif:
+    downloaded: 2026-12-17T22:17:06Z
+    sha256: 1a1e2d9210578e9c4e7da5f325d83d9b77bf9803e67fc8a831cdf4b38338959e

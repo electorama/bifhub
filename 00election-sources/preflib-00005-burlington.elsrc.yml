@@ -16,5 +16,14 @@ elections:
   - https://www.preflib.org/dataset/00005
 source_repo: https://github.com/PrefLib/PrefLib-Data.git
 source_commit: 03f5a88df70668ea0ab30062562fd57bf721d360
+srcfmt: preflib
 download_subdir: downloads/preflib
 abifloc_subdir: secondary/preflib.org/00005-burlington-2022-09-16
+generated_by: abiftool 0.35.0.dev0+ga504e78
+inputs:
+  burl2009-00005-00000002.toc:
+    downloaded: 2026-12-17T22:17:20Z
+    sha256: 002b5a23a66f1a722cb6192238d98dee1790c5400de5372c54577906880dcfb2
+  burl2009-00005-00000002.toi:
+    downloaded: 2026-12-17T22:17:20Z
+    sha256: e229686d5c74152028974f0626172c95b08175fc3660dfd3bfccb096ebc2c1fb

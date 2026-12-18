@@ -19,5 +19,14 @@ elections:
   - https://www.preflib.org/dataset/00002
 source_repo: https://github.com/PrefLib/PrefLib-Data.git
 source_commit: 03f5a88df70668ea0ab30062562fd57bf721d360
+srcfmt: preflib
 download_subdir: downloads/preflib
 abifloc_subdir: secondary/preflib.org/00002-debian-2022-09-16
+generated_by: abiftool 0.35.0.dev0+ga504e78
+inputs:
+  dpl-00002-00000002.soi:
+    downloaded: 2026-12-17T22:17:20Z
+    sha256: b4371742f4b08211ced0b3dcf9ade65f8fff5deb99cba3eae70dc327744dfcd5
+  dpl-00002-00000002.toc:
+    downloaded: 2026-12-17T22:17:20Z
+    sha256: 47e26c52837a40ce042b84c728be1bda6163416883923b7c572f778906c66e82
