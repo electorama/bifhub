@@ -12,5 +12,14 @@ elections:
   desc: ''
   metaurls:
   - https://sfelections.org/results/20180605w/detail.html
+srcfmt: sftxt
 download_subdir: downloads/california
 abifloc_subdir: primary/sfelections.org/election-2018-06-05-special-mayor
+generated_by: abiftool 0.35.0.dev0+g54a6720
+inputs:
+  20180627_ballotimage.txt:
+    downloaded: 2025-08-17T05:20:23Z
+    sha256: 6abb2f64408bad1bcc883198d2c96f0e80b092858d174c469524b40fbb23a0dc
+  20180627_masterlookup.txt:
+    downloaded: 2025-08-17T05:20:18Z
+    sha256: 9f811cf2e8576185a4d5588d33e8bb2866bc2540bca86d6df7915d7259b08b07
