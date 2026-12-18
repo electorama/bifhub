@@ -1,5 +1,5 @@
 schema: elsrc-0.33
-provenance: sf-elections
+provenance: sfelections.org
 batch: 2025-initial
 elections:
 - source_urls:
