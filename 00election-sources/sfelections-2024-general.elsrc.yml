@@ -4,6 +4,7 @@ batch: 2024-q4
 elections:
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-mayor.abif
+  contestid: 18
   desc: MAYOR
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -15,6 +16,7 @@ elections:
   alias: awt:sf2024-mayor
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-1.abif
+  contestid: 23
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 1
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -26,6 +28,7 @@ elections:
   alias: awt:sf2024-member-board-of-supervisors-district-1
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-3.abif
+  contestid: 24
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 3
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -37,6 +40,7 @@ elections:
   alias: awt:sf2024-member-board-of-supervisors-district-3
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-5.abif
+  contestid: 25
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 5
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -48,6 +52,7 @@ elections:
   alias: awt:sf2024-member-board-of-supervisors-district-5
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-7.abif
+  contestid: 26
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 7
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -59,6 +64,7 @@ elections:
   alias: awt:sf2024-member-board-of-supervisors-district-7
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-9.abif
+  contestid: 27
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 9
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -70,6 +76,7 @@ elections:
   alias: awt:sf2024-member-board-of-supervisors-district-9
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-11.abif
+  contestid: 28
   desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 11
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -81,6 +88,7 @@ elections:
   alias: awt:sf2024-member-board-of-supervisors-district-11
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-city-attorney.abif
+  contestid: 19
   desc: CITY ATTORNEY
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -92,6 +100,7 @@ elections:
   alias: awt:sf2024-city-attorney
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-district-attorney.abif
+  contestid: 21
   desc: DISTRICT ATTORNEY
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -103,6 +112,7 @@ elections:
   alias: awt:sf2024-district-attorney
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-sheriff.abif
+  contestid: 22
   desc: SHERIFF
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -114,6 +124,7 @@ elections:
   alias: awt:sf2024-sheriff
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-treasurer.abif
+  contestid: 20
   desc: TREASURER
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
@@ -125,256 +136,304 @@ elections:
   alias: awt:sf2024-treasurer
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-president-and-vice-president.abif
+  contestid: 1
   desc: PRESIDENT AND VICE PRESIDENT
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-senator.abif
+  contestid: 2
   desc: UNITED STATES SENATOR
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-senator-partial-term.abif
+  contestid: 3
   desc: UNITED STATES SENATOR PARTIAL TERM
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-representative-district-2.abif
+  contestid: 4
   desc: UNITED STATES REPRESENTATIVE, DISTRICT 2
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-representative-district-11.abif
+  contestid: 5
   desc: UNITED STATES REPRESENTATIVE, DISTRICT 11
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-representative-district-12.abif
+  contestid: 6
   desc: UNITED STATES REPRESENTATIVE, DISTRICT 12
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-representative-district-15.abif
+  contestid: 7
   desc: UNITED STATES REPRESENTATIVE, DISTRICT 15
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-state-senator-district-7.abif
+  contestid: 8
   desc: STATE SENATOR, DISTRICT 7
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-state-senator-district-11.abif
+  contestid: 9
   desc: STATE SENATOR, DISTRICT 11
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-state-assembly-member-district-12.abif
+  contestid: 10
   desc: STATE ASSEMBLY MEMBER, DISTRICT 12
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-state-assembly-member-district-17.abif
+  contestid: 11
   desc: STATE ASSEMBLY MEMBER, DISTRICT 17
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-state-assembly-member-district-18.abif
+  contestid: 12
   desc: STATE ASSEMBLY MEMBER, DISTRICT 18
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-state-assembly-member-district-19.abif
+  contestid: 13
   desc: STATE ASSEMBLY MEMBER, DISTRICT 19
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-education.abif
+  contestid: 14
   desc: MEMBER, BOARD OF EDUCATION
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-trustee-community-college-board.abif
+  contestid: 15
   desc: TRUSTEE, COMMUNITY COLLEGE BOARD
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-bart-board-of-directors-district-7.abif
+  contestid: 16
   desc: BART BOARD OF DIRECTORS, DISTRICT 7
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-bart-board-of-directors-district-9.abif
+  contestid: 17
   desc: BART BOARD OF DIRECTORS, DISTRICT 9
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-2.abif
+  contestid: 29
   desc: PROPOSITION 2
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-3.abif
+  contestid: 30
   desc: PROPOSITION 3
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-4.abif
+  contestid: 31
   desc: PROPOSITION 4
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-5.abif
+  contestid: 32
   desc: PROPOSITION 5
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-6.abif
+  contestid: 33
   desc: PROPOSITION 6
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-32.abif
+  contestid: 34
   desc: PROPOSITION 32
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-33.abif
+  contestid: 35
   desc: PROPOSITION 33
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-34.abif
+  contestid: 36
   desc: PROPOSITION 34
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-35.abif
+  contestid: 37
   desc: PROPOSITION 35
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-proposition-36.abif
+  contestid: 38
   desc: PROPOSITION 36
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-a.abif
+  contestid: 39
   desc: MEASURE A
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-b.abif
+  contestid: 40
   desc: MEASURE B
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-c.abif
+  contestid: 41
   desc: MEASURE C
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-d.abif
+  contestid: 42
   desc: MEASURE D
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-e.abif
+  contestid: 43
   desc: MEASURE E
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-f.abif
+  contestid: 44
   desc: MEASURE F
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-g.abif
+  contestid: 45
   desc: MEASURE G
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-h.abif
+  contestid: 46
   desc: MEASURE H
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-i.abif
+  contestid: 47
   desc: MEASURE I
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-j.abif
+  contestid: 48
   desc: MEASURE J
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-k.abif
+  contestid: 49
   desc: MEASURE K
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-l.abif
+  contestid: 50
   desc: MEASURE L
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-m.abif
+  contestid: 51
   desc: MEASURE M
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-n.abif
+  contestid: 52
   desc: MEASURE N
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-measure-o.abif
+  contestid: 53
   desc: MEASURE O
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
 localcopy: CVR_Export_20241202143051.zip
+srcfmt: sfjson
 download_subdir: downloads/california
 abifloc_subdir: primary/sfelections.org/CVR_Export_20241202143051
+generated_by: abiftool 0.35.0.dev0+g41bcb6b
+inputs:
+  CVR_Export_20241202143051.zip:
+    downloaded: 2025-07-20T22:37:25Z
+    sha256: 063261ddc32a8cb6bebb40ed78354da54252c58f5f07d277dd42714d2d47efc7
