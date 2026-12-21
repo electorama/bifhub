@@ -1,0 +1,56 @@
+schema: elsrc-0.33
+provenance: abiftool-electorama
+batch: revision-9d3a114
+elections:
+- source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/mock-elections/tennessee-example-simple.abif
+  localcopy: tennessee-example-simple.abif
+  abifloc: tennessee-example-simple.abif
+  desc: Simple example (Tennessee capitol)
+  id: TNexample
+  alias: awt:TNexample
+- source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/mock-elections/tennessee-example-STAR.abif
+  localcopy: tennessee-example-STAR.abif
+  abifloc: tennessee-example-STAR.abif
+  desc: Tennessee example with STAR voting (Tennessee capitol)
+  id: TNexampleSTAR
+  alias: awt:TNexampleSTAR
+- source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/mock-elections/tennessee-example-STAR-score-difference.abif
+  localcopy: tennessee-example-STAR-score-difference.abif
+  abifloc: tennessee-example-STAR-score-difference.abif
+  desc: Modified Tennessee example with differing results
+  id: TNexampleSTARdiff
+  alias: awt:TNexampleSTARdiff
+- source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/commasep/jman722-example.abif
+  localcopy: jman722-example.abif
+  abifloc: jman722-example.abif
+  desc: Comma-separated ratings posted to Reddit by /u/jman722 in 2021
+  id: commaSeparated2021
+  alias: awt:commaSeparated2021
+- source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/mock-elections/tennessee-example-irv-tie.abif
+  localcopy: tennessee-example-irv-tie.abif
+  abifloc: tennessee-example-irv-tie.abif
+  desc: A modified version of the Tennessee example which demonstrates an IRV tie
+  id: TNexampleTie
+  alias: awt:TNexampleTie
+source_repo: https://github.com/electorama/abiftool.git
+source_commit: 9d3a1147f45ebeeeaaa608b92990279351fe41d0
+srcfmt: abif
+download_subdir: downloads/abiftool-electorama/revision-9d3a114
+abifloc_subdir: example/abiftool-electorama/revision-9d3a114
+generated_by: abiftool 0.35.0.dev0+g41bcb6b
+inputs:
+  jman722-example.abif:
+    downloaded: 2026-12-21T00:35:37Z
+    sha256: cec0538791f5a02aa189ee2a02f991ba69e0f4fbf606ea7e3d8cb850bd4461f8
+  tennessee-example-STAR-score-difference.abif:
+    downloaded: 2026-12-21T00:35:37Z
+    sha256: 64fc619441f6ca1ce6d07336beb0d625df1683c3461c4e3aa0345d53c0ab73ff
+  tennessee-example-STAR.abif:
+    downloaded: 2026-12-21T00:35:37Z
+    sha256: 7044cbbd2e1eb5669dfd5274124be5a6be5c4a27b20b326747721cb310b54a07
+  tennessee-example-irv-tie.abif:
+    downloaded: 2026-12-21T00:35:37Z
+    sha256: 96e95b16b377a8cc7c61973b236c4fa506e1364ce391b0225a42a68cda269a39
+  tennessee-example-simple.abif:
+    downloaded: 2026-12-21T00:35:36Z
+    sha256: d26b745c19b0182ad73b278307c17321777a0ea9f77760bca4c43f56118b4504

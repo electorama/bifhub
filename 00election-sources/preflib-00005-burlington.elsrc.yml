@@ -16,6 +16,8 @@ elections:
   metaurls:
   - url: https://www.preflib.org/dataset/00005
     roles: [download_page]
+  id: Burl2009
+  alias: awt:Burl2009
 source_repo: https://github.com/PrefLib/PrefLib-Data.git
 source_commit: 03f5a88df70668ea0ab30062562fd57bf721d360
 srcfmt: preflib

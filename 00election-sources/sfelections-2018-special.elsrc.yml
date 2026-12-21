@@ -12,6 +12,8 @@ elections:
   desc: ''
   metaurls:
   - https://sfelections.org/results/20180605w/detail.html
+  id: sf2018special
+  alias: awt:sf2018special
 srcfmt: sftxt
 download_subdir: downloads/california
 abifloc_subdir: primary/sfelections.org/election-2018-06-05-special-mayor
