@@ -9,6 +9,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-us-senate
+  alias: awt:alaska-2026-us-senate
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-us-house.abif
   contestid: 7
@@ -16,6 +18,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-us-house
+  alias: awt:alaska-2026-us-house
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-governor-lieutenant-governor.abif
   contestid: 5
@@ -23,6 +27,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-governor-lieutenant-governor
+  alias: awt:alaska-2026-governor-lieutenant-governor
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-a.abif
   contestid: 8
@@ -30,6 +36,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-a
+  alias: awt:alaska-2026-senate-district-a
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-c.abif
   contestid: 10
@@ -37,6 +45,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-c
+  alias: awt:alaska-2026-senate-district-c
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-e.abif
   contestid: 12
@@ -44,6 +54,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-e
+  alias: awt:alaska-2026-senate-district-e
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-g.abif
   contestid: 14
@@ -51,6 +63,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-g
+  alias: awt:alaska-2026-senate-district-g
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-i.abif
   contestid: 16
@@ -58,6 +72,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-i
+  alias: awt:alaska-2026-senate-district-i
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-k.abif
   contestid: 18
@@ -65,6 +81,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-k
+  alias: awt:alaska-2026-senate-district-k
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-m.abif
   contestid: 20
@@ -72,6 +90,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-m
+  alias: awt:alaska-2026-senate-district-m
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-o.abif
   contestid: 22
@@ -79,6 +99,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-o
+  alias: awt:alaska-2026-senate-district-o
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-q.abif
   contestid: 24
@@ -86,6 +108,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-q
+  alias: awt:alaska-2026-senate-district-q
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-s.abif
   contestid: 26
@@ -93,6 +117,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-senate-district-s
+  alias: awt:alaska-2026-senate-district-s
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-1.abif
   contestid: 28
@@ -100,6 +126,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-1
+  alias: awt:alaska-2026-house-district-1
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-2.abif
   contestid: 29
@@ -107,6 +135,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-2
+  alias: awt:alaska-2026-house-district-2
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-3.abif
   contestid: 30
@@ -114,6 +144,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-3
+  alias: awt:alaska-2026-house-district-3
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-4.abif
   contestid: 31
@@ -121,6 +153,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-4
+  alias: awt:alaska-2026-house-district-4
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-5.abif
   contestid: 32
@@ -128,6 +162,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-5
+  alias: awt:alaska-2026-house-district-5
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-6.abif
   contestid: 33
@@ -135,6 +171,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-6
+  alias: awt:alaska-2026-house-district-6
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-7.abif
   contestid: 34
@@ -142,6 +180,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-7
+  alias: awt:alaska-2026-house-district-7
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-8.abif
   contestid: 35
@@ -149,6 +189,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-8
+  alias: awt:alaska-2026-house-district-8
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-9.abif
   contestid: 36
@@ -156,6 +198,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-9
+  alias: awt:alaska-2026-house-district-9
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-10.abif
   contestid: 37
@@ -163,6 +207,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-10
+  alias: awt:alaska-2026-house-district-10
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-11.abif
   contestid: 38
@@ -170,6 +216,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-11
+  alias: awt:alaska-2026-house-district-11
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-12.abif
   contestid: 39
@@ -177,6 +225,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-12
+  alias: awt:alaska-2026-house-district-12
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-13.abif
   contestid: 40
@@ -184,6 +234,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-13
+  alias: awt:alaska-2026-house-district-13
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-14.abif
   contestid: 41
@@ -191,6 +243,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-14
+  alias: awt:alaska-2026-house-district-14
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-15.abif
   contestid: 42
@@ -198,6 +252,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-15
+  alias: awt:alaska-2026-house-district-15
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-16.abif
   contestid: 43
@@ -205,6 +261,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-16
+  alias: awt:alaska-2026-house-district-16
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-17.abif
   contestid: 44
@@ -212,6 +270,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-17
+  alias: awt:alaska-2026-house-district-17
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-18.abif
   contestid: 45
@@ -219,6 +279,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-18
+  alias: awt:alaska-2026-house-district-18
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-19.abif
   contestid: 46
@@ -226,6 +288,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-19
+  alias: awt:alaska-2026-house-district-19
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-20.abif
   contestid: 47
@@ -233,6 +297,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-20
+  alias: awt:alaska-2026-house-district-20
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-21.abif
   contestid: 48
@@ -240,6 +306,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-21
+  alias: awt:alaska-2026-house-district-21
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-22.abif
   contestid: 49
@@ -247,6 +315,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-22
+  alias: awt:alaska-2026-house-district-22
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-23.abif
   contestid: 50
@@ -254,6 +324,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-23
+  alias: awt:alaska-2026-house-district-23
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-24.abif
   contestid: 51
@@ -261,6 +333,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-24
+  alias: awt:alaska-2026-house-district-24
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-25.abif
   contestid: 52
@@ -268,6 +342,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-25
+  alias: awt:alaska-2026-house-district-25
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-26.abif
   contestid: 53
@@ -275,6 +351,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-26
+  alias: awt:alaska-2026-house-district-26
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-27.abif
   contestid: 54
@@ -282,6 +360,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-27
+  alias: awt:alaska-2026-house-district-27
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-28.abif
   contestid: 55
@@ -289,6 +369,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-28
+  alias: awt:alaska-2026-house-district-28
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-29.abif
   contestid: 56
@@ -296,6 +378,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-29
+  alias: awt:alaska-2026-house-district-29
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-30.abif
   contestid: 57
@@ -303,6 +387,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-30
+  alias: awt:alaska-2026-house-district-30
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-31.abif
   contestid: 58
@@ -310,6 +396,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-31
+  alias: awt:alaska-2026-house-district-31
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-32.abif
   contestid: 59
@@ -317,6 +405,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-32
+  alias: awt:alaska-2026-house-district-32
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-33.abif
   contestid: 60
@@ -324,6 +414,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-33
+  alias: awt:alaska-2026-house-district-33
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-34.abif
   contestid: 61
@@ -331,6 +423,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-34
+  alias: awt:alaska-2026-house-district-34
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-35.abif
   contestid: 62
@@ -338,6 +432,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-35
+  alias: awt:alaska-2026-house-district-35
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-36.abif
   contestid: 63
@@ -345,6 +441,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-36
+  alias: awt:alaska-2026-house-district-36
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-37.abif
   contestid: 64
@@ -352,6 +450,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-37
+  alias: awt:alaska-2026-house-district-37
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-38.abif
   contestid: 65
@@ -359,6 +459,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-38
+  alias: awt:alaska-2026-house-district-38
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-39.abif
   contestid: 66
@@ -366,6 +468,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-39
+  alias: awt:alaska-2026-house-district-39
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-40.abif
   contestid: 67
@@ -373,6 +477,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-house-district-40
+  alias: awt:alaska-2026-house-district-40
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-bm-2-24eseg.abif
   contestid: 68
@@ -380,6 +486,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-bm-2-24eseg
+  alias: awt:alaska-2026-bm-2-24eseg
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-bm-3-25uscv.abif
   contestid: 69
@@ -387,6 +495,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-bm-3-25uscv
+  alias: awt:alaska-2026-bm-3-25uscv
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-supreme-court-pate.abif
   contestid: 71
@@ -394,6 +504,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-supreme-court-pate
+  alias: awt:alaska-2026-supreme-court-pate
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-carpeneti.abif
   contestid: 80
@@ -401,6 +513,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd1-carpeneti
+  alias: awt:alaska-2026-superior-court-jd1-carpeneti
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-doty.abif
   contestid: 81
@@ -408,6 +522,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd1-doty
+  alias: awt:alaska-2026-superior-court-jd1-doty
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-lybrand.abif
   contestid: 82
@@ -415,6 +531,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd1-lybrand
+  alias: awt:alaska-2026-superior-court-jd1-lybrand
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd2-roghair.abif
   contestid: 88
@@ -422,6 +540,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd2-roghair
+  alias: awt:alaska-2026-superior-court-jd2-roghair
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-hartz.abif
   contestid: 91
@@ -429,6 +549,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-hartz
+  alias: awt:alaska-2026-superior-court-jd3-hartz
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-lamoureux.abif
   contestid: 92
@@ -436,6 +558,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-lamoureux
+  alias: awt:alaska-2026-superior-court-jd3-lamoureux
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-lawson.abif
   contestid: 93
@@ -443,6 +567,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-lawson
+  alias: awt:alaska-2026-superior-court-jd3-lawson
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-mckenna.abif
   contestid: 94
@@ -450,6 +576,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-mckenna
+  alias: awt:alaska-2026-superior-court-jd3-mckenna
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-nesbett.abif
   contestid: 95
@@ -457,6 +585,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-nesbett
+  alias: awt:alaska-2026-superior-court-jd3-nesbett
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-rankin.abif
   contestid: 96
@@ -464,6 +594,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-rankin
+  alias: awt:alaska-2026-superior-court-jd3-rankin
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-reigh.abif
   contestid: 97
@@ -471,6 +603,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-reigh
+  alias: awt:alaska-2026-superior-court-jd3-reigh
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-wheeles.abif
   contestid: 98
@@ -478,6 +612,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-wheeles
+  alias: awt:alaska-2026-superior-court-jd3-wheeles
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-woodman.abif
   contestid: 99
@@ -485,6 +621,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd3-woodman
+  alias: awt:alaska-2026-superior-court-jd3-woodman
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-darnall.abif
   contestid: 116
@@ -492,6 +630,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-district-court-jd3-darnall
+  alias: awt:alaska-2026-district-court-jd3-darnall
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-fallon.abif
   contestid: 117
@@ -499,6 +639,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-district-court-jd3-fallon
+  alias: awt:alaska-2026-district-court-jd3-fallon
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-traini.abif
   contestid: 118
@@ -506,6 +648,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-district-court-jd3-traini
+  alias: awt:alaska-2026-district-court-jd3-traini
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-peters.abif
   contestid: 129
@@ -513,6 +657,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd4-peters
+  alias: awt:alaska-2026-superior-court-jd4-peters
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-schwalm.abif
   contestid: 130
@@ -520,6 +666,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd4-schwalm
+  alias: awt:alaska-2026-superior-court-jd4-schwalm
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-welch.abif
   contestid: 131
@@ -527,6 +675,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-superior-court-jd4-welch
+  alias: awt:alaska-2026-superior-court-jd4-welch
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd4-seekins.abif
   contestid: 140
@@ -534,6 +684,8 @@ elections:
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  id: alaska-2026-district-court-jd4-seekins
+  alias: awt:alaska-2026-district-court-jd4-seekins
 srcfmt: sfjson
 localcopy: CVR_Export.zip
 download_subdir: downloads/alaska/2026-11-03

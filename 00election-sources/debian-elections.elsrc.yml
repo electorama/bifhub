@@ -10,6 +10,8 @@ elections:
   - url: https://www.debian.org/vote/2024/vote_001
     roles: [download_page]
   - https://www.debian.org/vote/
+  id: DPL2024
+  alias: awt:DPL2024
 - source_url: https://www.debian.org/vote/2023/vote_001_tally.txt
   localcopy: 2023/vote_001_tally.txt
   abifloc: 2023-vote_001_tally/2023_debian_pl.abif
@@ -18,6 +20,8 @@ elections:
   - url: https://www.debian.org/vote/2023/vote_001
     roles: [download_page]
   - https://www.debian.org/vote/
+  id: DPL2023
+  alias: awt:DPL2023
 - source_url: https://www.debian.org/vote/2022/vote_002_tally.txt
   localcopy: 2022/vote_002_tally.txt
   abifloc: 2022-vote_002_tally/2022_debian_pl.abif
@@ -26,6 +30,8 @@ elections:
   - url: https://www.debian.org/vote/2022/vote_002
     roles: [download_page]
   - https://www.debian.org/vote/
+  id: DPL2022
+  alias: awt:DPL2022
 - source_url: https://www.debian.org/vote/2021/vote_002_tally.txt
   localcopy: 2021/vote_002_tally.txt
   abifloc: 2021-vote_002_tally/2021_debian_general_resolution.abif
@@ -35,6 +41,8 @@ elections:
   - url: https://www.debian.org/vote/2021/vote_002
     roles: [download_page]
   - https://www.debian.org/vote/
+  id: GenResRMS2021
+  alias: awt:GenResRMS2021
 - source_url: https://www.debian.org/vote/2021/vote_001_tally.txt
   localcopy: 2021/vote_001_tally.txt
   abifloc: 2021-vote_001_tally/2021_debian_pl.abif
@@ -43,6 +51,8 @@ elections:
   - url: https://www.debian.org/vote/2021/vote_001
     roles: [download_page]
   - https://www.debian.org/vote/
+  id: DPL2021
+  alias: awt:DPL2021
 - source_url: https://www.debian.org/vote/2020/vote_001_tally.txt
   localcopy: 2020/vote_001_tally.txt
   abifloc: 2020-vote_001_tally/dpl2020.abif
@@ -52,6 +62,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2020
+  alias: awt:DPL2020
 - source_url: https://www.debian.org/vote/2019/vote_001_tally.txt
   localcopy: 2019/vote_001_tally.txt
   abifloc: 2019-vote_001_tally/dpl2019.abif
@@ -61,6 +73,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2019
+  alias: awt:DPL2019
 - source_url: https://www.debian.org/vote/2018/vote_001_tally.txt
   localcopy: 2018/vote_001_tally.txt
   abifloc: 2018-vote_001_tally/dpl2018.abif
@@ -70,6 +84,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2018
+  alias: awt:DPL2018
 - source_url: https://www.debian.org/vote/2017/vote_001_tally.txt
   localcopy: 2017/vote_001_tally.txt
   abifloc: 2017-vote_001_tally/dpl2017.abif
@@ -79,6 +95,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2017
+  alias: awt:DPL2017
 - source_url: https://www.debian.org/vote/2016/vote_001_tally.txt
   localcopy: 2016/vote_001_tally.txt
   abifloc: 2016-vote_001_tally/dpl2016.abif
@@ -88,6 +106,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2016
+  alias: awt:DPL2016
 - source_url: https://www.debian.org/vote/2015/vote_001_tally.txt
   localcopy: 2015/vote_001_tally.txt
   abifloc: 2015-vote_001_tally/dpl2015.abif
@@ -97,6 +117,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2015
+  alias: awt:DPL2015
 - source_url: https://www.debian.org/vote/2014/vote_001_tally.txt
   localcopy: 2014/vote_001_tally.txt
   abifloc: 2014-vote_001_tally/dpl2014.abif
@@ -106,6 +128,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2014
+  alias: awt:DPL2014
 - source_url: https://www.debian.org/vote/2013/vote_001_tally.txt
   localcopy: 2013/vote_001_tally.txt
   abifloc: 2013-vote_001_tally/dpl2013.abif
@@ -115,6 +139,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2013
+  alias: awt:DPL2013
 - source_url: https://www.debian.org/vote/2012/vote_001_tally.txt
   localcopy: 2012/vote_001_tally.txt
   abifloc: 2012-vote_001_tally/dpl2012.abif
@@ -124,6 +150,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2012
+  alias: awt:DPL2012
 - source_url: https://www.debian.org/vote/2011/vote_001_tally.txt
   localcopy: 2011/vote_001_tally.txt
   abifloc: 2011-vote_001_tally/dpl2011.abif
@@ -133,6 +161,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2011
+  alias: awt:DPL2011
 - source_url: https://www.debian.org/vote/2010/vote_001_tally.txt
   localcopy: 2010/vote_001_tally.txt
   abifloc: 2010-vote_001_tally/dpl2010.abif
@@ -142,6 +172,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2010
+  alias: awt:DPL2010
 - source_url: https://www.debian.org/vote/2009/vote_001_tally.txt
   localcopy: 2009/vote_001_tally.txt
   abifloc: 2009-vote_001_tally/dpl2009.abif
@@ -151,6 +183,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2009
+  alias: awt:DPL2009
 - source_url: https://www.debian.org/vote/2008/vote_001_tally.txt
   localcopy: 2008/vote_001_tally.txt
   abifloc: 2008-vote_001_tally/dpl2008.abif
@@ -160,6 +194,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2008
+  alias: awt:DPL2008
 - source_url: https://www.debian.org/vote/2007/vote_001_tally.txt
   localcopy: 2007/vote_001_tally.txt
   abifloc: 2007-vote_001_tally/dpl2007.abif
@@ -169,6 +205,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2007
+  alias: awt:DPL2007
 - source_url: https://www.debian.org/vote/2006/vote_002_tally.txt
   localcopy: 2006/vote_002_tally.txt
   abifloc: 2006-vote_002_tally/dpl2006.abif
@@ -178,6 +216,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2006
+  alias: awt:DPL2006
 - source_url: https://www.debian.org/vote/2005/leader2005_tally.txt
   localcopy: 2005/leader2005_tally.txt
   abifloc: 2005-leader2005_tally/dpl2005.abif
@@ -187,6 +227,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2005
+  alias: awt:DPL2005
 - source_url: https://www.debian.org/vote/2004/leader2004_tally.txt
   localcopy: 2004/leader2004_tally.txt
   abifloc: 2004-leader2004_tally/dpl2004.abif
@@ -196,6 +238,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  id: DPL2004
+  alias: awt:DPL2004
 - source_url: https://www.debian.org/vote/2003/leader2003_tally.txt
   localcopy: 2003/leader2003_tally.txt
   abifloc: 2003-leader2003_tally/2003_debian_pl.abif
@@ -205,6 +249,8 @@ elections:
     roles: [download_page]
   - https://electowiki.org/wiki/2003_Debian_Project_Leader_Election
   - https://www.debian.org/vote/
+  id: DPL2003
+  alias: awt:DPL2003
 - source_url: https://www.debian.org/vote/2002/tally.txt
   localcopy: 2002/tally2002.txt
   abifloc: 2002-tally2002/2002_debian_pl.abif
@@ -213,6 +259,8 @@ elections:
   - url: https://www.debian.org/vote/2002/vote_0001
     roles: [download_page]
   - https://www.debian.org/vote/
+  id: DPL2002
+  alias: awt:DPL2002
 srcfmt: debtally
 download_subdir: downloads/debian-elections
 abifloc_subdir: primary/debian-elections

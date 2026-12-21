@@ -141,6 +141,8 @@ elections:
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  id: sf2024-president-and-vice-president
+  alias: awt:sf2024-president-and-vice-president
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-senator.abif
   contestid: 2
@@ -148,6 +150,8 @@ elections:
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  id: sf2024-united-states-senator
+  alias: awt:sf2024-united-states-senator
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-senator-partial-term.abif
   contestid: 3
@@ -155,6 +159,8 @@ elections:
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  id: sf2024-united-states-senator-partial-term
+  alias: awt:sf2024-united-states-senator-partial-term
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-representative-district-2.abif
   contestid: 4
@@ -169,6 +175,8 @@ elections:
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  id: sf2024-united-states-representative-district-11
+  alias: awt:sf2024-united-states-representative-district-11
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-representative-district-12.abif
   contestid: 6
@@ -183,6 +191,8 @@ elections:
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  id: sf2024-united-states-representative-district-15
+  alias: awt:sf2024-united-states-representative-district-15
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-state-senator-district-7.abif
   contestid: 8

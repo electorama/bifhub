@@ -17,6 +17,8 @@ elections:
   desc: 2025 St. Louis MAYOR contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+  id: stl-2025-mayor
+  alias: awt:stl-2025-mayor
 - source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
   abifloc: stl-2025-comptroller.abif
   contestid: 2
@@ -26,6 +28,8 @@ elections:
   desc: 2025 St. Louis COMPTROLLER contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+  id: stl-2025-comptroller
+  alias: awt:stl-2025-comptroller
 - source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
   abifloc: stl-2025-alderman-ward3.abif
   contestid: 3
@@ -35,6 +39,8 @@ elections:
   desc: 2025 St. Louis ALDERMAN - WARD 3 contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+  id: stl-2025-alderman-ward3
+  alias: awt:stl-2025-alderman-ward3
 - source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
   abifloc: stl-2025-alderman-ward11.abif
   contestid: 4
@@ -44,6 +50,8 @@ elections:
   desc: 2025 St. Louis ALDERMAN - WARD 11 contest
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+  id: stl-2025-alderman-ward11
+  alias: awt:stl-2025-alderman-ward11
 source_repo: https://github.com/ranked-vote/approval.vote.git
 source_commit: 6d822032dacc584fad8115a034a7236d63dc9a63
 srcfmt: stlcvr

@@ -9,6 +9,8 @@ elections:
   metaurls:
   - url: https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
     roles: [download_page]
+  id: TNexampleScores
+  alias: awt:TNexampleScores
 source_repo: https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
 download_subdir: downloads/tenn-example-github-gist
 srcfmt: abif
