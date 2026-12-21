@@ -9,9 +9,11 @@ elections:
   - 20180627_masterlookup.txt
   - 20180627_ballotimage.txt
   abifloc: sf2018special-mayor.abif
-  desc: ''
+  desc: Electoral results from the San Francisco special election for mayor in 2018.
   metaurls:
   - https://sfelections.org/results/20180605w/detail.html
+  title: Mayor (San Francisco, CA; 2018 Special Election)
+  tags: 2018, RCV, SF, CA, SF_mayor, SanFrancisco_CA, actual, government, USA, mayor
   id: sf2018special
   alias: awt:sf2018special
 srcfmt: sftxt

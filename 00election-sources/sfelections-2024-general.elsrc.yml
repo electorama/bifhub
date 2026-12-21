@@ -5,160 +5,166 @@ elections:
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-mayor.abif
   contestid: 18
-  desc: MAYOR
+  desc: MAYOR. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-mayor
   title: MAYOR
-  tags: sf2024, actual, CA, USA, government, 2024, mayor, featured
+  tags: sf2024, actual, SF, CA, USA, government, 2024, mayor, featured
   abif_filename: localabif/california/sf2024-mayor.abif
   alias: awt:sf2024-mayor
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-1.abif
   contestid: 23
-  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 1
+  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 1. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-member-board-of-supervisors-district-1
   title: MEMBER, BOARD OF SUPERVISORS, DISTRICT 1
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-member-board-of-supervisors-district-1.abif
   alias: awt:sf2024-member-board-of-supervisors-district-1
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-3.abif
   contestid: 24
-  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 3
+  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 3. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-member-board-of-supervisors-district-3
   title: MEMBER, BOARD OF SUPERVISORS, DISTRICT 3
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-member-board-of-supervisors-district-3.abif
   alias: awt:sf2024-member-board-of-supervisors-district-3
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-5.abif
   contestid: 25
-  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 5
+  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 5. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-member-board-of-supervisors-district-5
   title: MEMBER, BOARD OF SUPERVISORS, DISTRICT 5
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-member-board-of-supervisors-district-5.abif
   alias: awt:sf2024-member-board-of-supervisors-district-5
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-7.abif
   contestid: 26
-  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 7
+  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 7. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-member-board-of-supervisors-district-7
   title: MEMBER, BOARD OF SUPERVISORS, DISTRICT 7
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-member-board-of-supervisors-district-7.abif
   alias: awt:sf2024-member-board-of-supervisors-district-7
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-9.abif
   contestid: 27
-  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 9
+  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 9. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-member-board-of-supervisors-district-9
   title: MEMBER, BOARD OF SUPERVISORS, DISTRICT 9
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-member-board-of-supervisors-district-9.abif
   alias: awt:sf2024-member-board-of-supervisors-district-9
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-member-board-of-supervisors-district-11.abif
   contestid: 28
-  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 11
+  desc: MEMBER, BOARD OF SUPERVISORS, DISTRICT 11. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-member-board-of-supervisors-district-11
   title: MEMBER, BOARD OF SUPERVISORS, DISTRICT 11
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-member-board-of-supervisors-district-11.abif
   alias: awt:sf2024-member-board-of-supervisors-district-11
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-city-attorney.abif
   contestid: 19
-  desc: CITY ATTORNEY
+  desc: CITY ATTORNEY. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-city-attorney
   title: CITY ATTORNEY
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-city-attorney.abif
   alias: awt:sf2024-city-attorney
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-district-attorney.abif
   contestid: 21
-  desc: DISTRICT ATTORNEY
+  desc: DISTRICT ATTORNEY. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-district-attorney
   title: DISTRICT ATTORNEY
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-district-attorney.abif
   alias: awt:sf2024-district-attorney
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-sheriff.abif
   contestid: 22
-  desc: SHERIFF
+  desc: SHERIFF. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-sheriff
   title: SHERIFF
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-sheriff.abif
   alias: awt:sf2024-sheriff
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-treasurer.abif
   contestid: 20
-  desc: TREASURER
+  desc: TREASURER. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
   id: sf2024-treasurer
   title: TREASURER
-  tags: sf2024, actual, CA, USA, government
+  tags: 2024, sf2024, actual, SF, CA, USA, government
   abif_filename: localabif/california/sf2024-treasurer.abif
   alias: awt:sf2024-treasurer
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-president-and-vice-president.abif
   contestid: 1
-  desc: PRESIDENT AND VICE PRESIDENT
+  desc: PRESIDENT AND VICE PRESIDENT. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  title: PRESIDENT AND VICE PRESIDENT
+  tags: 2024, sf2024, actual, CA, USA, government, federal, potus
   id: sf2024-president-and-vice-president
   alias: awt:sf2024-president-and-vice-president
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-senator.abif
   contestid: 2
-  desc: UNITED STATES SENATOR
+  desc: UNITED STATES SENATOR. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  title: UNITED STATES SENATOR
+  tags: 2024, sf2024, actual, CA, USA, government, federal, senate
   id: sf2024-united-states-senator
   alias: awt:sf2024-united-states-senator
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-senator-partial-term.abif
   contestid: 3
-  desc: UNITED STATES SENATOR PARTIAL TERM
+  desc: UNITED STATES SENATOR PARTIAL TERM. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  title: UNITED STATES SENATOR PARTIAL TERM
+  tags: 2024, sf2024, actual, CA, USA, government, federal, senate
   id: sf2024-united-states-senator-partial-term
   alias: awt:sf2024-united-states-senator-partial-term
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
@@ -171,10 +177,12 @@ elections:
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-representative-district-11.abif
   contestid: 5
-  desc: UNITED STATES REPRESENTATIVE, DISTRICT 11
+  desc: UNITED STATES REPRESENTATIVE, DISTRICT 11. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  title: UNITED STATES REPRESENTATIVE, DISTRICT 11
+  tags: 2024, sf2024, actual, CA, USA, government, federal, house
   id: sf2024-united-states-representative-district-11
   alias: awt:sf2024-united-states-representative-district-11
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
@@ -187,10 +195,12 @@ elections:
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip
   abifloc: sf2024-united-states-representative-district-15.abif
   contestid: 7
-  desc: UNITED STATES REPRESENTATIVE, DISTRICT 15
+  desc: UNITED STATES REPRESENTATIVE, DISTRICT 15. Derived from SF Elections 2024 CVR data.
   metaurls:
   - url: https://sfelections.org/results/20241105w/detail.html
     roles: [download_page]
+  title: UNITED STATES REPRESENTATIVE, DISTRICT 15
+  tags: 2024, sf2024, actual, CA, USA, government, federal, house
   id: sf2024-united-states-representative-district-15
   alias: awt:sf2024-united-states-representative-district-15
 - source_url: https://www.sfelections.org/results/20241105/data/20241203/CVR_Export_20241202143051.zip

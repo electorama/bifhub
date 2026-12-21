@@ -14,9 +14,11 @@ elections:
   official_results_url: https://www.stlouis-mo.gov/government/departments/board-election-commissioners/documents/election-results/upload/Mar25-Final-Official-Results.pdf
   electowiki_url: https://electowiki.org/wiki/2025_St._Louis_mayoral_election
   ext_url_01: https://approval.vote/report/us/mo/st_louis/2025/03/mayor
-  desc: 2025 St. Louis MAYOR contest
+  desc: 2025 St. Louis mayoral election using approval voting.
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+  title: St. Louis 2025 Mayoral Election
+  tags: actual, MO, USA, government, approval, featured, 2025
   id: stl-2025-mayor
   alias: awt:stl-2025-mayor
 - source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
@@ -25,9 +27,11 @@ elections:
   election_name: 2025 St. Louis Primary Election
   election_date: '2025-03-04'
   jurisdiction: St. Louis, Missouri
-  desc: 2025 St. Louis COMPTROLLER contest
+  desc: 2025 St. Louis comptroller election using approval voting.
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+  title: St. Louis 2025 Comptroller Election
+  tags: actual, MO, USA, government, approval, 2025
   id: stl-2025-comptroller
   alias: awt:stl-2025-comptroller
 - source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
@@ -36,9 +40,11 @@ elections:
   election_name: 2025 St. Louis Primary Election
   election_date: '2025-03-04'
   jurisdiction: St. Louis, Missouri
-  desc: 2025 St. Louis ALDERMAN - WARD 3 contest
+  desc: 2025 St. Louis aldermanic election for Ward 3 using approval voting.
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+  title: St. Louis 2025 Alderman, Ward 3
+  tags: actual, MO, USA, government, approval, 2025
   id: stl-2025-alderman-ward3
   alias: awt:stl-2025-alderman-ward3
 - source_url: https://raw.githubusercontent.com/ranked-vote/approval.vote/6d822032dacc584fad8115a034a7236d63dc9a63/cvr/st-louis/data/CVRExport-8-27-2025.zip
@@ -47,9 +53,11 @@ elections:
   election_name: 2025 St. Louis Primary Election
   election_date: '2025-03-04'
   jurisdiction: St. Louis, Missouri
-  desc: 2025 St. Louis ALDERMAN - WARD 11 contest
+  desc: 2025 St. Louis aldermanic election for Ward 11 using approval voting.
   metaurls:
   - https://github.com/fsargent/approval-vote/tree/main/cvr/st-louis
+  title: St. Louis 2025 Alderman, Ward 11
+  tags: actual, MO, USA, government, approval, 2025
   id: stl-2025-alderman-ward11
   alias: awt:stl-2025-alderman-ward11
 source_repo: https://github.com/ranked-vote/approval.vote.git

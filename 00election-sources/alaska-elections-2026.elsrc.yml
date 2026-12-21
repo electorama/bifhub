@@ -5,685 +5,837 @@ elections:
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-us-senate.abif
   contestid: 6
-  desc: Alaska 2026 General Election (November 3, 2026) - U.S. Senator
+  desc: U.S. Senator in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: U.S. Senator
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-us-senate
   alias: awt:alaska-2026-us-senate
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-us-house.abif
   contestid: 7
-  desc: Alaska 2026 General Election (November 3, 2026) - U.S. Representative
+  desc: U.S. Representative in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: U.S. Representative
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-us-house
   alias: awt:alaska-2026-us-house
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-governor-lieutenant-governor.abif
   contestid: 5
-  desc: Alaska 2026 General Election (November 3, 2026) - Governor / Lieutenant Governor
+  desc: Governor / Lieutenant Governor in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Governor / Lieutenant Governor
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-governor-lieutenant-governor
   alias: awt:alaska-2026-governor-lieutenant-governor
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-a.abif
   contestid: 8
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District A
+  desc: Senate District A in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District A
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-a
   alias: awt:alaska-2026-senate-district-a
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-c.abif
   contestid: 10
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District C
+  desc: Senate District C in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District C
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-c
   alias: awt:alaska-2026-senate-district-c
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-e.abif
   contestid: 12
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District E
+  desc: Senate District E in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District E
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-e
   alias: awt:alaska-2026-senate-district-e
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-g.abif
   contestid: 14
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District G
+  desc: Senate District G in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District G
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-g
   alias: awt:alaska-2026-senate-district-g
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-i.abif
   contestid: 16
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District I
+  desc: Senate District I in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District I
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-i
   alias: awt:alaska-2026-senate-district-i
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-k.abif
   contestid: 18
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District K
+  desc: Senate District K in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District K
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-k
   alias: awt:alaska-2026-senate-district-k
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-m.abif
   contestid: 20
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District M
+  desc: Senate District M in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District M
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-m
   alias: awt:alaska-2026-senate-district-m
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-o.abif
   contestid: 22
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District O
+  desc: Senate District O in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District O
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-o
   alias: awt:alaska-2026-senate-district-o
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-q.abif
   contestid: 24
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District Q
+  desc: Senate District Q in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District Q
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-q
   alias: awt:alaska-2026-senate-district-q
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-senate-district-s.abif
   contestid: 26
-  desc: Alaska 2026 General Election (November 3, 2026) - Senate District S
+  desc: Senate District S in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Senate District S
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-senate-district-s
   alias: awt:alaska-2026-senate-district-s
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-1.abif
   contestid: 28
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 1
+  desc: House District 1 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 1
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-1
   alias: awt:alaska-2026-house-district-1
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-2.abif
   contestid: 29
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 2
+  desc: House District 2 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 2
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-2
   alias: awt:alaska-2026-house-district-2
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-3.abif
   contestid: 30
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 3
+  desc: House District 3 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 3
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-3
   alias: awt:alaska-2026-house-district-3
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-4.abif
   contestid: 31
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 4
+  desc: House District 4 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 4
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-4
   alias: awt:alaska-2026-house-district-4
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-5.abif
   contestid: 32
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 5
+  desc: House District 5 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 5
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-5
   alias: awt:alaska-2026-house-district-5
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-6.abif
   contestid: 33
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 6
+  desc: House District 6 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 6
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-6
   alias: awt:alaska-2026-house-district-6
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-7.abif
   contestid: 34
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 7
+  desc: House District 7 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 7
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-7
   alias: awt:alaska-2026-house-district-7
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-8.abif
   contestid: 35
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 8
+  desc: House District 8 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 8
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-8
   alias: awt:alaska-2026-house-district-8
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-9.abif
   contestid: 36
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 9
+  desc: House District 9 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 9
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-9
   alias: awt:alaska-2026-house-district-9
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-10.abif
   contestid: 37
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 10
+  desc: House District 10 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 10
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-10
   alias: awt:alaska-2026-house-district-10
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-11.abif
   contestid: 38
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 11
+  desc: House District 11 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 11
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-11
   alias: awt:alaska-2026-house-district-11
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-12.abif
   contestid: 39
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 12
+  desc: House District 12 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 12
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-12
   alias: awt:alaska-2026-house-district-12
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-13.abif
   contestid: 40
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 13
+  desc: House District 13 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 13
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-13
   alias: awt:alaska-2026-house-district-13
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-14.abif
   contestid: 41
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 14
+  desc: House District 14 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 14
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-14
   alias: awt:alaska-2026-house-district-14
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-15.abif
   contestid: 42
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 15
+  desc: House District 15 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 15
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-15
   alias: awt:alaska-2026-house-district-15
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-16.abif
   contestid: 43
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 16
+  desc: House District 16 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 16
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-16
   alias: awt:alaska-2026-house-district-16
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-17.abif
   contestid: 44
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 17
+  desc: House District 17 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 17
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-17
   alias: awt:alaska-2026-house-district-17
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-18.abif
   contestid: 45
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 18
+  desc: House District 18 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 18
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-18
   alias: awt:alaska-2026-house-district-18
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-19.abif
   contestid: 46
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 19
+  desc: House District 19 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 19
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-19
   alias: awt:alaska-2026-house-district-19
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-20.abif
   contestid: 47
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 20
+  desc: House District 20 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 20
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-20
   alias: awt:alaska-2026-house-district-20
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-21.abif
   contestid: 48
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 21
+  desc: House District 21 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 21
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-21
   alias: awt:alaska-2026-house-district-21
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-22.abif
   contestid: 49
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 22
+  desc: House District 22 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 22
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-22
   alias: awt:alaska-2026-house-district-22
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-23.abif
   contestid: 50
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 23
+  desc: House District 23 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 23
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-23
   alias: awt:alaska-2026-house-district-23
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-24.abif
   contestid: 51
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 24
+  desc: House District 24 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 24
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-24
   alias: awt:alaska-2026-house-district-24
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-25.abif
   contestid: 52
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 25
+  desc: House District 25 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 25
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-25
   alias: awt:alaska-2026-house-district-25
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-26.abif
   contestid: 53
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 26
+  desc: House District 26 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 26
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-26
   alias: awt:alaska-2026-house-district-26
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-27.abif
   contestid: 54
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 27
+  desc: House District 27 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 27
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-27
   alias: awt:alaska-2026-house-district-27
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-28.abif
   contestid: 55
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 28
+  desc: House District 28 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 28
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-28
   alias: awt:alaska-2026-house-district-28
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-29.abif
   contestid: 56
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 29
+  desc: House District 29 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 29
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-29
   alias: awt:alaska-2026-house-district-29
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-30.abif
   contestid: 57
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 30
+  desc: House District 30 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 30
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-30
   alias: awt:alaska-2026-house-district-30
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-31.abif
   contestid: 58
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 31
+  desc: House District 31 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 31
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-31
   alias: awt:alaska-2026-house-district-31
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-32.abif
   contestid: 59
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 32
+  desc: House District 32 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 32
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-32
   alias: awt:alaska-2026-house-district-32
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-33.abif
   contestid: 60
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 33
+  desc: House District 33 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 33
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-33
   alias: awt:alaska-2026-house-district-33
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-34.abif
   contestid: 61
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 34
+  desc: House District 34 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 34
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-34
   alias: awt:alaska-2026-house-district-34
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-35.abif
   contestid: 62
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 35
+  desc: House District 35 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 35
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-35
   alias: awt:alaska-2026-house-district-35
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-36.abif
   contestid: 63
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 36
+  desc: House District 36 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 36
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-36
   alias: awt:alaska-2026-house-district-36
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-37.abif
   contestid: 64
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 37
+  desc: House District 37 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 37
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-37
   alias: awt:alaska-2026-house-district-37
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-38.abif
   contestid: 65
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 38
+  desc: House District 38 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 38
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-38
   alias: awt:alaska-2026-house-district-38
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-39.abif
   contestid: 66
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 39
+  desc: House District 39 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 39
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-39
   alias: awt:alaska-2026-house-district-39
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-house-district-40.abif
   contestid: 67
-  desc: Alaska 2026 General Election (November 3, 2026) - House District 40
+  desc: House District 40 in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: House District 40
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-house-district-40
   alias: awt:alaska-2026-house-district-40
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-bm-2-24eseg.abif
   contestid: 68
-  desc: Alaska 2026 General Election (November 3, 2026) - BM#2 24ESEG
+  desc: BM#2 24ESEG in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: BM#2 24ESEG
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-bm-2-24eseg
   alias: awt:alaska-2026-bm-2-24eseg
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-bm-3-25uscv.abif
   contestid: 69
-  desc: Alaska 2026 General Election (November 3, 2026) - BM#3 25USCV
+  desc: BM#3 25USCV in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: BM#3 25USCV
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-bm-3-25uscv
   alias: awt:alaska-2026-bm-3-25uscv
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-supreme-court-pate.abif
   contestid: 71
-  desc: Alaska 2026 General Election (November 3, 2026) - Supreme Court - Pate
+  desc: Supreme Court - Pate in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Supreme Court - Pate
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-supreme-court-pate
   alias: awt:alaska-2026-supreme-court-pate
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-carpeneti.abif
   contestid: 80
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD1 - Carpeneti
+  desc: Superior Court JD1 - Carpeneti in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD1 - Carpeneti
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd1-carpeneti
   alias: awt:alaska-2026-superior-court-jd1-carpeneti
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-doty.abif
   contestid: 81
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD1 - Doty
+  desc: Superior Court JD1 - Doty in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD1 - Doty
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd1-doty
   alias: awt:alaska-2026-superior-court-jd1-doty
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd1-lybrand.abif
   contestid: 82
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD1 - Lybrand
+  desc: Superior Court JD1 - Lybrand in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD1 - Lybrand
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd1-lybrand
   alias: awt:alaska-2026-superior-court-jd1-lybrand
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd2-roghair.abif
   contestid: 88
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD2 - Roghair
+  desc: Superior Court JD2 - Roghair in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD2 - Roghair
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd2-roghair
   alias: awt:alaska-2026-superior-court-jd2-roghair
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-hartz.abif
   contestid: 91
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Hartz
+  desc: Superior Court JD3 - Hartz in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - Hartz
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-hartz
   alias: awt:alaska-2026-superior-court-jd3-hartz
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-lamoureux.abif
   contestid: 92
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Lamoureux
+  desc: Superior Court JD3 - Lamoureux in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - Lamoureux
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-lamoureux
   alias: awt:alaska-2026-superior-court-jd3-lamoureux
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-lawson.abif
   contestid: 93
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Lawson
+  desc: Superior Court JD3 - Lawson in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - Lawson
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-lawson
   alias: awt:alaska-2026-superior-court-jd3-lawson
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-mckenna.abif
   contestid: 94
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - McKenna
+  desc: Superior Court JD3 - McKenna in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - McKenna
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-mckenna
   alias: awt:alaska-2026-superior-court-jd3-mckenna
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-nesbett.abif
   contestid: 95
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Nesbett
+  desc: Superior Court JD3 - Nesbett in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - Nesbett
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-nesbett
   alias: awt:alaska-2026-superior-court-jd3-nesbett
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-rankin.abif
   contestid: 96
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Rankin
+  desc: Superior Court JD3 - Rankin in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - Rankin
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-rankin
   alias: awt:alaska-2026-superior-court-jd3-rankin
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-reigh.abif
   contestid: 97
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Reigh
+  desc: Superior Court JD3 - Reigh in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - Reigh
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-reigh
   alias: awt:alaska-2026-superior-court-jd3-reigh
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-wheeles.abif
   contestid: 98
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Wheeles
+  desc: Superior Court JD3 - Wheeles in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - Wheeles
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-wheeles
   alias: awt:alaska-2026-superior-court-jd3-wheeles
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd3-woodman.abif
   contestid: 99
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD3 - Woodman
+  desc: Superior Court JD3 - Woodman in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD3 - Woodman
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd3-woodman
   alias: awt:alaska-2026-superior-court-jd3-woodman
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-darnall.abif
   contestid: 116
-  desc: Alaska 2026 General Election (November 3, 2026) - District Court JD3 - Darnall
+  desc: District Court JD3 - Darnall in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: District Court JD3 - Darnall
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-district-court-jd3-darnall
   alias: awt:alaska-2026-district-court-jd3-darnall
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-fallon.abif
   contestid: 117
-  desc: Alaska 2026 General Election (November 3, 2026) - District Court JD3 - Fallon
+  desc: District Court JD3 - Fallon in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: District Court JD3 - Fallon
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-district-court-jd3-fallon
   alias: awt:alaska-2026-district-court-jd3-fallon
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd3-traini.abif
   contestid: 118
-  desc: Alaska 2026 General Election (November 3, 2026) - District Court JD3 - Traini
+  desc: District Court JD3 - Traini in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: District Court JD3 - Traini
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-district-court-jd3-traini
   alias: awt:alaska-2026-district-court-jd3-traini
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-peters.abif
   contestid: 129
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD4 - Peters
+  desc: Superior Court JD4 - Peters in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD4 - Peters
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd4-peters
   alias: awt:alaska-2026-superior-court-jd4-peters
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-schwalm.abif
   contestid: 130
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD4 - Schwalm
+  desc: Superior Court JD4 - Schwalm in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD4 - Schwalm
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd4-schwalm
   alias: awt:alaska-2026-superior-court-jd4-schwalm
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-superior-court-jd4-welch.abif
   contestid: 131
-  desc: Alaska 2026 General Election (November 3, 2026) - Superior Court JD4 - Welch
+  desc: Superior Court JD4 - Welch in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: Superior Court JD4 - Welch
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-superior-court-jd4-welch
   alias: awt:alaska-2026-superior-court-jd4-welch
 - source_url: https://www.elections.alaska.gov/enr/26GENR/results/CVR_Export.zip
   abifloc: alaska-2026-district-court-jd4-seekins.abif
   contestid: 140
-  desc: Alaska 2026 General Election (November 3, 2026) - District Court JD4 - Seekins
+  desc: District Court JD4 - Seekins in the November 3, 2026 Alaska general election. Derived from Alaska Division of Elections cast vote records.
   metaurls:
   - url: https://www.elections.alaska.gov/election-results/e/?id=26genr
     roles: [download_page]
+  title: District Court JD4 - Seekins
+  tags: 2026, Alaska-2026, actual, AK, USA, government
   id: alaska-2026-district-court-jd4-seekins
   alias: awt:alaska-2026-district-court-jd4-seekins
 srcfmt: sfjson

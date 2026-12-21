@@ -5,31 +5,41 @@ elections:
 - source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/mock-elections/tennessee-example-simple.abif
   localcopy: tennessee-example-simple.abif
   abifloc: tennessee-example-simple.abif
-  desc: Simple example (Tennessee capitol)
+  desc: Four groups of voters rank four cities as possible locations for the Tennessee state capital.
+  title: Simple example (Tennessee capitol)
+  tags: theoretical, CondorcetVsIRV, CenterSqueeze, featured
   id: TNexample
   alias: awt:TNexample
 - source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/mock-elections/tennessee-example-STAR.abif
   localcopy: tennessee-example-STAR.abif
   abifloc: tennessee-example-STAR.abif
-  desc: Tennessee example with STAR voting (Tennessee capitol)
+  desc: Voters rate four Tennessee cities from 0 to 5 stars for a STAR voting example.
+  title: Tennessee example with STAR voting (Tennessee capitol)
+  tags: theoretical
   id: TNexampleSTAR
   alias: awt:TNexampleSTAR
 - source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/mock-elections/tennessee-example-STAR-score-difference.abif
   localcopy: tennessee-example-STAR-score-difference.abif
   abifloc: tennessee-example-STAR-score-difference.abif
-  desc: Modified Tennessee example with differing results
+  desc: Modified ratings in the Tennessee example give different winners under Score and STAR voting.
+  title: Modified Tennessee example with differing results
+  tags: theoretical
   id: TNexampleSTARdiff
   alias: awt:TNexampleSTARdiff
 - source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/commasep/jman722-example.abif
   localcopy: jman722-example.abif
   abifloc: jman722-example.abif
   desc: Comma-separated ratings posted to Reddit by /u/jman722 in 2021
+  title: 2021 comma-separated example of ABIF
+  tags: theoretical
   id: commaSeparated2021
   alias: awt:commaSeparated2021
 - source_url: https://raw.githubusercontent.com/electorama/abiftool/9d3a1147f45ebeeeaaa608b92990279351fe41d0/testdata/mock-elections/tennessee-example-irv-tie.abif
   localcopy: tennessee-example-irv-tie.abif
   abifloc: tennessee-example-irv-tie.abif
   desc: A modified version of the Tennessee example which demonstrates an IRV tie
+  title: A modified version of the Tennessee example which demonstrates an IRV tie
+  tags: theoretical, CondorcetVsIRV, featured, IRVtie
   id: TNexampleTie
   alias: awt:TNexampleTie
 source_repo: https://github.com/electorama/abiftool.git

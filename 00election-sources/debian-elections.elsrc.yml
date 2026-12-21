@@ -10,6 +10,8 @@ elections:
   - url: https://www.debian.org/vote/2024/vote_001
     roles: [download_page]
   - https://www.debian.org/vote/
+  title: 2024 Debian Project Leader
+  tags: debian, actual, orgpriv, 2024
   id: DPL2024
   alias: awt:DPL2024
 - source_url: https://www.debian.org/vote/2023/vote_001_tally.txt
@@ -20,6 +22,8 @@ elections:
   - url: https://www.debian.org/vote/2023/vote_001
     roles: [download_page]
   - https://www.debian.org/vote/
+  title: 2023 Debian Project Leader
+  tags: debian, actual, orgpriv, 2023
   id: DPL2023
   alias: awt:DPL2023
 - source_url: https://www.debian.org/vote/2022/vote_002_tally.txt
@@ -30,6 +34,8 @@ elections:
   - url: https://www.debian.org/vote/2022/vote_002
     roles: [download_page]
   - https://www.debian.org/vote/
+  title: 2022 Debian Project Leader
+  tags: debian, actual, orgpriv, 2022
   id: DPL2022
   alias: awt:DPL2022
 - source_url: https://www.debian.org/vote/2021/vote_002_tally.txt
@@ -41,6 +47,8 @@ elections:
   - url: https://www.debian.org/vote/2021/vote_002
     roles: [download_page]
   - https://www.debian.org/vote/
+  title: Debian 2021 General Resolution 001
+  tags: debian, actual, orgpriv, 2021
   id: GenResRMS2021
   alias: awt:GenResRMS2021
 - source_url: https://www.debian.org/vote/2021/vote_001_tally.txt
@@ -51,6 +59,8 @@ elections:
   - url: https://www.debian.org/vote/2021/vote_001
     roles: [download_page]
   - https://www.debian.org/vote/
+  title: Debian 2021 Project Leader
+  tags: debian, actual, orgpriv, 2021
   id: DPL2021
   alias: awt:DPL2021
 - source_url: https://www.debian.org/vote/2020/vote_001_tally.txt
@@ -62,6 +72,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2020 Project Leader
+  tags: debian, actual, orgpriv, 2020
   id: DPL2020
   alias: awt:DPL2020
 - source_url: https://www.debian.org/vote/2019/vote_001_tally.txt
@@ -73,6 +85,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2019 Project Leader
+  tags: debian, actual, orgpriv, 2019
   id: DPL2019
   alias: awt:DPL2019
 - source_url: https://www.debian.org/vote/2018/vote_001_tally.txt
@@ -84,6 +98,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2018 Project Leader
+  tags: debian, actual, orgpriv, 2018
   id: DPL2018
   alias: awt:DPL2018
 - source_url: https://www.debian.org/vote/2017/vote_001_tally.txt
@@ -95,6 +111,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2017 Project Leader
+  tags: debian, actual, orgpriv, 2017
   id: DPL2017
   alias: awt:DPL2017
 - source_url: https://www.debian.org/vote/2016/vote_001_tally.txt
@@ -106,6 +124,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2016 Project Leader
+  tags: debian, actual, orgpriv, 2016
   id: DPL2016
   alias: awt:DPL2016
 - source_url: https://www.debian.org/vote/2015/vote_001_tally.txt
@@ -117,6 +137,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2015 Project Leader
+  tags: debian, actual, orgpriv, 2015
   id: DPL2015
   alias: awt:DPL2015
 - source_url: https://www.debian.org/vote/2014/vote_001_tally.txt
@@ -128,6 +150,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2014 Project Leader
+  tags: debian, actual, orgpriv, 2014
   id: DPL2014
   alias: awt:DPL2014
 - source_url: https://www.debian.org/vote/2013/vote_001_tally.txt
@@ -139,6 +163,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2013 Project Leader
+  tags: debian, actual, orgpriv, 2013
   id: DPL2013
   alias: awt:DPL2013
 - source_url: https://www.debian.org/vote/2012/vote_001_tally.txt
@@ -150,6 +176,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2012 Project Leader
+  tags: debian, actual, orgpriv, 2012
   id: DPL2012
   alias: awt:DPL2012
 - source_url: https://www.debian.org/vote/2011/vote_001_tally.txt
@@ -161,6 +189,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2011 Project Leader
+  tags: debian, actual, orgpriv, 2011
   id: DPL2011
   alias: awt:DPL2011
 - source_url: https://www.debian.org/vote/2010/vote_001_tally.txt
@@ -172,6 +202,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2010 Project Leader
+  tags: debian, actual, orgpriv, 2010
   id: DPL2010
   alias: awt:DPL2010
 - source_url: https://www.debian.org/vote/2009/vote_001_tally.txt
@@ -183,6 +215,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2009 Project Leader
+  tags: debian, actual, orgpriv, 2009
   id: DPL2009
   alias: awt:DPL2009
 - source_url: https://www.debian.org/vote/2008/vote_001_tally.txt
@@ -194,6 +228,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2008 Project Leader
+  tags: debian, actual, orgpriv, 2008
   id: DPL2008
   alias: awt:DPL2008
 - source_url: https://www.debian.org/vote/2007/vote_001_tally.txt
@@ -205,6 +241,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2007 Project Leader
+  tags: debian, actual, orgpriv, 2007
   id: DPL2007
   alias: awt:DPL2007
 - source_url: https://www.debian.org/vote/2006/vote_002_tally.txt
@@ -216,6 +254,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2006 Project Leader
+  tags: debian, actual, orgpriv, 2006
   id: DPL2006
   alias: awt:DPL2006
 - source_url: https://www.debian.org/vote/2005/leader2005_tally.txt
@@ -227,6 +267,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2005 Project Leader
+  tags: debian, actual, orgpriv, 2005
   id: DPL2005
   alias: awt:DPL2005
 - source_url: https://www.debian.org/vote/2004/leader2004_tally.txt
@@ -238,6 +280,8 @@ elections:
     roles: [download_page]
   - https://www.debian.org/vote/
   - ''
+  title: Debian 2004 Project Leader
+  tags: debian, actual, orgpriv, 2004
   id: DPL2004
   alias: awt:DPL2004
 - source_url: https://www.debian.org/vote/2003/leader2003_tally.txt
@@ -249,6 +293,8 @@ elections:
     roles: [download_page]
   - https://electowiki.org/wiki/2003_Debian_Project_Leader_Election
   - https://www.debian.org/vote/
+  title: Debian 2003 Project Leader
+  tags: debian, actual, orgpriv, CondorcetVsIRV, 2003, featured, IRVtie
   id: DPL2003
   alias: awt:DPL2003
 - source_url: https://www.debian.org/vote/2002/tally.txt
@@ -259,6 +305,8 @@ elections:
   - url: https://www.debian.org/vote/2002/vote_0001
     roles: [download_page]
   - https://www.debian.org/vote/
+  title: Debian 2002 Project Leader
+  tags: debian, actual, orgpriv, 2002
   id: DPL2002
   alias: awt:DPL2002
 srcfmt: debtally

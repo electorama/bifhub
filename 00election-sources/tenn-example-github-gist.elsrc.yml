@@ -5,10 +5,12 @@ elections:
 - source_url: https://gist.githubusercontent.com/robla/b967903a166f4d11e8ee02c0f911f1ca/raw/fb9e445246f99a9f7909bbdb4ccad13cb249d04c/tennessee-example-scores.abif
   localcopy: tennessee-example-scores.abif
   abifloc: tennessee-example-scores.abif
-  desc: Tennessee capitol example
+  desc: The Tennessee capital example illustrates how to embed metadata and numerical ratings in an ABIF file.
   metaurls:
   - url: https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca
     roles: [download_page]
+  title: More complicated example (Tennessee capitol)
+  tags: theoretical
   id: TNexampleScores
   alias: awt:TNexampleScores
 source_repo: https://gist.github.com/robla/b967903a166f4d11e8ee02c0f911f1ca

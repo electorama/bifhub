@@ -3086,14 +3086,14 @@ elections:
   title: Board of Supervisors District 8 (SF_Mayor; 2018-06-05)
   desc: Board of Supervisors District 8 (SF_Mayor; 2018-06-05). Derived from results
     obtained at bolson.org.
-  tags: 2018-06, from-bolson, actual, 2018, SF_Mayor, mayor, SF_Mayor-2018, CA
+  tags: 2018-06, from-bolson, actual, 2018, SF_Mayor, mayor, SF_Mayor-2018, SF, CA
   id: 2018-06-05_SF_Mayor-Board_of_Supervisors_District_8
   alias: awt:2018-06-05_SF_Mayor-Board_of_Supervisors_District_8
 - archive_subfile: votedata-2024-01-27/2018/0605_SF_Mayor/Mayor.nameq
   abifloc: 2018-06-05_SF_Mayor-Mayor.abif
   title: Mayor (SF_Mayor; 2018-06-05)
   desc: Mayor (SF_Mayor; 2018-06-05). Derived from results obtained at bolson.org.
-  tags: 2018-06, from-bolson, actual, 2018, SF_Mayor, mayor, SF_Mayor-2018, CA
+  tags: 2018, 2018-06, from-bolson, actual, SF_Mayor, mayor, SF_Mayor-2018, SF, CA
   id: 2018-06-05_SF_Mayor-Mayor
   alias: awt:2018-06-05_SF_Mayor-Mayor
 localcopy: votedata-2024-01-27.tar.gz
